@@ -4,7 +4,7 @@
   "total_completed_days": 102,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-11-26",
+  "last_task_date": "2026-11-27",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -5909,5 +5909,39 @@
       "escrito": "2/6（llegaré llegará 对；puse→pondré；hice→haré；tuve→tendré；chaco→checaré / revisaré）"
     },
     "diagnostico": "提示写『不规则』时，学生拿出了会的不规则过去式（puse hice tuve）而不是将来 —— ⑤提示没写『将来』，脚手架问题。不规则将来要对着不规则过去式成对练"
+  },
+  "dia_2026_11_27": {
+    "artifact": "https://claude.ai/artifact/Vaw68AyHfba3kQ3Ubqmcio",
+    "db_doc": "resultados/dia-1127",
+    "tema": "不规则过去 ↔ 将来两两一对：puse/pondré · hice/haré · tuve/tendré · pude/podré；⑤ 每行写明 过去/将来；convencer el inventario celebrar el montacargas la guía 放回①看着字学",
+    "dictado": [
+      "puse",
+      "pondré",
+      "hice",
+      "tuve",
+      "tendré",
+      "pude",
+      "podré",
+      "llegará",
+      "pediré",
+      "terminaré"
+    ],
+    "palabras": [
+      "el montacargas",
+      "el inventario",
+      "convencer",
+      "celebrar",
+      "la guía",
+      "déjeme"
+    ],
+    "bloques": [
+      "Ayer hice el inventario.",
+      "Puse las etiquetas en todas las cajas.",
+      "Mañana tendré mucho trabajo.",
+      "El camión llegará a las ocho.",
+      "Mañana pondré las etiquetas nuevas."
+    ],
+    "andamio_escrito": "⑤ Ayer/Mañana 成对 6 行，每行给原形 + 过去/将来 + 人称",
+    "estado": "已发，等学生作答"
   }
 }
