@@ -4663,7 +4663,7 @@
   },
   "siguiente_sesion": {
     "escrito": "2026-10-26 批完",
-    "plan": "【仓库】主语在后面时找主语（llega el camión / llegará el camión）；chequé 拼写（c→qu）；pediré 单 r；el inventario t；② el inventario（0）+ montacargas convencer celebrar la guía（第二次）；连错词继续『先学后考』",
+    "plan": "【仓库】主语在后面时找主语（llega el camión / llegará el camión）；chequé 拼写（c→qu）；pediré 单 r；el inventario t；② el inventario（0）+ montacargas convencer celebrar la guía（第二次）；连错词继续『先学后考』；terminar de + 原形；un poco más temprano 语序；estar en（位置要 en）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头"
   },
@@ -5953,6 +5953,7 @@
       "habla": "1/3（pondré 对；Mañana ___ el camión 又写 llegaré（第 2 次，应 llegará）；Ya ___ las cajas → chacé（时间对，拼写应 chequé）)",
       "escrito": "6/6（puse pondré hice haré tuve tendré 全对 —— 过去/将来成对 + 每行写明时间，一次全对）"
     },
-    "leccion": "①看着字学再考：连错 3-4 次的词这次 4/5 对上；⑤ 每行写明过去/将来后 6/6"
+    "leccion": "①看着字学再考：连错 3-4 次的词这次 4/5 对上；⑤ 每行写明过去/将来后 6/6",
+    "charla": "司机打电话说堵车 3 来回：necesitamos tiempo para descargar ✓、主动让司机早来；nos terminamos a las sies → terminamos a las seis；puedes ir a tieprano poco → ¿Puede llegar un poco más temprano?；no está la bodega → en la bodega；terminamos trabajar → terminamos de trabajar；te entiende → ¿Me entiende?；没把卡车时间告诉老板（Jefe, el camión llegará a las cinco）"
   }
 }
