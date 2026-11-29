@@ -1,10 +1,10 @@
 {
   "level": "A2",
   "streak": 1,
-  "total_completed_days": 102,
+  "total_completed_days": 103,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-11-27",
+  "last_task_date": "2026-11-28",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2611,6 +2611,12 @@
       "error": "Mañana puse / hice / tuve",
       "correcto": "pondré / haré / tendré",
       "nota": "不规则将来 vs 不规则过去混：成对练"
+    },
+    {
+      "fecha": "2026-11-28",
+      "error": "Mañana llegaré el camión（第 2 次）",
+      "correcto": "Mañana llegará el camión",
+      "nota": "主语在动词后面（el camión）时总当成『我』。先找主语：谁到？卡车 → -á"
     }
   ],
   "week_stats": {
@@ -2787,8 +2793,9 @@
       "word": "celebrar",
       "module": "高频动词",
       "date_wrong": "2026-11-26",
-      "correct_count": 0,
-      "nota": "11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考"
+      "correct_count": 1,
+      "nota": "11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
+      "date_ok": "2026-11-28"
     },
     {
       "word": "quedar",
@@ -2897,8 +2904,9 @@
       "word": "la guía",
       "module": "旅行",
       "date_wrong": "2026-10-07",
-      "correct_count": 0,
-      "nota": "11-26 写 guía 漏冠词"
+      "correct_count": 1,
+      "nota": "11-26 写 guía 漏冠词",
+      "date_ok": "2026-11-28"
     },
     {
       "word": "garganta",
@@ -3170,9 +3178,10 @@
       "word": "convencer",
       "module": "高频动词",
       "date_wrong": "2026-11-26",
-      "correct_count": 0,
+      "correct_count": 1,
       "note": "学生诚实反馈同session内测试可能是照抄，correct_count归零，需跨自然日测试才算数",
-      "nota": "11-23 写成 contre；11-24 写成 contar；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考"
+      "nota": "11-23 写成 contre；11-24 写成 contar；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
+      "date_ok": "2026-11-28"
     },
     {
       "word": "afirmar",
@@ -3213,29 +3222,23 @@
       "module": "仓库",
       "date_wrong": "2026-11-26",
       "correct_count": 0,
-      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考"
+      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）"
     },
     {
       "word": "la guía",
       "module": "仓库",
       "date_wrong": "2026-11-23",
-      "correct_count": 0,
-      "nota": "运单（墨西哥仓库）。11-23 写成 la graga。g-u-í-a；11-26 写 guía 漏冠词"
-    },
-    {
-      "word": "déjeme",
-      "module": "仓库",
-      "date_wrong": "2026-11-23",
       "correct_count": 1,
-      "nota": "重音在第一个 é（DÉ-je-me）。多次写成 dejéme / dejeme / 空着",
-      "date_ok": "2026-11-26"
+      "nota": "运单（墨西哥仓库）。11-23 写成 la graga。g-u-í-a；11-26 写 guía 漏冠词",
+      "date_ok": "2026-11-28"
     },
     {
       "word": "el montacargas",
       "module": "仓库",
       "date_wrong": "2026-11-26",
-      "correct_count": 0,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考"
+      "correct_count": 1,
+      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
+      "date_ok": "2026-11-28"
     }
   ],
   "module_wrong_banks": {
@@ -4660,7 +4663,7 @@
   },
   "siguiente_sesion": {
     "escrito": "2026-10-26 批完",
-    "plan": "【仓库】不规则过去 vs 将来成对：puse/pondré · hice/haré · tuve/tendré · pude/podré；⑤ 每行都写明『将来』；④ 主语是卡车 → -rá；Ya → 过去；convencer el inventario celebrar el montacargas 放回①看着字学再考；la guía 带冠词",
+    "plan": "【仓库】主语在后面时找主语（llega el camión / llegará el camión）；chequé 拼写（c→qu）；pediré 单 r；el inventario t；② el inventario（0）+ montacargas convencer celebrar la guía（第二次）；连错词继续『先学后考』",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头"
   },
@@ -5942,6 +5945,14 @@
       "Mañana pondré las etiquetas nuevas."
     ],
     "andamio_escrito": "⑤ Ayer/Mañana 成对 6 行，每行给原形 + 过去/将来 + 人称",
-    "estado": "已发，等学生作答"
+    "estado": "已批（11-28 做）",
+    "resultado": {
+      "oido": "9/10（puse pondré hice tuve tendré pude podré 不规则过去/将来七个全对！llegará terminaré 对；pediré→pedide）",
+      "palabras": "5/6（déjeme 第二次跨天对 → 移出；montacargas convencer celebrar la guía 连对 1 —— 先放回①看着字学再考，有效；el inventario→invendario）",
+      "lectura": "4/4",
+      "habla": "1/3（pondré 对；Mañana ___ el camión 又写 llegaré（第 2 次，应 llegará）；Ya ___ las cajas → chacé（时间对，拼写应 chequé）)",
+      "escrito": "6/6（puse pondré hice haré tuve tendré 全对 —— 过去/将来成对 + 每行写明时间，一次全对）"
+    },
+    "leccion": "①看着字学再考：连错 3-4 次的词这次 4/5 对上；⑤ 每行写明过去/将来后 6/6"
   }
 }
