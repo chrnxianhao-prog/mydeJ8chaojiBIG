@@ -4,7 +4,7 @@
   "total_completed_days": 103,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-11-28",
+  "last_task_date": "2026-11-29",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -5955,5 +5955,39 @@
     },
     "leccion": "①看着字学再考：连错 3-4 次的词这次 4/5 对上；⑤ 每行写明过去/将来后 6/6",
     "charla": "司机打电话说堵车 3 来回：necesitamos tiempo para descargar ✓、主动让司机早来；nos terminamos a las sies → terminamos a las seis；puedes ir a tieprano poco → ¿Puede llegar un poco más temprano?；no está la bodega → en la bodega；terminamos trabajar → terminamos de trabajar；te entiende → ¿Me entiende?；没把卡车时间告诉老板（Jefe, el camión llegará a las cinco）"
+  },
+  "dia_2026_11_29": {
+    "artifact": "https://claude.ai/artifact/W9ugomZNP6vxeeD6aL9nFW",
+    "db_doc": "resultados/dia-1129",
+    "tema": "先找主语（主语在动词后面）llegará el camión / llegarán las cajas / llegaré + terminar de + 原形 + un poco más temprano + estar en + chequé + ¿me entiende?",
+    "dictado": [
+      "llegará",
+      "llegarán",
+      "llegaré",
+      "pediré",
+      "terminamos",
+      "temprano",
+      "el tráfico",
+      "entiende",
+      "pondré",
+      "seis"
+    ],
+    "palabras": [
+      "el inventario",
+      "celebrar",
+      "convencer",
+      "la guía",
+      "el montacargas",
+      "el chofer"
+    ],
+    "bloques": [
+      "Cerramos a las seis de la tarde.",
+      "¿Puede llegar un poco más temprano?",
+      "Necesitamos tiempo para descargar.",
+      "Mi jefe no está en la bodega.",
+      "Jefe, el camión llegará a las cinco."
+    ],
+    "andamio_escrito": "⑤ 前 3 行找主语（标明主语），后 3 行小词",
+    "estado": "已发，等学生作答"
   }
 }
