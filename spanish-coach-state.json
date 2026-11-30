@@ -1,7 +1,7 @@
 {
   "level": "A2",
-  "streak": 1,
-  "total_completed_days": 103,
+  "streak": 2,
+  "total_completed_days": 104,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2026-11-29",
@@ -2792,10 +2792,11 @@
     {
       "word": "celebrar",
       "module": "高频动词",
-      "date_wrong": "2026-11-26",
-      "correct_count": 1,
-      "nota": "11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
-      "date_ok": "2026-11-28"
+      "date_wrong": "2026-11-29",
+      "correct_count": 0,
+      "nota": "11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）",
+      "date_ok": "2026-11-28",
+      "pausa": "2026-11-29 暂停：跟仓库工作关系小，反复不进，先腾出精力给 montacargas / inventario"
     },
     {
       "word": "quedar",
@@ -2899,14 +2900,6 @@
       "date_wrong": "2026-09-22",
       "correct_count": 1,
       "mnemonic": "没有词源钩子，绑人：A mi hija le gusta dibujar。让他绑一个身边真会画画的人"
-    },
-    {
-      "word": "la guía",
-      "module": "旅行",
-      "date_wrong": "2026-10-07",
-      "correct_count": 1,
-      "nota": "11-26 写 guía 漏冠词",
-      "date_ok": "2026-11-28"
     },
     {
       "word": "garganta",
@@ -3177,11 +3170,12 @@
     {
       "word": "convencer",
       "module": "高频动词",
-      "date_wrong": "2026-11-26",
-      "correct_count": 1,
+      "date_wrong": "2026-11-29",
+      "correct_count": 0,
       "note": "学生诚实反馈同session内测试可能是照抄，correct_count归零，需跨自然日测试才算数",
-      "nota": "11-23 写成 contre；11-24 写成 contar；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
-      "date_ok": "2026-11-28"
+      "nota": "11-23 写成 contre；11-24 写成 contar；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）",
+      "date_ok": "2026-11-28",
+      "pausa": "2026-11-29 暂停：跟仓库工作关系小，反复不进，先腾出精力给 montacargas / inventario"
     },
     {
       "word": "afirmar",
@@ -3220,25 +3214,24 @@
     {
       "word": "el inventario",
       "module": "仓库",
-      "date_wrong": "2026-11-26",
+      "date_wrong": "2026-11-29",
       "correct_count": 0,
-      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）"
-    },
-    {
-      "word": "la guía",
-      "module": "仓库",
-      "date_wrong": "2026-11-23",
-      "correct_count": 1,
-      "nota": "运单（墨西哥仓库）。11-23 写成 la graga。g-u-í-a；11-26 写 guía 漏冠词",
-      "date_ok": "2026-11-28"
+      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）；11-29 隔天又忘（前一天看着学完对了）"
     },
     {
       "word": "el montacargas",
       "module": "仓库",
-      "date_wrong": "2026-11-26",
-      "correct_count": 1,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考",
+      "date_wrong": "2026-11-29",
+      "correct_count": 0,
+      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）",
       "date_ok": "2026-11-28"
+    },
+    {
+      "word": "el chofer",
+      "module": "仓库",
+      "date_wrong": "2026-11-29",
+      "correct_count": 0,
+      "nota": "司机。11-29 写成 el coche（车）"
     }
   ],
   "module_wrong_banks": {
@@ -4663,7 +4656,7 @@
   },
   "siguiente_sesion": {
     "escrito": "2026-10-26 批完",
-    "plan": "【仓库】主语在后面时找主语（llega el camión / llegará el camión）；chequé 拼写（c→qu）；pediré 单 r；el inventario t；② el inventario（0）+ montacargas convencer celebrar la guía（第二次）；连错词继续『先学后考』；terminar de + 原形；un poco más temprano 语序；estar en（位置要 en）",
+    "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头"
   },
@@ -5988,6 +5981,14 @@
       "Jefe, el camión llegará a las cinco."
     ],
     "andamio_escrito": "⑤ 前 3 行找主语（标明主语），后 3 行小词",
-    "estado": "已发，等学生作答"
+    "estado": "已批",
+    "resultado": {
+      "oido": "7/10（llegará llegarán llegaré 三个全对 —— 主语单复数耳朵分清了；terminamos el tráfico entiende seis 对；pediré→pedidé（第 3 次）；temprano→tiemprano（第 2 次）；pondré→contré）",
+      "palabras": "1/6（la guía 第二次跨天对 → 移出；el inventario el montacargas convencer celebrar 前一天学完对、隔天又只写出开头；el chofer→el coche）",
+      "lectura": "4/4",
+      "habla": "没交",
+      "escrito": "4/6（llegaré más de chequé 对 —— chequé 拼对了；前两行 llegarán / llegará 填反了（卡车 → llegará，箱子 → llegarán））"
+    },
+    "diagnostico": "单词：看着学完当天对、隔一天只记得开头 —— 需要隔天短复习，不能只在测试里出现。convencer / celebrar 暂停，集中 montacargas / inventario / chofer"
   }
 }
