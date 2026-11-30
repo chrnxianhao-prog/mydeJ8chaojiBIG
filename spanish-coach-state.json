@@ -4663,7 +4663,7 @@
   },
   "siguiente_sesion": {
     "escrito": "2026-10-26 批完",
-    "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词",
+    "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头"
   },
@@ -6001,6 +6001,12 @@
   },
   "vocab_metodo_2026_11_29": {
     "queja": "单词方面还是有问题吧，代入角色的练习今天没有给我",
-    "plan": "每天的裸聊专门设计问题逼学生自己说出目标词（先给 3 个词瞄一眼再藏起来），比只在②考有效；每天批改后都要出对话，别漏"
+    "plan": "每天的裸聊专门设计问题逼学生自己说出目标词（先给 3 个词瞄一眼再藏起来），比只在②考有效；每天批改后都要出对话，别漏",
+    "feedback_2": "对话还是会忘记的，有窗口提示的。难搞哦 —— 指出词表在聊天上方可见=假回忆",
+    "plan_v2": [
+      "对话前不贴词表，角色里用中文/描述引出，想不起来用 ¿Cómo se dice…?",
+      "第二天对话第一句冷启动突击前一天 2-3 个词（明天：el montacargas el chofer el inventario + el patín）",
+      "建议仓库实物贴西语便签"
+    ]
   }
 }
