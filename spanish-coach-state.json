@@ -4705,7 +4705,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "听力最小对（将来 -re- vs 现在/过去）；montacargas 拼写；⑤ 动词行撤掉词尾提示；对话冷启动 montacargas / anaquel"
+    "pendiente": "听力最小对（将来 -re- vs 现在/过去）；montacargas 拼写；⑤ 动词行撤掉词尾提示；对话冷启动 montacargas / anaquel；对话里逼他用将来时回答（Terminaremos en… / Bajaremos…）"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6144,7 +6144,8 @@
       "⑤ montacarga",
       "⑤ pantín"
     ],
-    "logro": "④ 3/3：Ayer llegó / Mañana llegarán 都说对；⑤ esperamos / llegarán / terminaremos 全对 —— 产出时 -ó/-á、复数 -n 稳住了"
+    "logro": "④ 3/3：Ayer llegó / Mañana llegarán 都说对；⑤ esperamos / llegarán / terminaremos 全对 —— 产出时 -ó/-á、复数 -n 稳住了",
+    "dialogo": "Don Ramiro 第二天：冷启动描述引出 el montacarga（口头漏 s）、el anaquel 都自己说出。问 ¿A qué hora terminarán? 只答 son 4 horas —— 还不会主动用将来时 Terminaremos en cuatro horas；ahora así funciona → ahora sí funciona"
   },
   "graduados": [
     {
