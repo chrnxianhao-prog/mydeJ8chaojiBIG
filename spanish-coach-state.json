@@ -1,10 +1,10 @@
 {
   "level": "A2",
-  "streak": 1,
-  "total_completed_days": 105,
+  "streak": 2,
+  "total_completed_days": 106,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-01",
+  "last_task_date": "2026-12-02",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2641,6 +2641,12 @@
       "error": "听写 pediré → pedide（第 3 次）",
       "correcto": "pediré",
       "nota": "pedir + é：只有一个 d，后面是 r"
+    },
+    {
+      "fecha": "2026-12-02",
+      "error": "听写将来时：pediré→pedide（第 4 次）、pondré→contré（第 2 次，同一个错）、terminaremos→terminamos、bajaremos→bajaré",
+      "correcto": "pediré / pondré / terminaremos / bajaremos",
+      "nota": "⑤ 有提示时 terminaremos 写对 → 不是不会，是耳朵抓不到 -re-，单 r 听成 d。下次出听力最小对：terminamos/terminaremos、bajamos/bajaremos、pedí/pediré、pongo/pondré"
     }
   ],
   "week_stats": {
@@ -3236,34 +3242,27 @@
       "note": "当天3/3全对但按规则不计connect，需隔天复测"
     },
     {
-      "word": "el inventario",
-      "module": "仓库",
-      "date_wrong": "2026-11-29",
-      "correct_count": 1,
-      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）；11-29 隔天又忘（前一天看着学完对了）；12-01 隔天 ② ⑤ 都写对 → 1",
-      "date_ok": "2026-12-01"
-    },
-    {
       "word": "el montacargas",
       "module": "仓库",
-      "date_wrong": "2026-12-01",
+      "date_wrong": "2026-12-02",
       "correct_count": 0,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）",
+      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）；12-02 ② el monscarga，⑤ montacarga（漏 s）—— 说得出、拼不对：monta-car-gas，s 结尾",
       "date_ok": "2026-11-28"
     },
     {
       "word": "el chofer",
       "module": "仓库",
       "date_wrong": "2026-12-01",
-      "correct_count": 0,
-      "nota": "司机。11-29 写成 el coche（车）；12-01 ② 写成 el chefar，⑤ 带中文提示写对了 —— o 和 e：cho-fer"
+      "correct_count": 1,
+      "nota": "司机。11-29 写成 el coche（车）；12-01 ② 写成 el chefar，⑤ 带中文提示写对了 —— o 和 e：cho-fer；12-02 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-02"
     },
     {
       "word": "el patín",
       "module": "仓库",
       "date_wrong": "2026-11-29",
       "correct_count": 1,
-      "nota": "手动液压搬运车（墨西哥仓库叫法，patín hidráulico）。学生对话里说成 la badin；12-01 隔天 ② ⑤ 都写对 → 1",
+      "nota": "手动液压搬运车（墨西哥仓库叫法，patín hidráulico）。学生对话里说成 la badin；12-01 隔天 ② ⑤ 都写对 → 1；12-02 ② 写对，但 ⑤ 同天写成 pantín（多了 n）→ 不移出，保持 1",
       "date_ok": "2026-12-01"
     },
     {
@@ -4706,7 +4705,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "批 d1202：读 resultados/dia-1202；对话第一句冷启动突击 el montacargas / el chofer（不给提示），场景继续 Don Ramiro 送货"
+    "pendiente": "听力最小对（将来 -re- vs 现在/过去）；montacargas 拼写；⑤ 动词行撤掉词尾提示；对话冷启动 montacargas / anaquel"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6104,7 +6103,7 @@
     ]
   },
   "dia_2026_12_02": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成",
     "artifact": "https://claude.ai/artifact/Fi3dF17CKE1bkXTMFakGp3",
     "tema": "Ayer -ó / Mañana -á + plural -n + futuro con r (terminaremos/pediré) + la batería / el anaquel",
     "palabras_test": [
@@ -6127,6 +6126,33 @@
       "faltan",
       "faltaron"
     ],
-    "andamio_escrito": "6 空单词级，动词行写明时间+主语+词尾"
-  }
+    "andamio_escrito": "动词行全对，可以撤一级：下次动词行只给中文+时间，不写词尾提示（-ó / -án）",
+    "resultado": {
+      "oido": "5/10（llego、llegaran 只差重音算对）",
+      "palabras": "5/6",
+      "lectura": "4/4",
+      "habla": "3/3",
+      "escrito": "4/6"
+    },
+    "errores": [
+      "pedide",
+      "contré",
+      "terminamos",
+      "bajaré",
+      "falta←faltan",
+      "el monscarga",
+      "⑤ montacarga",
+      "⑤ pantín"
+    ],
+    "logro": "④ 3/3：Ayer llegó / Mañana llegarán 都说对；⑤ esperamos / llegarán / terminaremos 全对 —— 产出时 -ó/-á、复数 -n 稳住了"
+  },
+  "graduados": [
+    {
+      "fecha": "2026-12-02",
+      "palabras": [
+        "el inventario"
+      ],
+      "nota": "el inventario 11-22 起错了一周多，12-01、12-02 隔天连对 2 次"
+    }
+  ]
 }
