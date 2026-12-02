@@ -4665,7 +4665,8 @@
     "escrito": "2026-10-26 批完",
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
-    "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头"
+    "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
+    "pendiente": "批 d1201：读 resultados/dia-1201；对话第一句冷启动突击 el montacargas / el patín / el chofer / el inventario（不给提示，不贴词表）"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6008,5 +6009,31 @@
       "第二天对话第一句冷启动突击前一天 2-3 个词（明天：el montacargas el chofer el inventario + el patín）",
       "建议仓库实物贴西语便签"
     ]
+  },
+  "dia_2026_12_01": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/CMgkK3J7XCAs4hJq77uV35",
+    "tema": "repaso: sujeto pospuesto (llegará el chofer / llegarán las tarimas / faltan) + en + tiempo + se me olvida + puse/pondré/tendré + vocabulario bodega en frases",
+    "palabras_test": [
+      "el montacargas",
+      "el inventario",
+      "el chofer",
+      "el patín",
+      "el código",
+      "la etiqueta"
+    ],
+    "dictado": [
+      "llegará",
+      "llegarán",
+      "faltan",
+      "pediré",
+      "temprano",
+      "pondré",
+      "puse",
+      "tendré",
+      "terminaremos",
+      "llegaremos"
+    ],
+    "andamio_escrito": "6 空单词级，动词行写明时态+主语，名词行给中文"
   }
 }
