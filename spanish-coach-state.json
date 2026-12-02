@@ -1,10 +1,10 @@
 {
   "level": "A2",
-  "streak": 2,
-  "total_completed_days": 104,
+  "streak": 1,
+  "total_completed_days": 105,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-11-29",
+  "last_task_date": "2026-12-01",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2617,6 +2617,30 @@
       "error": "Mañana llegaré el camión（第 2 次）",
       "correcto": "Mañana llegará el camión",
       "nota": "主语在动词后面（el camión）时总当成『我』。先找主语：谁到？卡车 → -á"
+    },
+    {
+      "fecha": "2026-12-01",
+      "error": "Mañana llegará las tarimas（④，第 3 次）",
+      "correcto": "llegarán las tarimas",
+      "nota": "主语复数在后面又漏 -n。先找主语 → 几个？"
+    },
+    {
+      "fecha": "2026-12-01",
+      "error": "Ayer llegará un camión（⑤，提示写了 过去 -ó）",
+      "correcto": "Ayer llegó",
+      "nota": "刚练完将来时就把过去也写成 -á：Ayer → -ó，Mañana → -á"
+    },
+    {
+      "fecha": "2026-12-01",
+      "error": "听写 terminaremos → terminamos",
+      "correcto": "terminaremos",
+      "nota": "将来 = 整个原形 terminar + emos，-re- 不能吞"
+    },
+    {
+      "fecha": "2026-12-01",
+      "error": "听写 pediré → pedide（第 3 次）",
+      "correcto": "pediré",
+      "nota": "pedir + é：只有一个 d，后面是 r"
     }
   ],
   "week_stats": {
@@ -3215,30 +3239,32 @@
       "word": "el inventario",
       "module": "仓库",
       "date_wrong": "2026-11-29",
-      "correct_count": 0,
-      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）；11-29 隔天又忘（前一天看着学完对了）"
+      "correct_count": 1,
+      "nota": "盘点。11-22 写 el nose；11-24 只写 el in；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-28 写成 el invendario（t 写成 d）；11-29 隔天又忘（前一天看着学完对了）；12-01 隔天 ② ⑤ 都写对 → 1",
+      "date_ok": "2026-12-01"
     },
     {
       "word": "el montacargas",
       "module": "仓库",
-      "date_wrong": "2026-11-29",
+      "date_wrong": "2026-12-01",
       "correct_count": 0,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）",
+      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）",
       "date_ok": "2026-11-28"
     },
     {
       "word": "el chofer",
       "module": "仓库",
-      "date_wrong": "2026-11-29",
+      "date_wrong": "2026-12-01",
       "correct_count": 0,
-      "nota": "司机。11-29 写成 el coche（车）"
+      "nota": "司机。11-29 写成 el coche（车）；12-01 ② 写成 el chefar，⑤ 带中文提示写对了 —— o 和 e：cho-fer"
     },
     {
       "word": "el patín",
       "module": "仓库",
       "date_wrong": "2026-11-29",
-      "correct_count": 0,
-      "nota": "手动液压搬运车（墨西哥仓库叫法，patín hidráulico）。学生对话里说成 la badin"
+      "correct_count": 1,
+      "nota": "手动液压搬运车（墨西哥仓库叫法，patín hidráulico）。学生对话里说成 la badin；12-01 隔天 ② ⑤ 都写对 → 1",
+      "date_ok": "2026-12-01"
     }
   ],
   "module_wrong_banks": {
@@ -4666,7 +4692,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "批 d1201：读 resultados/dia-1201；对话第一句冷启动突击 el montacargas / el patín / el chofer / el inventario（不给提示，不贴词表）"
+    "pendiente": "对话第一句冷启动突击 el montacargas / el chofer（不给提示）；页面靶子：Ayer -ó vs Mañana -á 对照、复数主语 -n、terminaremos/pediré 的 r"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6011,7 +6037,7 @@
     ]
   },
   "dia_2026_12_01": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成",
     "artifact": "https://claude.ai/artifact/CMgkK3J7XCAs4hJq77uV35",
     "tema": "repaso: sujeto pospuesto (llegará el chofer / llegarán las tarimas / faltan) + en + tiempo + se me olvida + puse/pondré/tendré + vocabulario bodega en frases",
     "palabras_test": [
@@ -6034,6 +6060,23 @@
       "terminaremos",
       "llegaremos"
     ],
-    "andamio_escrito": "6 空单词级，动词行写明时态+主语，名词行给中文"
+    "andamio_escrito": "6 空单词级，名词行全对（patín/falta/chofer/inventario），动词行时态又混 → 下次继续单词级，加一行『过去/将来对照』",
+    "resultado": {
+      "oido": "7/10（llegaran 只差重音算对）",
+      "palabras": "4/6（el codigo 只差重音算对）",
+      "lectura": "3/4（第 2 题 15 个托盘判成错）",
+      "habla": "2/3",
+      "escrito": "4/6"
+    },
+    "errores": [
+      "pedide",
+      "contré←pondré",
+      "terminamos←terminaremos",
+      "el mon",
+      "el chefar",
+      "④ llegará←llegarán",
+      "⑤ llegará←llegó",
+      "⑤ monsgarca"
+    ]
   }
 }
