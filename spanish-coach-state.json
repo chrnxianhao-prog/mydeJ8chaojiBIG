@@ -3290,6 +3290,20 @@
       "date_wrong": "2026-12-02",
       "correct_count": 0,
       "nota": "货架。建议贴便签的实物词，12-02 首次进页面"
+    },
+    {
+      "word": "el pasillo",
+      "module": "仓库",
+      "date_wrong": "2026-12-03",
+      "correct_count": 0,
+      "nota": "过道。12-03 新词"
+    },
+    {
+      "word": "la rampa",
+      "module": "仓库",
+      "date_wrong": "2026-12-03",
+      "correct_count": 0,
+      "nota": "卸货台/坡台。12-03 新词（只在练习区，未进②）"
     }
   ],
   "module_wrong_banks": {
@@ -6189,5 +6203,31 @@
       "⑤ terminaré ← terminaremos（我们）"
     ],
     "dialogo": "Don Ramiro 电话：terminaremos a las seis（我们 ✓，刚在⑤错过）、mi compañero bajará（他 ✓）、自己说出 el montacargas。问题：el montacargas si tengo batería → sí tiene（主语是叉车）；la patín → el patín；最后一问没用将来时（Las pondremos en el piso）"
+  },
+  "dia_2026_12_03": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/4PXUNxBoDWPuhUhg2W4vta",
+    "tema": "persona en el futuro (先说主语代词再变位) + seguir e→i + el pasillo / la rampa",
+    "palabras_test": [
+      "el montacargas",
+      "el chofer",
+      "el patín",
+      "la batería",
+      "el anaquel",
+      "el pasillo"
+    ],
+    "dictado": [
+      "llegaré",
+      "llegará",
+      "llegaremos",
+      "llegarán",
+      "pondremos",
+      "pondrán",
+      "terminará",
+      "terminaremos",
+      "sigue",
+      "seguimos"
+    ],
+    "andamio_escrito": "动词行不给词尾，只给中文+时间+主语代词"
   }
 }
