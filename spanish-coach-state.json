@@ -2647,6 +2647,18 @@
       "error": "听写将来时：pediré→pedide（第 4 次）、pondré→contré（第 2 次，同一个错）、terminaremos→terminamos、bajaremos→bajaré",
       "correcto": "pediré / pondré / terminaremos / bajaremos",
       "nota": "⑤ 有提示时 terminaremos 写对 → 不是不会，是耳朵抓不到 -re-，单 r 听成 d。下次出听力最小对：terminamos/terminaremos、bajamos/bajaremos、pedí/pediré、pongo/pondré"
+    },
+    {
+      "fecha": "2026-12-02",
+      "error": "撤掉词尾提示后人称错：Mañana llegará treinta tarimas / A las cuatro ya terminaré（我们）",
+      "correcto": "llegarán / terminaremos",
+      "nota": "时态对了，人称没跟上。变位前先说出主语代词：ellas → -án，nosotros → -emos"
+    },
+    {
+      "fecha": "2026-12-02",
+      "error": "El montacargas segui sin batería",
+      "correcto": "sigue",
+      "nota": "seguir 是 e→i 变干：sigo / sigues / sigue / seguimos"
     }
   ],
   "week_stats": {
@@ -6157,9 +6169,24 @@
     }
   ],
   "dia_2026_12_02b": {
-    "estado": "publicado (加练，同日，不推进连对)",
+    "estado": "完成（加练，同日不推进连对）",
     "artifact": "https://claude.ai/artifact/QvpnzsuMotRaXeiAsWiUUQ",
     "tema": "pares mínimos: terminamos/terminaremos, bajamos/bajaremos, pedí/pediré, pongo/pondré, faltan/falta",
-    "andamio_escrito": "撤一级：动词行只给中文+时间+主语，不给词尾"
+    "andamio_escrito": "撤掉词尾提示后，变位形式对了（将来时），但人称两处错（它们 → -án、我们 → -emos）。下次动词行保留主语，并让他先写出主语代词再变（ellas → llegarán）",
+    "resultado": {
+      "oido": "7/10（pongó 多了重音算对）",
+      "palabras": "6/6（codigo 只差重音）",
+      "lectura": "4/4",
+      "habla": "2/3",
+      "escrito": "4/6"
+    },
+    "logro": "听写 -re- 四对全对：terminaremos / bajaremos / pediré（第一次）/ pondré（第一次）。② el montacargas、el patín 拼对",
+    "errores": [
+      "treminamos（字母顺序）",
+      "falta / faltan 两题顺序颠倒",
+      "④ segui ← sigue（seguir e→i）",
+      "⑤ llegará ← llegarán（它们）",
+      "⑤ terminaré ← terminaremos（我们）"
+    ]
   }
 }
