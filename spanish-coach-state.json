@@ -6155,5 +6155,11 @@
       ],
       "nota": "el inventario 11-22 起错了一周多，12-01、12-02 隔天连对 2 次"
     }
-  ]
+  ],
+  "dia_2026_12_02b": {
+    "estado": "publicado (加练，同日，不推进连对)",
+    "artifact": "https://claude.ai/artifact/QvpnzsuMotRaXeiAsWiUUQ",
+    "tema": "pares mínimos: terminamos/terminaremos, bajamos/bajaremos, pedí/pediré, pongo/pondré, faltan/falta",
+    "andamio_escrito": "撤一级：动词行只给中文+时间+主语，不给词尾"
+  }
 }
