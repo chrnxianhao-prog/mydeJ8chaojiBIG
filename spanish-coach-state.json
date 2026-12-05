@@ -1,10 +1,10 @@
 {
   "level": "A2",
-  "streak": 2,
-  "total_completed_days": 106,
+  "streak": 1,
+  "total_completed_days": 107,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-02",
+  "last_task_date": "2026-12-04",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2659,6 +2659,30 @@
       "error": "El montacargas segui sin batería",
       "correcto": "sigue",
       "nota": "seguir 是 e→i 变干：sigo / sigues / sigue / seguimos"
+    },
+    {
+      "fecha": "2026-12-04",
+      "error": "⑤ Hoy Don Ramiro llegará / Luis bajará（提示：过去 · él）",
+      "correcto": "llegó / bajó",
+      "nota": "给了主语代词 él，就直接套将来 -á，忘了先看时间。顺序：①先看时间（Hoy/Ayer → 过去，Mañana → 将来）②再看人称。过去 él = -ó，将来 él = -á"
+    },
+    {
+      "fecha": "2026-12-04",
+      "error": "④ Yo llego a las siete（要将来）",
+      "correcto": "Yo llegaré",
+      "nota": "yo 的将来 = 原形 + é"
+    },
+    {
+      "fecha": "2026-12-04",
+      "error": "vedrán（④⑤ 两次）",
+      "correcto": "vendrán",
+      "nota": "venir → ven-d-rán，n 别丢（跟 pondrán、tendrán 一家：n + d）"
+    },
+    {
+      "fecha": "2026-12-04",
+      "error": "El montacargas segui（第 2 次）；听写 seguimos → siquemos",
+      "correcto": "sigue / seguimos",
+      "nota": "seguir 变干：sigo / sigue（gu + e 读 ge），seguimos 保持 e。gu 发 g，不是 q"
     }
   ],
   "week_stats": {
@@ -3257,46 +3281,32 @@
       "word": "el montacargas",
       "module": "仓库",
       "date_wrong": "2026-12-02",
-      "correct_count": 0,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）；12-02 ② el monscarga，⑤ montacarga（漏 s）—— 说得出、拼不对：monta-car-gas，s 结尾",
-      "date_ok": "2026-11-28"
-    },
-    {
-      "word": "el chofer",
-      "module": "仓库",
-      "date_wrong": "2026-12-01",
       "correct_count": 1,
-      "nota": "司机。11-29 写成 el coche（车）；12-01 ② 写成 el chefar，⑤ 带中文提示写对了 —— o 和 e：cho-fer；12-02 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-02"
-    },
-    {
-      "word": "el patín",
-      "module": "仓库",
-      "date_wrong": "2026-11-29",
-      "correct_count": 1,
-      "nota": "手动液压搬运车（墨西哥仓库叫法，patín hidráulico）。学生对话里说成 la badin；12-01 隔天 ② ⑤ 都写对 → 1；12-02 ② 写对，但 ⑤ 同天写成 pantín（多了 n）→ 不移出，保持 1",
-      "date_ok": "2026-12-01"
+      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）；12-02 ② el monscarga，⑤ montacarga（漏 s）—— 说得出、拼不对：monta-car-gas，s 结尾；12-04 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-04"
     },
     {
       "word": "la batería",
       "module": "仓库",
       "date_wrong": "2026-12-02",
-      "correct_count": 0,
-      "nota": "电池。12-01 对话里说成 no tengo luz"
+      "correct_count": 1,
+      "nota": "电池。12-01 对话里说成 no tengo luz；12-04 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-04"
     },
     {
       "word": "el anaquel",
       "module": "仓库",
       "date_wrong": "2026-12-02",
-      "correct_count": 0,
-      "nota": "货架。建议贴便签的实物词，12-02 首次进页面"
+      "correct_count": 1,
+      "nota": "货架。建议贴便签的实物词，12-02 首次进页面；12-04 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-04"
     },
     {
       "word": "el pasillo",
       "module": "仓库",
       "date_wrong": "2026-12-03",
       "correct_count": 0,
-      "nota": "过道。12-03 新词"
+      "nota": "过道。12-03 新词；12-04 ② 写对、⑤ 写对（同页刚学，不计）"
     },
     {
       "word": "la rampa",
@@ -4731,7 +4741,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "新的一天：对话冷启动 la batería / el anaquel（不给提示）；继续盯人称（先说主语代词再变位）；⑤ 动词行保留主语、不给词尾"
+    "pendiente": "靶子：先看时间再看人称（él 过去 -ó vs 将来 -á 混排）；vendrán 的 n；seguir（sigue/seguimos）；对话冷启动 el pasillo / la rampa"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6180,6 +6190,14 @@
         "el inventario"
       ],
       "nota": "el inventario 11-22 起错了一周多，12-01、12-02 隔天连对 2 次"
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabras": [
+        "el chofer",
+        "el patín"
+      ],
+      "nota": "chofer 11-29 写成 el coche、12-01 el chefar；patín 11-29 说成 la badin —— 一周隔天连对 2 次"
     }
   ],
   "dia_2026_12_02b": {
@@ -6205,7 +6223,7 @@
     "dialogo": "Don Ramiro 电话：terminaremos a las seis（我们 ✓，刚在⑤错过）、mi compañero bajará（他 ✓）、自己说出 el montacargas。问题：el montacargas si tengo batería → sí tiene（主语是叉车）；la patín → el patín；最后一问没用将来时（Las pondremos en el piso）"
   },
   "dia_2026_12_03": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成（12-04 晚交）",
     "artifact": "https://claude.ai/artifact/4PXUNxBoDWPuhUhg2W4vta",
     "tema": "persona en el futuro (先说主语代词再变位) + seguir e→i + el pasillo / la rampa",
     "palabras_test": [
@@ -6228,6 +6246,24 @@
       "sigue",
       "seguimos"
     ],
-    "andamio_escrito": "动词行不给词尾，只给中文+时间+主语代词"
+    "andamio_escrito": "给主语代词后人称对了，但时间被忽略（过去行写成将来）。下次提示分两步写：「过去 → él → -ó」，把时态放第一位；混合过去/将来的行打乱顺序",
+    "resultado": {
+      "oido": "8/10",
+      "palabras": "6/6",
+      "lectura": "4/4",
+      "habla": "3/5 空",
+      "escrito": "3/6"
+    },
+    "logro": "听写人称四个 llegaré/llegará/llegaremos/llegarán 全对；② 6/6；③ 4/4；chofer / patín 出错题本",
+    "errores": [
+      "pondrá←pondrán",
+      "siquemos←seguimos",
+      "④ llego←llegaré",
+      "④ vedrán←vendrán",
+      "④ segui←sigue",
+      "⑤ llegará←llegó",
+      "⑤ bajará←bajó",
+      "⑤ vedrán←vendrán"
+    ]
   }
 }
