@@ -3314,6 +3314,20 @@
       "date_wrong": "2026-12-03",
       "correct_count": 0,
       "nota": "卸货台/坡台。12-03 新词（只在练习区，未进②）"
+    },
+    {
+      "word": "el encargado",
+      "module": "仓库",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "负责人。12-04 学生自我介绍时学到，12-05 首次进页面"
+    },
+    {
+      "word": "el turno",
+      "module": "仓库",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "班次。12-05 新词（只在练习区/阅读）"
     }
   ],
   "module_wrong_banks": {
@@ -4741,7 +4755,8 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "靶子：先看时间再看人称（él 过去 -ó vs 将来 -á 混排）；vendrán 的 n；seguir（sigue/seguimos）；对话冷启动 el pasillo / la rampa"
+    "pendiente": "靶子：先看时间再看人称（él 过去 -ó vs 将来 -á 混排）；vendrán 的 n；seguir（sigue/seguimos）；对话冷启动 el pasillo / la rampa",
+    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6269,5 +6284,31 @@
   },
   "perfil_extra": {
     "nombre_mexico": "Yinho（2026-12-04 学生说：在墨西哥大家叫他 Yinho；裸聊里角色可以叫他 Yinho / Don Yinho）"
+  },
+  "dia_2026_12_05": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/EXMbSh8Pvtu6vAUNMX35Uq",
+    "tema": "先看时间再看人称（él -ó / -á 混排）+ venir（vino/vendrá/vendrán）+ seguir + el encargado / el turno",
+    "palabras_test": [
+      "el montacargas",
+      "la batería",
+      "el anaquel",
+      "el pasillo",
+      "la rampa",
+      "el encargado"
+    ],
+    "dictado": [
+      "llegó",
+      "llegará",
+      "llegaron",
+      "llegarán",
+      "vino",
+      "vendrá",
+      "vendrán",
+      "sigue",
+      "seguimos",
+      "bajará"
+    ],
+    "andamio_escrito": "过去/将来打乱；提示按 ①时间→过去/将来 ②主语 写"
   }
 }
