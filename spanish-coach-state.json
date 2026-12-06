@@ -2683,6 +2683,12 @@
       "error": "El montacargas segui（第 2 次）；听写 seguimos → siquemos",
       "correcto": "sigue / seguimos",
       "nota": "seguir 变干：sigo / sigue（gu + e 读 ge），seguimos 保持 e。gu 发 g，不是 q"
+    },
+    {
+      "fecha": "2026-12-05",
+      "error": "Mañana fui a sacar la licencia",
+      "correcto": "Mañana iré",
+      "nota": "ir 的将来 = ir + é = iré（规则）；fui 是过去"
     }
   ],
   "week_stats": {
@@ -3328,6 +3334,48 @@
       "date_wrong": "2026-12-05",
       "correct_count": 0,
       "nota": "班次。12-05 新词（只在练习区/阅读）"
+    },
+    {
+      "word": "la cuenta",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "账户。专题页写成 cuanta（ue 写成 ua）"
+    },
+    {
+      "word": "la tarjeta de débito",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "借记卡。写成 trajeta（tar 顺序反）"
+    },
+    {
+      "word": "el cajero",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "取款机。听写 cajelo（r 听成 l），② 没写出"
+    },
+    {
+      "word": "la licencia de manejo",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "驾照。写成 liciencia（多了 i）"
+    },
+    {
+      "word": "el trámite",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "手续。② 没写出"
+    },
+    {
+      "word": "los documentos",
+      "module": "银行/驾照",
+      "date_wrong": "2026-12-05",
+      "correct_count": 0,
+      "nota": "材料、证件。④ 没想起来"
     }
   ],
   "module_wrong_banks": {
@@ -6313,7 +6361,7 @@
   },
   "tema_banco_2026_12_05": {
     "motivo": "学生：最近要去银行办银行卡，还有驾驶证，出点那方面的内容",
-    "estado": "publicado",
+    "estado": "完成",
     "artifact": "https://claude.ai/artifact/665M8dBGNB75zkkcET2gkt",
     "palabras": [
       "la cuenta",
@@ -6325,6 +6373,14 @@
       "el trámite",
       "despacio"
     ],
-    "nota": "专题页，不替代 d1205（d1205 仍待做）。批改后裸聊用银行柜台场景"
+    "nota": "专题页，不替代 d1205（d1205 仍待做）。批改后裸聊用银行柜台场景",
+    "resultado": {
+      "oido": "4/10",
+      "palabras": "1/6",
+      "lectura": "4/4",
+      "habla": "3/4 空",
+      "escrito": "5/6"
+    },
+    "nota2": "全是新词，拼写弱（cuanta/trajeta/liciencia/cajelo），但整句产出好：⑤ 5/6、④ abrir una cuenta / despacio 对。下次每日页的 ② 插 2 个银行词"
   }
 }
