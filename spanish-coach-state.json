@@ -6310,5 +6310,21 @@
       "bajará"
     ],
     "andamio_escrito": "过去/将来打乱；提示按 ①时间→过去/将来 ②主语 写"
+  },
+  "tema_banco_2026_12_05": {
+    "motivo": "学生：最近要去银行办银行卡，还有驾驶证，出点那方面的内容",
+    "estado": "publicado",
+    "artifact": "https://claude.ai/artifact/665M8dBGNB75zkkcET2gkt",
+    "palabras": [
+      "la cuenta",
+      "la tarjeta de débito",
+      "el comprobante de domicilio",
+      "el cajero",
+      "la licencia de manejo",
+      "la cita",
+      "el trámite",
+      "despacio"
+    ],
+    "nota": "专题页，不替代 d1205（d1205 仍待做）。批改后裸聊用银行柜台场景"
   }
 }
