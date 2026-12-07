@@ -6382,6 +6382,12 @@
       "escrito": "5/6"
     },
     "nota2": "全是新词，拼写弱（cuanta/trajeta/liciencia/cajelo），但整句产出好：⑤ 5/6、④ abrir una cuenta / despacio 对。下次每日页的 ② 插 2 个银行词",
-    "dialogo": "银行柜员：necesito una cuenta ✓、sí, aquí ✓；长句（días hábiles / sucursal）没全懂但抓住了卡没到，问 ¿hoy trajo la cuenta de débito? → ¿Hoy me dan la tarjeta de débito?（cuenta/tarjeta 混、trajo 用错）。没用救命句 ¿Puede hablar más despacio? / ¿Cuánto tiempo tarda? —— 下次逼他用"
+    "dialogo": "银行柜员：necesito una cuenta ✓、sí, aquí ✓；长句（días hábiles / sucursal）没全懂但抓住了卡没到，问 ¿hoy trajo la cuenta de débito? → ¿Hoy me dan la tarjeta de débito?（cuenta/tarjeta 混、trajo 用错）。没用救命句 ¿Puede hablar más despacio? / ¿Cuánto tiempo tarda? —— 下次逼他用",
+    "guia": {
+      "fecha": "2026-12-06",
+      "artifact": "https://claude.ai/artifact/39oFam9vDWbU2vTAhg3iiE",
+      "archivo": "攻略/银行卡和驾照攻略.html",
+      "nota": "按墨西哥城写的；学生住哪个州还没确认"
+    }
   }
 }

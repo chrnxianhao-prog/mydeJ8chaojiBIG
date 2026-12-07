@@ -1,0 +1,206 @@
+<title>办卡办驾照攻略</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a practical errand guide for a learner
+   IDEA the paper "ficha de turno" slip you pull at a Mexican bank or Semovi module
+   PICTURE two route strips (bank / licence) with numbered stops, drawn as ticket stubs
+   COLOUR white ground, near-black ink, deep green #0b6b4f fields, rosa mexicano #d6006f accent
+   TYPE Archivo 800 display + system sans (CJK-safe)
+   LAYOUT title + one-line verdict, then the two route strips full width; phone stacks stops vertically */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1412);--ink:light-dark(#14181a,#eef2ef);--soft:light-dark(#4a5552,#a9b6b1);--green:light-dark(#0b6b4f,#3fbf8f);--gfield:light-dark(#e6f2ed,#14271f);--rosa:light-dark(#d6006f,#ff5aa8);--line:light-dark(#d5dfdb,#2a3a33);--card:light-dark(#ffffff,#121c18)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font:800 clamp(32px,5vw,50px)/1.05 Archivo,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+h2{font:800 clamp(24px,3vw,32px)/1.1 Archivo,system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:18px;margin:26px 0 10px}
+.lede{font-size:17px;max-width:62ch;margin:0;color:var(--soft)}
+.lede b{color:var(--ink)}
+.hero{background:var(--gfield)}
+.routes{display:grid;gap:18px;margin-top:26px}
+.route{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px}
+.route header{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.route header b{font:800 20px Archivo,system-ui,sans-serif;color:var(--green)}
+.route header span{color:var(--soft);font-size:14px}
+.stops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0;position:relative}
+.stop{position:relative;border:1.5px dashed var(--line);border-radius:10px;padding:12px 10px 10px;background:var(--bg)}
+.stop .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font:800 15px Archivo,sans-serif;margin-bottom:6px}
+.stop:last-child .n{background:var(--rosa)}
+.stop p{margin:0;font-size:14.5px;line-height:1.45}
+.stop em{display:block;font-style:normal;color:var(--green);font-weight:600;font-size:13.5px;margin-top:4px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.check{list-style:none;padding:0;margin:0}
+.check li{padding:9px 0 9px 30px;border-bottom:1px solid var(--line);position:relative}
+.check li::before{content:"";position:absolute;left:2px;top:13px;width:16px;height:16px;border:2px solid var(--green);border-radius:4px}
+.check small{display:block;color:var(--soft);font-size:13.5px}
+.phr{display:grid;gap:8px}
+.ph{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:8px 10px;border-radius:10px;background:var(--gfield)}
+.ph button{width:44px;height:44px;border-radius:50%;border:none;background:var(--green);color:#fff;font-size:16px;cursor:pointer}
+.ph button:active{transform:scale(.94)}
+.ph button:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.ph .es{font-weight:650;font-size:16.5px}
+.ph .zh{color:var(--soft);font-size:14px}
+.them .ph{background:transparent;border:1px solid var(--line)}
+.them .ph button{background:var(--rosa)}
+.note{border-left:4px solid var(--rosa);padding:10px 14px;background:light-dark(#fff0f7,#2a1220);border-radius:0 10px 10px 0;margin:16px 0 0;font-size:15px}
+.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:8px 18px;margin:0}
+.vocab div{border-bottom:1px solid var(--line);padding:6px 0}
+.vocab dt{font-weight:650}
+.vocab dd{margin:0;color:var(--soft);font-size:14px}
+.sos{background:var(--green);color:#fff}
+.sos h2{color:#fff}
+.sos .ph{background:rgba(255,255,255,.12)}
+.sos .ph .zh{color:#d9efe6}
+.sos .ph button{background:#fff;color:#0b6b4f}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:8px 14px}
+.src{font-size:13.5px;color:var(--soft)}
+.src a{color:var(--green)}
+#voz{font-size:13.5px;color:var(--soft);margin-top:12px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.stops{grid-template-columns:minmax(0,1fr)}.stop{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:start}.stop .n{margin:0}}
+</style>
+
+<section class="band hero">
+  <div class="wrap">
+    <h1>办银行卡、办驾照：一步一步来</h1>
+    <p class="lede"><b>先上网查材料，再去现场取号办。</b>两件事都离不开<b>护照 + 居留卡 + 住址证明</b>。每一步要说的西语都在下面，点 ▶ 能听（用 Edge 打开是 Dalia 的声音）。</p>
+    <div class="routes">
+      <div class="route">
+        <header><b>🏦 银行卡</b><span>大约 1 小时，卡当天拿或几天后到</span></header>
+        <ol class="stops">
+          <li class="stop"><span class="n">1</span><p>官网或电话问清楚要什么材料<em>¿Qué documentos necesito?</em></p></li>
+          <li class="stop"><span class="n">2</span><p>去分行，门口机器取号<em>Tome un turno</em></p></li>
+          <li class="stop"><span class="n">3</span><p>跟客户经理说要开户<em>Quiero abrir una cuenta</em></p></li>
+          <li class="stop"><span class="n">4</span><p>交证件、签字、设 4 位密码<em>el NIP</em></p></li>
+          <li class="stop"><span class="n">5</span><p>拿卡，或等几天卡到分行<em>Su tarjeta llegará…</em></p></li>
+        </ol>
+      </div>
+      <div class="route">
+        <header><b>🚗 驾照（墨西哥城 A 类）</b><span>网上先做三件事，现场大约 1 小时</span></header>
+        <ol class="stops">
+          <li class="stop"><span class="n">1</span><p>注册 Llave CDMX 账号（要 CURP、手机、邮箱）<em>la cuenta Llave</em></p></li>
+          <li class="stop"><span class="n">2</span><p>第一次办：网上理论考试<em>el examen teórico</em></p></li>
+          <li class="stop"><span class="n">3</span><p>网上预约 + 用缴费单付钱<em>la cita · la línea de captura</em></p></li>
+          <li class="stop"><span class="n">4</span><p>去 Semovi 办理点：拍照、按指纹、签字<em>la foto · la huella · la firma</em></p></li>
+          <li class="stop"><span class="n">5</span><p>当场拿驾照<em>la licencia de manejo</em></p></li>
+        </ol>
+      </div>
+    </div>
+    <p id="voz"></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>🏦 银行卡：拿着居留卡去就行</h2>
+    <p class="lede">日常用的借记卡（tarjeta de débito），大多数银行要求<b>居留卡原件</b>。只有旅游签证的话，多数银行办不了。</p>
+    <div class="cols">
+      <div>
+        <h3>带齐这些</h3>
+        <ul class="check">
+          <li>护照 <small>el pasaporte</small></li>
+          <li>居留卡原件（临时或永久） <small>la tarjeta de residente</small></li>
+          <li>住址证明：近 3 个月的电费、水费或电话费单 <small>el comprobante de domicilio</small></li>
+          <li>墨西哥手机号，用来收短信验证码 <small>el número de celular</small></li>
+          <li>有就带上：CURP、RFC <small>有的账户类型要</small></li>
+          <li>一点现金，有的账户开户要先存一笔 <small>el depósito inicial</small></li>
+        </ul>
+        <p class="note">各家银行要求不一样，<b>出门前先打电话问</b>。也可以先在官网查「cuenta para extranjeros」。</p>
+      </div>
+      <div>
+        <h3>你要说的</h3>
+        <div class="phr" data-list="banco"></div>
+        <h3>柜员可能问你的</h3>
+        <div class="phr them" data-list="banco2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--gfield)">
+  <div class="wrap">
+    <h2>🚗 驾照：网上的事先做完，再去现场</h2>
+    <p class="lede">以<b>墨西哥城（CDMX）</b>为例。如果你住在墨西哥州（Edomex）或别的州，流程和费用都不一样，要看当地交通部门的官网。</p>
+    <div class="cols">
+      <div>
+        <h3>带齐这些</h3>
+        <ul class="check">
+          <li>有效的身份证件原件：护照 + 居留卡 <small>identificación oficial vigente</small></li>
+          <li>墨西哥城的住址证明，近 3 个月 <small>el comprobante de domicilio</small></li>
+          <li>CURP（注册 Llave 账号也要用） <small>la CURP</small></li>
+          <li>第一次办：理论考试通过的凭证 <small>la constancia del examen</small></li>
+          <li>打印的预约单 + 已付款的缴费单 <small>la cita · la línea de captura pagada</small></li>
+        </ul>
+        <h3>大概多少钱</h3>
+        <ul class="check">
+          <li>A 类 3 年驾照：大约 1,100 比索 <small>不同报道数字略有出入，以缴费单为准</small></li>
+          <li>永久驾照：1,500 比索，<b>据报道 2026-12-31 截止</b> <small>外国人的驾照有效期一般跟居留卡挂钩，能不能办永久的要现场问</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3>你要说的</h3>
+        <div class="phr" data-list="lic"></div>
+        <h3>工作人员可能说的</h3>
+        <div class="phr them" data-list="lic2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>现场会碰到的词</h2>
+    <dl class="vocab" id="vocab"></dl>
+  </div>
+</section>
+
+<section class="band sos">
+  <div class="wrap">
+    <h2>听不懂的时候，说这几句</h2>
+    <div class="phr grid3" data-list="sos"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap src">
+    <p>信息来自 2026 年 12 月的网络资料，规定会变，以银行和 Semovi 官网为准：
+      <a href="https://www.bbva.mx/personas/productos/cuentas/cuenta-bancaria-extranjeros.html">BBVA 外国人账户</a> ·
+      <a href="https://www.rankia.mx/blog/mejores-cuentas-mexico/4195755-como-abrir-cuenta-bancaria-mexico-siendo-extranjero">Rankia：外国人开户</a> ·
+      <a href="https://www.westernunion.com/blog/es/guia-para-abrir-una-cuenta-bancaria-en-mexico/">Western Union 开户指南</a> ·
+      <a href="https://www.unotv.com/estados/ciudad-de-mexico/como-prepararse-para-tramitar-la-licencia-de-conducir-en-la-cdmx/">UnoTV：第一次办驾照</a> ·
+      <a href="https://www.nmas.com.mx/ciudad-de-mexico/movilidad/tipos-licencia-conducir-cdmx-2026-y-cuales-son-vehiculos-permiten-manejar-costo-vigencia/">N+：驾照类型和费用</a> ·
+      <a href="https://politica.expansion.mx/cdmx/2026/11/12/licencia-permanente-cdmx-costo-tramite-requisitos-fecha-limite">Expansión：永久驾照截止日期</a> ·
+      <a href="https://www.tramitecadigital.com/vehiculos-y-conduccion/licencias-de-conducir/licencia-extranjeros/">外国人驾照</a>
+    </p>
+  </div>
+</section>
+
+<script>
+{
+const L={
+banco:[["Buenos días, quiero abrir una cuenta.","早上好，我想开个账户。"],["Necesito una tarjeta de débito.","我需要一张借记卡。"],["Soy extranjero. Aquí está mi pasaporte y mi tarjeta de residente.","我是外国人，这是我的护照和居留卡。"],["Este es mi comprobante de domicilio.","这是我的住址证明。"],["¿Hoy me dan la tarjeta?","今天能拿到卡吗？"],["¿Hay comisión cada mes?","每个月收手续费吗？"]],
+banco2:[["Tome un turno y espere, por favor.","请取个号，等一下。"],["¿Qué tipo de cuenta le interesa?","您想开哪种账户？"],["¿Me presta su identificación?","能给我看一下您的证件吗？"],["¿Cuál es su número de celular?","您的手机号是多少？"],["Escriba su NIP de cuatro números.","请输入 4 位数密码。"],["Su tarjeta llegará en cinco días hábiles.","您的卡 5 个工作日后到。"]],
+lic:[["Vengo por mi licencia de manejo. Tengo cita.","我来办驾照，我有预约。"],["Es mi primera vez. Ya pasé el examen.","我是第一次办，考试已经过了。"],["Aquí está mi línea de captura pagada.","这是我已经付款的缴费单。"],["Soy extranjero, aquí está mi tarjeta de residente.","我是外国人，这是我的居留卡。"],["¿Puedo sacar la licencia permanente?","我能办永久驾照吗？"]],
+lic2:[["Su comprobante de domicilio está vencido.","您的住址证明过期了。"],["Ponga su dedo aquí.","手指放这里。（按指纹）"],["Mire a la cámara, por favor.","请看镜头。"],["Firme en la pantalla.","在屏幕上签字。"],["Espere a que lo llamen.","等叫到您。"]],
+sos:[["¿Puede hablar más despacio, por favor?","您能说慢一点吗？"],["¿Me lo puede repetir?","能再说一遍吗？"],["¿Me lo puede escribir?","能写给我看吗？"],["No entiendo esta palabra.","这个词我不懂。"],["¿Qué documentos necesito?","我需要什么材料？"],["¿Cuánto tiempo tarda?","要多长时间？"]]
+};
+const V=[["la sucursal","分行"],["el turno / la ficha","排队的号"],["el ejecutivo de cuenta","客户经理"],["el NIP","卡密码（4 位）"],["el estado de cuenta","对账单"],["el depósito","存款"],["el retiro","取款"],["el cajero automático","取款机"],["la comisión","手续费"],["vencido","过期的"],["el módulo","（Semovi）办理点"],["la línea de captura","缴费单（带编号）"],["la huella","指纹"],["la cita","预约"],["días hábiles","工作日"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.querySelectorAll("[data-list]").forEach(box=>{
+  box.innerHTML=L[box.dataset.list].map(([es,zh])=>`<div class="ph"><button type="button" aria-label="听" data-t="${esc(es)}">▶</button><div><div class="es">${esc(es)}</div><div class="zh">${esc(zh)}</div></div></div>`).join("");
+});
+document.getElementById("vocab").innerHTML=V.map(([e,z])=>`<div><dt>${esc(e)}</dt><dd>${esc(z)}</dd></div>`).join("");
+let voz=null;
+const pick=()=>{try{const vs=speechSynthesis.getVoices();voz=vs.find(v=>/Dalia/i.test(v.name))||vs.find(v=>/es[-_]MX/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang))||null;document.getElementById("voz").textContent=voz?"🔊 声音："+voz.name:"没找到西语声音：用电脑上的 Edge 打开这页，就能听到 Dalia。";}catch(e){}};
+try{pick();speechSynthesis.onvoiceschanged=pick;}catch(e){document.getElementById("voz").textContent="这个浏览器不能朗读，换 Edge 打开试试。";}
+document.addEventListener("click",ev=>{
+  const b=ev.target.closest("button[data-t]");if(!b)return;
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(b.dataset.t);u.lang="es-MX";if(voz)u.voice=voz;u.rate=.85;speechSynthesis.speak(u);}catch(e){}
+});
+}
+</script>
