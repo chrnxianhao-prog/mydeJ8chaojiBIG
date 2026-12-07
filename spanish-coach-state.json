@@ -6389,5 +6389,18 @@
       "archivo": "攻略/银行卡和驾照攻略.html",
       "nota": "按墨西哥城写的；学生住哪个州还没确认"
     }
+  },
+  "tema_banco_2026_12_07": {
+    "motivo": "学生：「西班牙语学习啊，练习这方面的词不是你给我攻略啊」—— 要的是练词，不是生活攻略。以后学生说「攻略」先问清是不是要练习",
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/CtZoNmnHKs9tvSJNAPmuYQ",
+    "palabras_test": [
+      "la cuenta",
+      "la tarjeta de débito",
+      "el cajero",
+      "la licencia de manejo",
+      "el trámite",
+      "los documentos"
+    ]
   }
 }
