@@ -1,10 +1,10 @@
 {
   "level": "A2",
   "streak": 1,
-  "total_completed_days": 107,
+  "total_completed_days": 109,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-04",
+  "last_task_date": "2026-12-07",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2689,6 +2689,18 @@
       "error": "Mañana fui a sacar la licencia",
       "correcto": "Mañana iré",
       "nota": "ir 的将来 = ir + é = iré（规则）；fui 是过去"
+    },
+    {
+      "fecha": "2026-12-07",
+      "error": "⑤ ______ cita a las nueve（过去·那时有）→ 写成 tendré",
+      "correcto": "Tenía",
+      "nota": "三时态老问题：过去的背景/状态用未完成过去时 tenía（-ía），不是将来 tendré。③ 原文就有 Tenía cita"
+    },
+    {
+      "fecha": "2026-12-07",
+      "error": "⑤ Mañana ______ con otro recibo → 写成 recibo",
+      "correcto": "regresaré",
+      "nota": "提示写了「回来 regresar · 将来 · 我」，没看提示直接抄了后面的名词"
     }
   ],
   "week_stats": {
@@ -3339,43 +3351,45 @@
       "word": "la cuenta",
       "module": "银行/驾照",
       "date_wrong": "2026-12-05",
-      "correct_count": 0,
-      "nota": "账户。专题页写成 cuanta（ue 写成 ua）"
+      "correct_count": 1,
+      "nota": "账户。专题页写成 cuanta（ue 写成 ua）；12-07 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-07"
     },
     {
       "word": "la tarjeta de débito",
       "module": "银行/驾照",
       "date_wrong": "2026-12-05",
-      "correct_count": 0,
-      "nota": "借记卡。写成 trajeta（tar 顺序反）"
+      "correct_count": 1,
+      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-07"
     },
     {
       "word": "el cajero",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
+      "date_wrong": "2026-12-07",
       "correct_count": 0,
-      "nota": "取款机。听写 cajelo（r 听成 l），② 没写出"
+      "nota": "取款机。听写 cajelo（r 听成 l），② 没写出；12-07 听写对了，② 只写出 el c（中文→西语想不起来）"
     },
     {
       "word": "la licencia de manejo",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
+      "date_wrong": "2026-12-07",
       "correct_count": 0,
-      "nota": "驾照。写成 liciencia（多了 i）"
+      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面"
     },
     {
       "word": "el trámite",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
+      "date_wrong": "2026-12-07",
       "correct_count": 0,
-      "nota": "手续。② 没写出"
+      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出"
     },
     {
       "word": "los documentos",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
+      "date_wrong": "2026-12-07",
       "correct_count": 0,
-      "nota": "材料、证件。④ 没想起来"
+      "nota": "材料、证件。④ 没想起来；12-07 听写 documendos（t 写成 d），② los di，④ 没想起来"
     }
   ],
   "module_wrong_banks": {
@@ -4803,7 +4817,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "靶子：先看时间再看人称（él 过去 -ó vs 将来 -á 混排）；vendrán 的 n；seguir（sigue/seguimos）；对话冷启动 el pasillo / la rampa",
+    "pendiente": "银行词继续：cajero / licencia / trámite / documentos 进下一份 ② 和快答；tenía vs tendré；仓库 Día 108（d1205）还没做",
     "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以"
   },
   "dia_2026_10_01b": {
@@ -6392,7 +6406,7 @@
   },
   "tema_banco_2026_12_07": {
     "motivo": "学生：「西班牙语学习啊，练习这方面的词不是你给我攻略啊」—— 要的是练词，不是生活攻略。以后学生说「攻略」先问清是不是要练习",
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成（12-07 晚）",
     "artifact": "https://claude.ai/artifact/CtZoNmnHKs9tvSJNAPmuYQ",
     "palabras_test": [
       "la cuenta",
@@ -6401,6 +6415,14 @@
       "la licencia de manejo",
       "el trámite",
       "los documentos"
-    ]
+    ],
+    "resultado": {
+      "oido": "7/10（tramite、camara 只差重音）",
+      "palabras": "2/6",
+      "lectura": "4/4",
+      "habla": "3/5 空",
+      "escrito": "3/6"
+    },
+    "nota2": "cuenta / tarjeta 隔天写对；cajero 能听写不能从中文想出来；licencia 连拼错 3 次；documentos 想不起来。整句和阅读稳（4/4 两次）"
   }
 }
