@@ -1,10 +1,10 @@
 {
   "level": "A2",
   "streak": 1,
-  "total_completed_days": 109,
+  "total_completed_days": 110,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-07",
+  "last_task_date": "2026-12-08",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2701,6 +2701,24 @@
       "error": "⑤ Mañana ______ con otro recibo → 写成 recibo",
       "correcto": "regresaré",
       "nota": "提示写了「回来 regresar · 将来 · 我」，没看提示直接抄了后面的名词"
+    },
+    {
+      "fecha": "2026-12-08",
+      "error": "sigue → segue / segui（第 3 次）",
+      "correcto": "sigue",
+      "nota": "seguir 变 i：s-i-gue。只有 nosotros 保持 e：seguimos"
+    },
+    {
+      "fecha": "2026-12-08",
+      "error": "⑤ Ayer ______ tarde → llegará（第 2 次）；Mañana Don Ramiro ______ → vengó",
+      "correcto": "llegó / vendrá",
+      "nota": "听写里 llegó/llegará 全对 → 耳朵会分，写的时候没先看时间。下次 ⑤ 让他先在括号里写「过去/将来」再填"
+    },
+    {
+      "fecha": "2026-12-08",
+      "error": "听写 bajará → bajaran；vino → veno",
+      "correcto": "bajará / vino",
+      "nota": "él 不带 n；venir 过去 vino（i）"
     }
   ],
   "week_stats": {
@@ -3296,49 +3314,27 @@
       "note": "当天3/3全对但按规则不计connect，需隔天复测"
     },
     {
-      "word": "el montacargas",
-      "module": "仓库",
-      "date_wrong": "2026-12-02",
-      "correct_count": 1,
-      "nota": "叉车（10-27 学过），11-24 只写了 el。monta + cargas；11-26 又没写出 —— 连错 3-4 次，下次先放回①看着字学再考；11-29 隔天又忘（前一天看着学完对了）；12-01 ② 只写 el mon，⑤ 写成 monsgarca —— 拆开记 monta（装）+ cargas（货）；12-02 ② el monscarga，⑤ montacarga（漏 s）—— 说得出、拼不对：monta-car-gas，s 结尾；12-04 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-04"
-    },
-    {
-      "word": "la batería",
-      "module": "仓库",
-      "date_wrong": "2026-12-02",
-      "correct_count": 1,
-      "nota": "电池。12-01 对话里说成 no tengo luz；12-04 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-04"
-    },
-    {
-      "word": "el anaquel",
-      "module": "仓库",
-      "date_wrong": "2026-12-02",
-      "correct_count": 1,
-      "nota": "货架。建议贴便签的实物词，12-02 首次进页面；12-04 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-04"
-    },
-    {
       "word": "el pasillo",
       "module": "仓库",
       "date_wrong": "2026-12-03",
-      "correct_count": 0,
-      "nota": "过道。12-03 新词；12-04 ② 写对、⑤ 写对（同页刚学，不计）"
+      "correct_count": 1,
+      "nota": "过道。12-03 新词；12-04 ② 写对、⑤ 写对（同页刚学，不计）；12-08 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-08"
     },
     {
       "word": "la rampa",
       "module": "仓库",
       "date_wrong": "2026-12-03",
-      "correct_count": 0,
-      "nota": "卸货台/坡台。12-03 新词（只在练习区，未进②）"
+      "correct_count": 1,
+      "nota": "卸货台/坡台。12-03 新词（只在练习区，未进②）；12-08 隔天 ② ④ ⑤ 都写对 → 1",
+      "date_ok": "2026-12-08"
     },
     {
       "word": "el encargado",
       "module": "仓库",
       "date_wrong": "2026-12-05",
       "correct_count": 0,
-      "nota": "负责人。12-04 学生自我介绍时学到，12-05 首次进页面"
+      "nota": "负责人。12-04 学生自我介绍时学到，12-05 首次进页面；12-08 ② 写对（同页刚学，不计；页面因双空格判错，已修模板）；⑤ 打成 encardo"
     },
     {
       "word": "el turno",
@@ -4817,8 +4813,9 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "银行词继续：cajero / licencia / trámite / documentos 进下一份 ② 和快答；tenía vs tendré；仓库 Día 108（d1205）还没做",
-    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以"
+    "pendiente": "⑤ 每个动词行先让他标「过去/将来」再填；sigue；银行词 cajero / licencia / trámite / documentos 进 ②；对话冷启动 el encargado / el pasillo",
+    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以",
+    "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
   "dia_2026_10_01b": {
     "fecha": "2026-10-01（墨城），当天正式那一页",
@@ -6275,6 +6272,15 @@
         "el patín"
       ],
       "nota": "chofer 11-29 写成 el coche、12-01 el chefar；patín 11-29 说成 la badin —— 一周隔天连对 2 次"
+    },
+    {
+      "fecha": "2026-12-08",
+      "palabras": [
+        "el montacargas",
+        "la batería",
+        "el anaquel"
+      ],
+      "nota": "montacargas 从 11-24 只写 el 到隔天连对 2 次；batería / anaquel 12-02 新词"
     }
   ],
   "dia_2026_12_02b": {
@@ -6348,7 +6354,7 @@
     "nombre_mexico": "Yinho（2026-12-04 学生说：在墨西哥大家叫他 Yinho；裸聊里角色可以叫他 Yinho / Don Yinho）"
   },
   "dia_2026_12_05": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成（12-08 晚交）",
     "artifact": "https://claude.ai/artifact/EXMbSh8Pvtu6vAUNMX35Uq",
     "tema": "先看时间再看人称（él -ó / -á 混排）+ venir（vino/vendrá/vendrán）+ seguir + el encargado / el turno",
     "palabras_test": [
@@ -6371,7 +6377,23 @@
       "seguimos",
       "bajará"
     ],
-    "andamio_escrito": "过去/将来打乱；提示按 ①时间→过去/将来 ②主语 写"
+    "andamio_escrito": "过去/将来打乱；提示按 ①时间→过去/将来 ②主语 写",
+    "resultado": {
+      "oido": "7/10",
+      "palabras": "6/6（encargado 双空格被页面误判，按对算）",
+      "lectura": "3/4",
+      "habla": "3/5 空（④1 第二空漏答）",
+      "escrito": "3/6"
+    },
+    "errores": [
+      "veno",
+      "segue",
+      "bajaran",
+      "④ segue",
+      "⑤ vengó←vendrá",
+      "⑤ llegará←llegó",
+      "⑤ encardo"
+    ]
   },
   "tema_banco_2026_12_05": {
     "motivo": "学生：最近要去银行办银行卡，还有驾驶证，出点那方面的内容",
