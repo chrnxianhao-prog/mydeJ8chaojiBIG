@@ -4814,7 +4814,7 @@
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
     "pendiente": "⑤ 每个动词行先让他标「过去/将来」再填；sigue；银行词 cajero / licencia / trámite / documentos 进 ②；对话冷启动 el encargado / el pasillo",
-    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以",
+    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
   "dia_2026_10_01b": {
@@ -6448,5 +6448,31 @@
     },
     "nota2": "cuenta / tarjeta 隔天写对；cajero 能听写不能从中文想出来；licencia 连拼错 3 次；documentos 想不起来。整句和阅读稳（4/4 两次）",
     "dialogo": "驾照办理点：vengo por mi licencia de manejo ✓（整句）；听懂 vencido / de hace cinco meses，还反驳 este comprobante es de hace cinco días（套用阅读句型）。改：primero vez → primera vez；si traigo → Sí, lo traigo todo；por que → ¿Por qué?"
+  },
+  "dia_2026_12_09": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/MWzqNK4HaHRoPE17iXMybj",
+    "tema": "tres tiempos (ayer / todos los días / mañana) + pretérito yo -é/-í + seguir + repaso banco",
+    "palabras_test": [
+      "el cajero",
+      "la licencia de manejo",
+      "el trámite",
+      "los documentos",
+      "el pasillo",
+      "el encargado"
+    ],
+    "dictado": [
+      "movió",
+      "moví",
+      "moveremos",
+      "llegamos",
+      "llegaremos",
+      "sigue",
+      "siguen",
+      "abrimos",
+      "cajero",
+      "documentos"
+    ],
+    "andamio_escrito": "动词行要求先写 过/现/将 再写词"
   }
 }
