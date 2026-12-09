@@ -6393,7 +6393,8 @@
       "⑤ vengó←vendrá",
       "⑤ llegará←llegó",
       "⑤ encardo"
-    ]
+    ],
+    "dialogo": "冷启动：描述引出 el encargado、el pasillo 都自己说出。改：dice es → Se dice / Se llama；llegaremos … todos los días → Llegamos（习惯用现在时）；movié otro lugar → Ya las moví a otro lugar（mover 过去 yo = moví）"
   },
   "tema_banco_2026_12_05": {
     "motivo": "学生：最近要去银行办银行卡，还有驾驶证，出点那方面的内容",
