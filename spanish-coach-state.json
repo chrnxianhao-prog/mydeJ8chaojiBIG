@@ -1,10 +1,10 @@
 {
   "level": "A2",
-  "streak": 1,
-  "total_completed_days": 110,
+  "streak": 2,
+  "total_completed_days": 111,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-08",
+  "last_task_date": "2026-12-09",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2719,6 +2719,24 @@
       "error": "听写 bajará → bajaran；vino → veno",
       "correcto": "bajará / vino",
       "nota": "él 不带 n；venir 过去 vino（i）"
+    },
+    {
+      "fecha": "2026-12-09",
+      "error": "sigue → segui（第 4 次，听写也错）；siguen → sigueron",
+      "correcto": "sigue / siguen",
+      "nota": "换钩子：seguir 跟 pedir 一样 e→i：pide → sigue，piden → siguen。他 pide 早就会了"
+    },
+    {
+      "fecha": "2026-12-09",
+      "error": "④ Todos los días llegaremos；⑤ Todos los días yo llegó",
+      "correcto": "llegamos / llego",
+      "nota": "每天 = 现在时还没建立；yo 现在 = -o（llego），他把 -ó 当成 yo"
+    },
+    {
+      "fecha": "2026-12-09",
+      "error": "⑤ Ayer Luis mové；听写 movió → moveo",
+      "correcto": "movió",
+      "nota": "él 过去 -er 动词 = -ió（movió, comió），不是 -é"
     }
   ],
   "week_stats": {
@@ -3314,14 +3332,6 @@
       "note": "当天3/3全对但按规则不计connect，需隔天复测"
     },
     {
-      "word": "el pasillo",
-      "module": "仓库",
-      "date_wrong": "2026-12-03",
-      "correct_count": 1,
-      "nota": "过道。12-03 新词；12-04 ② 写对、⑤ 写对（同页刚学，不计）；12-08 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-08"
-    },
-    {
       "word": "la rampa",
       "module": "仓库",
       "date_wrong": "2026-12-03",
@@ -3333,8 +3343,9 @@
       "word": "el encargado",
       "module": "仓库",
       "date_wrong": "2026-12-05",
-      "correct_count": 0,
-      "nota": "负责人。12-04 学生自我介绍时学到，12-05 首次进页面；12-08 ② 写对（同页刚学，不计；页面因双空格判错，已修模板）；⑤ 打成 encardo"
+      "correct_count": 1,
+      "nota": "负责人。12-04 学生自我介绍时学到，12-05 首次进页面；12-08 ② 写对（同页刚学，不计；页面因双空格判错，已修模板）；⑤ 打成 encardo；12-09 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-09"
     },
     {
       "word": "el turno",
@@ -3363,29 +3374,31 @@
       "word": "el cajero",
       "module": "银行/驾照",
       "date_wrong": "2026-12-07",
-      "correct_count": 0,
-      "nota": "取款机。听写 cajelo（r 听成 l），② 没写出；12-07 听写对了，② 只写出 el c（中文→西语想不起来）"
+      "correct_count": 1,
+      "nota": "取款机。听写 cajelo（r 听成 l），② 没写出；12-07 听写对了，② 只写出 el c（中文→西语想不起来）；12-09 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-09"
     },
     {
       "word": "la licencia de manejo",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-07",
+      "date_wrong": "2026-12-09",
       "correct_count": 0,
-      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面"
+      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面；12-09 ② la licen de manejo（后半想不起来）"
     },
     {
       "word": "el trámite",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-07",
+      "date_wrong": "2026-12-09",
       "correct_count": 0,
-      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出"
+      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出；12-09 ② 只写 el t"
     },
     {
       "word": "los documentos",
       "module": "银行/驾照",
       "date_wrong": "2026-12-07",
-      "correct_count": 0,
-      "nota": "材料、证件。④ 没想起来；12-07 听写 documendos（t 写成 d），② los di，④ 没想起来"
+      "correct_count": 1,
+      "nota": "材料、证件。④ 没想起来；12-07 听写 documendos（t 写成 d），② los di，④ 没想起来；12-09 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-09"
     }
   ],
   "module_wrong_banks": {
@@ -4813,7 +4826,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "⑤ 每个动词行先让他标「过去/将来」再填；sigue；银行词 cajero / licencia / trámite / documentos 进 ②；对话冷启动 el encargado / el pasillo",
+    "pendiente": "退一级：⑤ 动词给二选一；专练 yo 现在 -o vs él 过去 -ó（llego / llegó、muevo / movió）；sigue 用 pide 钩子；licencia / trámite 继续；对话冷启动 el cajero / los documentos",
     "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
@@ -6281,6 +6294,13 @@
         "el anaquel"
       ],
       "nota": "montacargas 从 11-24 只写 el 到隔天连对 2 次；batería / anaquel 12-02 新词"
+    },
+    {
+      "fecha": "2026-12-09",
+      "palabras": [
+        "el pasillo"
+      ],
+      "nota": "pasillo 12-03 新词，冷启动自己说出 + 隔天连对"
     }
   ],
   "dia_2026_12_02b": {
@@ -6450,7 +6470,7 @@
     "dialogo": "驾照办理点：vengo por mi licencia de manejo ✓（整句）；听懂 vencido / de hace cinco meses，还反驳 este comprobante es de hace cinco días（套用阅读句型）。改：primero vez → primera vez；si traigo → Sí, lo traigo todo；por que → ¿Por qué?"
   },
   "dia_2026_12_09": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成",
     "artifact": "https://claude.ai/artifact/MWzqNK4HaHRoPE17iXMybj",
     "tema": "tres tiempos (ayer / todos los días / mañana) + pretérito yo -é/-í + seguir + repaso banco",
     "palabras_test": [
@@ -6473,6 +6493,26 @@
       "cajero",
       "documentos"
     ],
-    "andamio_escrito": "动词行要求先写 过/现/将 再写词"
+    "andamio_escrito": "撤太快了：三个时间 + 三个人称一起混，动词行错一半，也没照要求写 过/现/将。下次退一级：动词行给二选一（llego / llegó），一次只混两个时间",
+    "resultado": {
+      "oido": "6/10",
+      "palabras": "4/6",
+      "lectura": "4/4",
+      "habla": "2/5 空（1b 漏答）",
+      "escrito": "3/6"
+    },
+    "errores": [
+      "moveo",
+      "moviemos",
+      "segui",
+      "habimos",
+      "licen",
+      "el t",
+      "④ sigueron",
+      "④ llegaremos←llegamos",
+      "⑤ mové←movió",
+      "⑤ llegó←llego",
+      "⑤ olvido←documentos"
+    ]
   }
 }
