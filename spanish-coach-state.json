@@ -6515,5 +6515,31 @@
       "⑤ olvido←documentos"
     ],
     "dialogo": "Luis：冷启动描述引出 el cajero ✓；Llego a las nueve también（yo 现在 -o ✓，刚在⑤错过）；Llegó a las nueve media, trajo 20 tarimas（él 过去 ✓ + 不规则 trajo ✓）。只改 nueve media → nueve y media。对话里时态全对，书面题错 → 书面混排太难，对话里一问一答时间明确就对"
+  },
+  "dia_2026_12_10": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/8rDEavWhF1irBbugyPwmne",
+    "tema": "退一级：yo 每天 -o vs él 昨天 -ó/-ió + seguir（pide 钩子）+ licencia / trámite",
+    "palabras_test": [
+      "la licencia de manejo",
+      "el trámite",
+      "el cajero",
+      "los documentos",
+      "el encargado",
+      "la rampa"
+    ],
+    "dictado": [
+      "llego",
+      "llegó",
+      "muevo",
+      "movió",
+      "trabajo",
+      "trabajó",
+      "sigue",
+      "siguen",
+      "pide",
+      "piden"
+    ],
+    "andamio_escrito": "退一级：动词全部二选一"
   }
 }
