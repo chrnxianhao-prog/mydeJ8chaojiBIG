@@ -6607,6 +6607,7 @@
       "el←el turno",
       "⑤ levaté←levanté"
     ],
-    "andamio_escrito": "二选一 + 「先看主语、每天还是那一次」提示 → 时态全对。下次试着撤到「只给原形 + 主语 + 时间」，但只撤一半的行"
+    "andamio_escrito": "二选一 + 「先看主语、每天还是那一次」提示 → 时态全对。下次试着撤到「只给原形 + 主语 + 时间」，但只撤一半的行",
+    "dialogo": "银行：el turno 没想起来（说 mi número es 099，已在角色里 recast）；la tarjeta 描述引出 ✓。自己用了 me gustaría（礼貌）✓，但 me gustaría … abriría 叠了条件式 → Me gustaría abrir / La próxima semana abriré。ahora no abro → Todavía no abro（墨西哥口语可以）/ Todavía no tengo cuenta"
   }
 }
