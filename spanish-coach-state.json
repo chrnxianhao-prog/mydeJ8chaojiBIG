@@ -4821,7 +4821,7 @@
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
     "pendiente": "p/b、t/d 不送气辨音（pide≠bite）；llego（我）vs llegó（他）书面专项；licencia 拆音节抄写；trámite / documentos；对话冷启动 licencia / trámite",
-    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija",
+    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija；Pague en la caja → queja（句末 caja 老问题），改 Pague aquí",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
   "dia_2026_10_01b": {
@@ -6566,5 +6566,31 @@
       "⑤ lincecia"
     ],
     "dialogo": "Luis：描述引出 la licencia de manejo（口头想得起来，拼成 lincecia de mejo）、el trámite、los documentos 都自己说出 ✓。但 Llegó a la bodega a las nueve todos los días（yo）—— 又是 llegó。怀疑手机输入法联想自动补重音，已问学生"
+  },
+  "dia_2026_12_12b": {
+    "estado": "publicado (加练；licencia/trámite/documentos 同日不计，cuenta/tarjeta/turno 跨日照算)",
+    "artifact": "https://claude.ai/artifact/XvqB34NnkET52FWwawiEfG",
+    "tema": "p/t no aspiradas (pide≠bite) + yo presente sin acento vs él pretérito + licencia",
+    "palabras_test": [
+      "la licencia de manejo",
+      "el trámite",
+      "los documentos",
+      "la cuenta",
+      "la tarjeta de débito",
+      "el turno"
+    ],
+    "dictado": [
+      "pide",
+      "piden",
+      "sigue",
+      "siguen",
+      "pongo",
+      "paga",
+      "patín",
+      "tarima",
+      "tengo",
+      "puerta"
+    ],
+    "nota": "学生确认 llegó 的重音是自己加的，不是输入法"
   }
 }
