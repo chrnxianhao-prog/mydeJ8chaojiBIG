@@ -3352,24 +3352,16 @@
     {
       "word": "el turno",
       "module": "仓库",
-      "date_wrong": "2026-12-05",
+      "date_wrong": "2026-12-12",
       "correct_count": 0,
-      "nota": "班次。12-05 新词（只在练习区/阅读）"
-    },
-    {
-      "word": "la cuenta",
-      "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
-      "correct_count": 1,
-      "nota": "账户。专题页写成 cuanta（ue 写成 ua）；12-07 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-07"
+      "nota": "班次。12-05 新词（只在练习区/阅读）；12-12 ② 只写 el"
     },
     {
       "word": "la tarjeta de débito",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-05",
-      "correct_count": 1,
-      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1",
+      "date_wrong": "2026-12-12",
+      "correct_count": 0,
+      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1；12-12 写成 la traje de（tar 又反了）→ 归 0",
       "date_ok": "2026-12-07"
     },
     {
@@ -3377,14 +3369,14 @@
       "module": "银行/驾照",
       "date_wrong": "2026-12-12",
       "correct_count": 0,
-      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面；12-09 ② la licen de manejo（后半想不起来）；12-12 la lincetema de majano、⑤ lincecia（第 5 次）—— 拼写固化错，要专门拆音节抄写"
+      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面；12-09 ② la licen de manejo（后半想不起来）；12-12 la lincetema de majano、⑤ lincecia（第 5 次）—— 拼写固化错，要专门拆音节抄写；12-12 加练 lincencia（多了 n，但 cen-cia 对了，比前几次近）"
     },
     {
       "word": "el trámite",
       "module": "银行/驾照",
       "date_wrong": "2026-12-12",
       "correct_count": 0,
-      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出；12-09 ② 只写 el t；12-12 只写 el trá"
+      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出；12-09 ② 只写 el t；12-12 只写 el trá；12-12 加练 trámte（漏 i）"
     },
     {
       "word": "los documentos",
@@ -4820,7 +4812,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "p/b、t/d 不送气辨音（pide≠bite）；llego（我）vs llegó（他）书面专项；licencia 拆音节抄写；trámite / documentos；对话冷启动 licencia / trámite",
+    "pendiente": "撤半级支架（一半动词行只给原形）；tarjeta / turno / licencia / trámite；对话冷启动 la tarjeta / el turno",
     "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija；Pague en la caja → queja（句末 caja 老问题），改 Pague aquí",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
@@ -6304,6 +6296,13 @@
         "el cajero"
       ],
       "nota": "cajero / encargado / rampa 隔天连对 2 次"
+    },
+    {
+      "fecha": "2026-12-12",
+      "palabras": [
+        "la cuenta"
+      ],
+      "nota": "cuenta 12-05 写 cuanta，12-07、12-12 隔天连对"
     }
   ],
   "dia_2026_12_02b": {
@@ -6568,7 +6567,7 @@
     "dialogo": "Luis：描述引出 la licencia de manejo（口头想得起来，拼成 lincecia de mejo）、el trámite、los documentos 都自己说出 ✓。但 Llegó a la bodega a las nueve todos los días（yo）—— 又是 llegó。怀疑手机输入法联想自动补重音，已问学生"
   },
   "dia_2026_12_12b": {
-    "estado": "publicado (加练；licencia/trámite/documentos 同日不计，cuenta/tarjeta/turno 跨日照算)",
+    "estado": "完成（同日加练）",
     "artifact": "https://claude.ai/artifact/XvqB34NnkET52FWwawiEfG",
     "tema": "p/t no aspiradas (pide≠bite) + yo presente sin acento vs él pretérito + licencia",
     "palabras_test": [
@@ -6591,6 +6590,23 @@
       "tengo",
       "puerta"
     ],
-    "nota": "学生确认 llegó 的重音是自己加的，不是输入法"
+    "nota": "学生确认 llegó 的重音是自己加的，不是输入法",
+    "resultado": {
+      "oido": "9/10",
+      "palabras": "2/6",
+      "lectura": "4/4",
+      "habla": "3/3",
+      "escrito": "5/6（levaté 拼写，时态全对）"
+    },
+    "logro": "pide / piden / sigue / siguen 听写全对（讲了 p 不送气后立刻见效）；④ llego / llegó / pide 全对；⑤ llego（每天）/ llegué（那一次）/ esperé / fui 全对",
+    "errores": [
+      "pruta←puerta",
+      "lincencia",
+      "trámte",
+      "la traje de←tarjeta de débito",
+      "el←el turno",
+      "⑤ levaté←levanté"
+    ],
+    "andamio_escrito": "二选一 + 「先看主语、每天还是那一次」提示 → 时态全对。下次试着撤到「只给原形 + 主语 + 时间」，但只撤一半的行"
   }
 }
