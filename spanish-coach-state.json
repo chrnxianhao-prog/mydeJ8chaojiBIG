@@ -4834,7 +4834,7 @@
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
     "pendiente": "⑤ 4 行不给选项（不规则注明）；不规则过去不带重音（puso/tuvo/vino/hizo/trajo）；gué；trámite；对话冷启动 la factura / el trámite",
-    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija；Pague en la caja → queja（句末 caja 老问题），改 Pague aquí；dejé 单词念不出（Digo de G），改短语；llego 听写要 refija（会被念成 llegó）",
+    "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija；Pague en la caja → queja（句末 caja 老问题），改 Pague aquí；dejé 单词念不出（Digo de G），改短语；llego 听写要 refija（会被念成 llegó）；hizo 听写要 refija",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
   "dia_2026_10_01b": {
@@ -6673,5 +6673,31 @@
       "⑤ venó←vino"
     ],
     "dialogo": "Don Ramiro：冷启动描述引出 la factura ✓；没听懂时用了 ¿Mande?（墨西哥说法）✓。真事：今天去办驾照等了九个小时，拿到 3 年期驾照（同事的更久）。改：hoy voy → hoy fui；esperemos → esperé / esperamos；yo solo tres años → la mía solo dura tres años；companero → compañero"
+  },
+  "dia_2026_12_14": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/VaUkySx37qjFofa7xmrpjA",
+    "tema": "pretérito irregular sin acento (trajo/hizo/vino) vs regular -ó + gué + ya pasó → pretérito；阅读=他拿驾照那天",
+    "palabras_test": [
+      "el trámite",
+      "la factura",
+      "la licencia de manejo",
+      "la tarjeta de débito",
+      "el turno",
+      "los documentos"
+    ],
+    "dictado": [
+      "puso",
+      "tuvo",
+      "vino",
+      "hizo",
+      "trajo",
+      "fue",
+      "llegué",
+      "pagué",
+      "llegó",
+      "movió"
+    ],
+    "andamio_escrito": "4 行不给选项（不规则注明），2 行二选一"
   }
 }
