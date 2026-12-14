@@ -6394,7 +6394,8 @@
     "dialogo": "Don Ramiro 到卸货台：冷启动描述引出 la rampa、el pasillo（新词隔天自己说出）。自己安排分工：xiaochen firma / bajará es tuyo / subir hablas con max。改：Usted las bajará；Para subirlas, hable con Max；yo no sabe que hablas → No entiendo / No sé de qué habla"
   },
   "perfil_extra": {
-    "nombre_mexico": "Yinho（2026-12-04 学生说：在墨西哥大家叫他 Yinho；裸聊里角色可以叫他 Yinho / Don Yinho）"
+    "nombre_mexico": "Yinho（2026-12-04 学生说：在墨西哥大家叫他 Yinho；裸聊里角色可以叫他 Yinho / Don Yinho）",
+    "licencia": "2026-12-13 拿到墨西哥驾照（3 年期），在办事处等了九个小时"
   },
   "dia_2026_12_05": {
     "estado": "完成（12-08 晚交）",
@@ -6670,6 +6671,7 @@
       "tuvó",
       "el tráto←el trámite",
       "⑤ venó←vino"
-    ]
+    ],
+    "dialogo": "Don Ramiro：冷启动描述引出 la factura ✓；没听懂时用了 ¿Mande?（墨西哥说法）✓。真事：今天去办驾照等了九个小时，拿到 3 年期驾照（同事的更久）。改：hoy voy → hoy fui；esperemos → esperé / esperamos；yo solo tres años → la mía solo dura tres años；companero → compañero"
   }
 }
