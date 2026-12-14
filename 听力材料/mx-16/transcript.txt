@@ -1,0 +1,24 @@
+﻿
+寒暄与沟通
+00:00  Hola, ¿qué tal?  你好，最近怎么样？
+00:11  Muy bien, gracias. ¿Y tú?  挺好的，谢谢。你呢？
+00:27  Estoy aprendiendo español.  我在学西班牙语。
+00:41  ¿Puede hablar más despacio, por favor?  麻烦您说慢一点好吗？
+
+点餐
+00:58  ¿Qué me recomienda?  您推荐什么？
+01:09  Me da dos tacos al pastor, por favor.  请给我两个烤猪肉塔可。
+01:26  Sin cebolla, por favor.  请别放洋葱。
+01:40  Para llevar, por favor.  请帮我打包带走。
+
+购物
+01:54  ¿Cuánto cuesta este?  这个多少钱？
+02:06  ¿Tiene otro color?  还有别的颜色吗？
+02:17  Me llevo este.  我就买这个。
+02:28  ¿Puedo pagar con tarjeta?  可以刷卡吗？
+
+问路与乘车
+02:41  Disculpe, ¿dónde está el metro?  打扰一下，地铁站在哪儿？
+02:57  ¿Me puedo ir caminando?  走过去可以吗？
+03:09  ¿Este camión va al centro?  这辆公交车去市中心吗？
+03:22  ¿Me avisa cuando lleguemos, por favor?  到了麻烦您提醒我一下好吗？
