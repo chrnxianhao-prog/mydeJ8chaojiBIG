@@ -1,10 +1,10 @@
 {
   "level": "A2",
-  "streak": 2,
-  "total_completed_days": 113,
+  "streak": 3,
+  "total_completed_days": 114,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-13",
+  "last_task_date": "2026-12-14",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 2,
@@ -2767,6 +2767,24 @@
       "error": "pusó / tuvó / venó",
       "correcto": "puso / tuvo / vino",
       "nota": "不规则过去式（puso, tuvo, vino, hizo, trajo）不带重音 —— 只有规则的 -ó（llegó, movió）带。vino 中间是 i"
+    },
+    {
+      "fecha": "2026-12-14",
+      "error": "④ traigó、⑤ traiga（应为 trajo）；听写 trajo 对",
+      "correcto": "trajo",
+      "nota": "产出时从 traigo 推，不知道过去是 traj- 词干。钩子：traer 过去 = traj + o（我 traje、他 trajo、他们 trajeron）"
+    },
+    {
+      "fecha": "2026-12-14",
+      "error": "⑤ levaté（第 2 次）",
+      "correcto": "levanté",
+      "nota": "le-van-té，van 里的 n"
+    },
+    {
+      "fecha": "2026-12-14",
+      "error": "听写 fue → fui；movió → muveo",
+      "correcto": "fue / movió",
+      "nota": "fui = 我去了，fue = 他去了；mover 过去 él = movió（不变 ue）"
     }
   ],
   "week_stats": {
@@ -3364,48 +3382,34 @@
     {
       "word": "el turno",
       "module": "仓库",
-      "date_wrong": "2026-12-12",
-      "correct_count": 1,
-      "nota": "班次。12-05 新词（只在练习区/阅读）；12-12 ② 只写 el；12-13 隔天 ② 写对 → 1",
+      "date_wrong": "2026-12-14",
+      "correct_count": 0,
+      "nota": "班次。12-05 新词（只在练习区/阅读）；12-12 ② 只写 el；12-13 隔天 ② 写对 → 1；12-14 只写 el t → 0",
       "date_ok": "2026-12-13"
     },
     {
       "word": "la tarjeta de débito",
       "module": "银行/驾照",
-      "date_wrong": "2026-12-12",
-      "correct_count": 1,
-      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1；12-12 写成 la traje de（tar 又反了）→ 归 0；12-13 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-13"
-    },
-    {
-      "word": "la licencia de manejo",
-      "module": "银行/驾照",
-      "date_wrong": "2026-12-12",
-      "correct_count": 1,
-      "nota": "驾照。写成 liciencia（多了 i）；12-07 又写 liciencia（第 3 次）+ maneja。记：licen-cia，跟英语 licence 一样只有一个 i 在前面；12-09 ② la licen de manejo（后半想不起来）；12-12 la lincetema de majano、⑤ lincecia（第 5 次）—— 拼写固化错，要专门拆音节抄写；12-12 加练 lincencia（多了 n，但 cen-cia 对了，比前几次近）；12-13 隔天 ② 写对 → 1",
+      "date_wrong": "2026-12-14",
+      "correct_count": 0,
+      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1；12-12 写成 la traje de（tar 又反了）→ 归 0；12-13 隔天 ② 写对 → 1；12-14 又写 trajeta（tar 第 3 次反）→ 0",
       "date_ok": "2026-12-13"
     },
     {
       "word": "el trámite",
       "module": "银行/驾照",
       "date_wrong": "2026-12-13",
-      "correct_count": 0,
-      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出；12-09 ② 只写 el t；12-12 只写 el trá；12-12 加练 trámte（漏 i）；12-13 el tráto —— 唯一还没写对过的银行词"
-    },
-    {
-      "word": "los documentos",
-      "module": "银行/驾照",
-      "date_wrong": "2026-12-12",
       "correct_count": 1,
-      "nota": "材料、证件。④ 没想起来；12-07 听写 documendos（t 写成 d），② los di，④ 没想起来；12-09 隔天 ② 写对 → 1；12-12 写成 los documento（漏 s）→ 归 0；12-13 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-13"
+      "nota": "手续。② 没写出；12-07 听写 tramite（差重音），② 没写出；12-09 ② 只写 el t；12-12 只写 el trá；12-12 加练 trámte（漏 i）；12-13 el tráto —— 唯一还没写对过的银行词；12-14 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-14"
     },
     {
       "word": "la factura",
       "module": "仓库",
       "date_wrong": "2026-12-13",
-      "correct_count": 0,
-      "nota": "发票。12-13 新词"
+      "correct_count": 1,
+      "nota": "发票。12-13 新词；12-14 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-14"
     }
   ],
   "module_wrong_banks": {
@@ -4833,7 +4837,7 @@
     "plan": "【仓库】主语单复数产出（llegará el camión / llegarán las cajas 填反了）；pediré 单 r（第 3 次）、temprano 没有 i（第 2 次）；单词：montacargas / inventario / chofer 放①看着字学 + 口语快答里反复说；④ 别漏交；每天对话设计成『逼出目标词』（今天 3/3 说出来）；el patín 新词；明天对话第一句冷启动问 el montacargas / el chofer / el inventario / el patín（不给提示）",
     "voz": "每日页用 assets/daily-page-dalia.template.html（带今日句块）",
     "rama": "教学数据在 claude/spanish-teacher-assistant-sk7p2f；合并进 main 要等学生点头",
-    "pendiente": "⑤ 4 行不给选项（不规则注明）；不规则过去不带重音（puso/tuvo/vino/hizo/trajo）；gué；trámite；对话冷启动 la factura / el trámite",
+    "pendiente": "不规则过去词干（traj- / hic- hiz- / tuv- / pus- / vin-）；tarjeta（tar）/ turno 回到 0；levanté；对话冷启动 la factura / el trámite + 逼 trajo",
     "nota_audio": "听写里 bajó 过不了 whisper（念成 bajo），别放听写；llegó 可以；abrí 听写过不了（换 abrimos），moví 要 refija；Pague en la caja → queja（句末 caja 老问题），改 Pague aquí；dejé 单词念不出（Digo de G），改短语；llego 听写要 refija（会被念成 llegó）；hizo 听写要 refija",
     "nota_pagina": "2026-12-08 修模板判分：答案内多个空格合并为一个（el  encargado 曾被误判）"
   },
@@ -6324,6 +6328,14 @@
         "la cuenta"
       ],
       "nota": "cuenta 12-05 写 cuanta，12-07、12-12 隔天连对"
+    },
+    {
+      "fecha": "2026-12-14",
+      "palabras": [
+        "la licencia de manejo",
+        "los documentos"
+      ],
+      "nota": "licencia 拼错 5 次后 12-13、12-14 连对；documentos 12-12 起"
     }
   ],
   "dia_2026_12_02b": {
@@ -6675,7 +6687,7 @@
     "dialogo": "Don Ramiro：冷启动描述引出 la factura ✓；没听懂时用了 ¿Mande?（墨西哥说法）✓。真事：今天去办驾照等了九个小时，拿到 3 年期驾照（同事的更久）。改：hoy voy → hoy fui；esperemos → esperé / esperamos；yo solo tres años → la mía solo dura tres años；companero → compañero"
   },
   "dia_2026_12_14": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "完成",
     "artifact": "https://claude.ai/artifact/VaUkySx37qjFofa7xmrpjA",
     "tema": "pretérito irregular sin acento (trajo/hizo/vino) vs regular -ó + gué + ya pasó → pretérito；阅读=他拿驾照那天",
     "palabras_test": [
@@ -6698,6 +6710,23 @@
       "llegó",
       "movió"
     ],
-    "andamio_escrito": "4 行不给选项（不规则注明），2 行二选一"
+    "andamio_escrito": "4 行不给选项：对 2 行（esperé、tomó，规则动词），错 levanté（拼写）、trajo（不规则词干）。下次不规则那行提示里直接给词干「traj-」",
+    "resultado": {
+      "oido": "8/10（pusó、llegue、pague 差重音算对）",
+      "palabras": "4/6",
+      "lectura": "4/4",
+      "habla": "2/3",
+      "escrito": "4/6"
+    },
+    "logro": "trámite 第一次写对；licencia / documentos 出错题本；④ fui / esperé ✓；⑤ 不给选项的 esperé、tomó 自己变对",
+    "errores": [
+      "fui←fue",
+      "muveo←movió",
+      "la trajeta",
+      "el t←turno",
+      "④ traigó←trajo",
+      "⑤ levaté",
+      "⑤ traiga←trajo"
+    ]
   }
 }
