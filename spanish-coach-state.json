@@ -3432,6 +3432,20 @@
       "date_wrong": "2026-12-16",
       "correct_count": 0,
       "nota": "送货。12-15 新词；12-16 ② 只写 la"
+    },
+    {
+      "word": "la devolución",
+      "module": "仓库",
+      "date_wrong": "2026-12-17",
+      "correct_count": 0,
+      "nota": "退货。12-17 新词"
+    },
+    {
+      "word": "el código",
+      "module": "仓库",
+      "date_wrong": "2026-12-17",
+      "correct_count": 0,
+      "nota": "编码。之前两次只差重音（codigo）"
     }
   ],
   "module_wrong_banks": {
@@ -6802,5 +6816,31 @@
       "⑤ trajó（重音）"
     ],
     "dialogo": "Don Ramiro 电话：冷启动 el pedido ✓；la entrega 没想起来（no se），给出后让他用：la entrega es a las dize（diez）。改：no se, pero lo se → No sé, pero sé que…（知道的 sé 带重音）；想不起来要用 ¿Cómo se dice? 问"
+  },
+  "dia_2026_12_17": {
+    "estado": "publicado, esperando respuestas",
+    "artifact": "https://claude.ai/artifact/RFnLARyPY9aU2UcCDoZXi8",
+    "tema": "pretérito él -ó vs ellos -aron / -ieron + hice/hizo + vino + la devolución",
+    "palabras_test": [
+      "la tarjeta de débito",
+      "el turno",
+      "el pedido",
+      "la entrega",
+      "el código",
+      "la devolución"
+    ],
+    "dictado": [
+      "llegaron",
+      "mandaron",
+      "trajeron",
+      "hicieron",
+      "vinieron",
+      "pusieron",
+      "hice",
+      "hizo",
+      "vino",
+      "vine"
+    ],
+    "andamio_escrito": "5 行不给选项，不规则只标「不规则」不给词干"
   }
 }
