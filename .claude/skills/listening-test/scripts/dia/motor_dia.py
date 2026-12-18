@@ -43,7 +43,16 @@ def plano(s):
 
 bv = lambda x: re.sub(r"\bh", "", x.replace("v", "b").replace("ll", "y"))   # b/v 同音；h 不发音；ll/y 同音（拉美）
 
-def toma(texto, objetivo, exacto=True, velocidades=(0.9, 0.95, 1.0, 0.85, 1.05, 1.1, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15)):   # 合成每次略有不同，同速度再试有用
+import pickle
+_CF = SP / "_toma_cache.pkl"
+_CACHE = pickle.loads(_CF.read_bytes()) if _CF.exists() else {}
+def toma(texto, objetivo, exacto=True, velocidades=(0.9, 0.95, 1.0, 0.85, 1.05, 1.1, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15)):
+    k = (texto, objetivo, exacto)
+    if k not in _CACHE:
+        _CACHE[k] = _toma(texto, objetivo, exacto, velocidades)
+        _CF.write_bytes(pickle.dumps(_CACHE))
+    return _CACHE[k]
+def _toma(texto, objetivo, exacto=True, velocidades=(0.9, 0.95, 1.0, 0.85, 1.05, 1.1, 0.9, 0.95, 1.0, 1.05, 1.1, 1.15)):   # 合成每次略有不同，同速度再试有用
     """合成到 whisper 听对为止；exacto=True 时连重音都要对。返回 (mp3 bytes, 速度, 听到的)。"""
     visto = []
     for v in velocidades:
@@ -71,7 +80,8 @@ def construir(C, nombre):
     """C：TRES CIEGAS BLOQUES VIEJAS ESTRICTO PREVIO DICTADO PALABRAS TEXTO LECTURA HABLA ESCRITO"""
     palabras_texto = set(fichas(" ".join(C["TEXTO"])))
     sueltas = [x for w in C["DICTADO"] for x in fichas(w) if x not in ("la", "el", "que", "los", "las")]
-    fugas = [w for w in sueltas + [p[1].split()[-1] for p in C["PALABRAS"]] if w in palabras_texto]
+    fugas = [w for w in sueltas + ([] if C.get("PALABRAS_EN_TEXTO_OK") else [p[1].split()[-1] for p in C["PALABRAS"]]) if w in palabras_texto]
+    # PALABRAS_EN_TEXTO_OK：②③ 已在聊天里先发过、阅读里本来就有 ② 的词时（12-18）只查听写
     assert not fugas, f"短文泄答案: {fugas}"
     audio, informe = {}, []
     for n, w in enumerate(C["DICTADO"]):
@@ -94,7 +104,7 @@ def construir(C, nombre):
         mp3, v, t = toma(es, clave, exacto=False, velocidades=(0.95, 0.9, 1.0, 0.85, 0.95, 0.9))
         audio[f"r{k}"] = b64(mp3); informe.append(f"快答 {es:<38} {v}  「{t}」")
     for n, (es, _, ej, _) in enumerate(C["VIEJAS"]):
-        mp3, v, t = toma(MARCO_PALABRA.format(es), es, exacto=False)
+        mp3, v, t = toma(MARCO_PALABRA.format(es), es, exacto=es in C["ESTRICTO"])
         audio[f"v{n}"] = b64(mp3); audio[f"v{n}_ej"] = di(ej, 0.95)
         informe.append(f"自写 {es:<14} {v}  「{t}」")
     for n, (es, _, _) in enumerate(C["PREVIO"]):
@@ -116,7 +126,7 @@ def construir(C, nombre):
         "dictado": [{"i": i, "resp": w, "tilde": True} for i, w in enumerate(C["DICTADO"])],
         "palabras": [{"i": i, "zh": z + "　提示 " + pista(e), "resp": e, "ej": j} for i, (z, e, j) in enumerate(C["PALABRAS"])],
         "texto": [{"i": i, "es": s} for i, s in enumerate(C["TEXTO"])],
-        "lectura": [{"i": i, "t": q, "v": v, "por": p} for i, (q, v, p) in enumerate(C["LECTURA"])],
+        "lectura": [({"i": i, "t": x[0], "ops": x[1], "resp": x[2], "por": x[3]} if len(x) == 4 else {"i": i, "t": x[0], "v": x[1], "por": x[2]}) for i, x in enumerate(C["LECTURA"])],
         "habla": C["HABLA"], "escrito": C["ESCRITO"],
     }
     (SP / f"{nombre}_audio.json").write_text(json.dumps(audio))

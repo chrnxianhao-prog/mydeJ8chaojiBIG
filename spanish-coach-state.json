@@ -1,13 +1,13 @@
 {
   "level": "A2",
-  "streak": 1,
-  "total_completed_days": 115,
+  "streak": 2,
+  "total_completed_days": 116,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-16",
+  "last_task_date": "2026-12-17",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
-  "consecutive_completed": 2,
+  "consecutive_completed": 3,
   "vocabulary_learned": [
     "China",
     "México",
@@ -3404,48 +3404,40 @@
       "note": "当天3/3全对但按规则不计connect，需隔天复测"
     },
     {
-      "word": "el turno",
-      "module": "仓库",
-      "date_wrong": "2026-12-14",
-      "correct_count": 1,
-      "nota": "班次。12-05 新词（只在练习区/阅读）；12-12 ② 只写 el；12-13 隔天 ② 写对 → 1；12-14 只写 el t → 0；12-16 隔天 ② 写对 → 1",
-      "date_ok": "2026-12-16"
-    },
-    {
       "word": "la tarjeta de débito",
       "module": "银行/驾照",
       "date_wrong": "2026-12-16",
-      "correct_count": 0,
-      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1；12-12 写成 la traje de（tar 又反了）→ 归 0；12-13 隔天 ② 写对 → 1；12-14 又写 trajeta（tar 第 3 次反）→ 0；12-16 ② 又 trajeta（第 4 次），但同一天 ④ 填空写对 tarjeta —— 写整个词组时才反",
-      "date_ok": "2026-12-13"
+      "correct_count": 1,
+      "nota": "借记卡。写成 trajeta（tar 顺序反）；12-07 隔天 ② 写对 → 1；12-12 写成 la traje de（tar 又反了）→ 归 0；12-13 隔天 ② 写对 → 1；12-14 又写 trajeta（tar 第 3 次反）→ 0；12-16 ② 又 trajeta（第 4 次），但同一天 ④ 填空写对 tarjeta —— 写整个词组时才反；12-17 隔天 ② 写对 → 1",
+      "date_ok": "2026-12-17"
     },
     {
       "word": "el pedido",
       "module": "仓库",
-      "date_wrong": "2026-12-15",
+      "date_wrong": "2026-12-17",
       "correct_count": 0,
-      "nota": "订单、订的货。12-15 新词；12-16 ② 写对（同页刚学，不计）"
+      "nota": "订单、订的货。12-15 新词；12-16 ② 写对（同页刚学，不计）；12-17 ② 写成 el petido（d 写成 t）"
     },
     {
       "word": "la entrega",
       "module": "仓库",
-      "date_wrong": "2026-12-16",
+      "date_wrong": "2026-12-17",
       "correct_count": 0,
-      "nota": "送货。12-15 新词；12-16 ② 只写 la"
+      "nota": "送货。12-15 新词；12-16 ② 只写 la；12-17 ② 又只写 la e"
     },
     {
       "word": "la devolución",
       "module": "仓库",
       "date_wrong": "2026-12-17",
       "correct_count": 0,
-      "nota": "退货。12-17 新词"
+      "nota": "退货。12-17 新词；12-17 ② 写对（同页刚学，不计）"
     },
     {
       "word": "el código",
       "module": "仓库",
       "date_wrong": "2026-12-17",
       "correct_count": 0,
-      "nota": "编码。之前两次只差重音（codigo）"
+      "nota": "编码。之前两次只差重音（codigo）；12-17 ② 写成 el códico（g 写成 c）"
     },
     {
       "word": "trajo",
@@ -3467,6 +3459,13 @@
       "date_wrong": "2026-12-18",
       "correct_count": 0,
       "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了"
+    },
+    {
+      "word": "vino",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-17",
+      "correct_count": 0,
+      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次"
     }
   ],
   "module_wrong_banks": {
@@ -6401,6 +6400,13 @@
         "la factura"
       ],
       "nota": "trámite（el t / el trá / el tráto 之后连对）、factura"
+    },
+    {
+      "fecha": "2026-12-17",
+      "palabras": [
+        "el turno"
+      ],
+      "nota": "turno 12-16、12-17 隔天 ② 连对 2 次"
     }
   ],
   "dia_2026_12_02b": {
@@ -6472,7 +6478,8 @@
   },
   "perfil_extra": {
     "nombre_mexico": "Yinho（2026-12-04 学生说：在墨西哥大家叫他 Yinho；裸聊里角色可以叫他 Yinho / Don Yinho）",
-    "licencia": "2026-12-13 拿到墨西哥驾照（3 年期），在办事处等了九个小时"
+    "licencia": "2026-12-13 拿到墨西哥驾照（3 年期），在办事处等了九个小时",
+    "seccion_6_rol": "2026-12-18 学生加：每天练完后 ⑥ 角色对话（西语问答，在聊天里做）"
   },
   "dia_2026_12_05": {
     "estado": "完成（12-08 晚交）",
@@ -6866,7 +6873,11 @@
     "resultado": {
       "total": "7/10",
       "habla": "4/4（④ llegaron、trajeron / pedido、entrega 全对）",
-      "escrito": "3/6（⑤ regresaron、hice、entrega 对）"
+      "escrito": "3/6（⑤ regresaron、hice、entrega 对）",
+      "oido": "6/10（错 hicieron→iseron、vinieron 空、pusieron→puseron、vino→veno 第 4 次）",
+      "palabras": "3/6（tarjeta de débito、turno、devolución 对；el petido、la e、el códico 错）",
+      "lectura": "3/4（第 4 题 al día siguiente 判成「对」）",
+      "nota_total": "7/10 是 ④⑤ 合计；①②③ 自动计分 12/20（2026-12-18 从页面 db 读回）"
     },
     "errores": [
       "⑤1 trajeron←trajo（主语 un camión = él）",
@@ -6874,5 +6885,61 @@
       "⑤3 llamó←llamé（主语 yo）"
     ],
     "debilidad": "yo -é 和 él -ó 人称对不上：看到动作就写 él 形式，没先看主语"
+  },
+  "dia_2026_12_18": {
+    "estado": "出题 2026-12-18（Día 117），学生还没作答",
+    "artifact": "https://claude.ai/artifact/DgN8MSAXtrnf5C6rGYXY1W",
+    "tema": "pretérito yo -é vs él -ó（先看主语）+ 不规则成对 hice/hizo traje/trajo tuve/tuvo puse/puso vine/vino",
+    "por_que": "12-17 ⑤ trajeron←trajo、revisó←revisé、llamó←llamé：ellos 形式全对，yo/él 人称对不上",
+    "dictado": [
+      "terminé",
+      "terminó",
+      "encontré",
+      "encontró",
+      "traje",
+      "trajo",
+      "tuve",
+      "tuvo",
+      "vine",
+      "vino"
+    ],
+    "palabras_test": [
+      "la devolución",
+      "el pedido",
+      "la entrega",
+      "el almacén",
+      "el chofer",
+      "la caja"
+    ],
+    "lectura": {
+      "titulo": "Faltaban dos cajas",
+      "formato": "a/b/c 三选一（12-18 起模板支持 ops）",
+      "claves": [
+        "b",
+        "b",
+        "a",
+        "c"
+      ]
+    },
+    "habla": [
+      "Ayer ___ al almacén（llamé）",
+      "Él ___ la devolución（trajo）",
+      "___ las cajas allí（Puse）"
+    ],
+    "escrito": {
+      "titulo": "La devolución",
+      "claves": [
+        "revisé",
+        "llamó",
+        "hizo",
+        "mandé",
+        "llegó",
+        "tuve"
+      ]
+    },
+    "andamio_escrito": "6 行给原形 + 人称（yo/él）+ 是否不规则，每空一个词",
+    "nota_chat": "④⑤ 和 ②③ 题目已在聊天里先发了（12-18 学生要求 ②③ 也在聊天里看）",
+    "rol_diario": "12-18 起每天加 ⑥ 角色对话：练完后老师在聊天里用西语演一个角色问，学生用西语答（页面结尾已写明）",
+    "nota_audio": "本次容器下不了浏览器，听写 MP3 没做浏览器解码回测；逐条合成时 whisper 都听对"
   }
 }

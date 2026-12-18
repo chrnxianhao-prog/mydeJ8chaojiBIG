@@ -16,6 +16,7 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 | `ejemplo_d1103.py` | 当天内容 `C` 的写法范例（TRES 每行第 4 项是 whisper 要听出来的关键词；RAPIDO = 口语快答（中文, 西语, 关键词）） |
 | `pagina.py` | `armar(...)`：拿 `assets/daily-page-dalia.template.html` 换当天文字、嵌音频和 Dalia 原文，出 `dMMDD.html` |
 | `ejemplo_d1103_page.py` | `armar` 的调用范例 |
+| `ejemplo_d1218.py` / `_page.py` | 12-18 的范例：③ 阅读改成 a/b/c 三选一（LECTURA 每行 4 项：题、选项、正确下标、依据），模板已支持 |
 | `prueba_pagina.py dMMDD` | 发布前真点一遍：盲听/认词/自写卡/选中可见/全对 20/全错 0 + 听写 MP3 浏览器解码回测 |
 | `retoma.py dMMDD g0_0="新句子"` | 只重做个别练习句（句末 cajas 被念糊时用） |
 | `refija.py dMMDD llamé` | 听写词 MP3 解码后回测不过时，重挑一条解码后也对的，再跑 `_page.py` |
@@ -36,3 +37,10 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - **句末的 -é 重音 whisper 常丢**（revisé. / terminé. → revise / termine）：句末再跟一个词（…revisé toda. / …terminé, jefe.）。
 - **单独念的 -é 词有几个解码后总丢重音**：revisé、firmé、llamé、anoté（refija 全失败）。听写要考 -é 时优先用 conté / terminé / encontré（这几个稳）。
 - **whisper 不认识 checar**（墨西哥口语）：chequé / checaré 永远写成 cheque / checare。练习句的关键词去掉重音写，听写别考 checar。haré 永远写成 are（11-26 十二次全错），听写别考 haré。
+
+## 2026-12-18 补记
+
+- `toma()` 加了磁盘缓存（`_toma_cache.pkl`，按 句子+关键词+是否严判）：改一句重跑只合成改动的那句。
+- 「看中文自己写」里 `ESTRICTO` 的卡（变位），录音也按严判挑（llamé / llamó 不严判时会挑到 llame / llamo 的录音）。
+- 句首动词容易糊（Hice la entrega → y se la entrega）：句首加 Ayer / Hoy / Ya。
+- 这天的容器没有 /opt/pw-browsers，playwright 也下不了浏览器：改用 node + jsdom 跑了数量、全对 20 / 全错 0、选中、自写卡严判，没做听写 MP3 浏览器解码回测。
