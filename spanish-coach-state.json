@@ -3446,6 +3446,27 @@
       "date_wrong": "2026-12-17",
       "correct_count": 0,
       "nota": "编码。之前两次只差重音（codigo）"
+    },
+    {
+      "word": "trajo",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-18",
+      "correct_count": 0,
+      "nota": "12-17 ⑤ 写成 trajeron：主语 un camión 是单数 él，要用 trajo"
+    },
+    {
+      "word": "revisé",
+      "module": "高频动词",
+      "date_wrong": "2026-12-18",
+      "correct_count": 0,
+      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了"
+    },
+    {
+      "word": "llamé",
+      "module": "高频动词",
+      "date_wrong": "2026-12-18",
+      "correct_count": 0,
+      "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了"
     }
   ],
   "module_wrong_banks": {
@@ -6818,7 +6839,7 @@
     "dialogo": "Don Ramiro 电话：冷启动 el pedido ✓；la entrega 没想起来（no se），给出后让他用：la entrega es a las dize（diez）。改：no se, pero lo se → No sé, pero sé que…（知道的 sé 带重音）；想不起来要用 ¿Cómo se dice? 问"
   },
   "dia_2026_12_17": {
-    "estado": "publicado, esperando respuestas",
+    "estado": "corregido 2026-12-18",
     "artifact": "https://claude.ai/artifact/RFnLARyPY9aU2UcCDoZXi8",
     "tema": "pretérito él -ó vs ellos -aron / -ieron + hice/hizo + vino + la devolución",
     "palabras_test": [
@@ -6841,6 +6862,17 @@
       "vino",
       "vine"
     ],
-    "andamio_escrito": "5 行不给选项，不规则只标「不规则」不给词干"
+    "andamio_escrito": "5 行不给选项，不规则只标「不规则」不给词干",
+    "resultado": {
+      "total": "7/10",
+      "habla": "4/4（④ llegaron、trajeron / pedido、entrega 全对）",
+      "escrito": "3/6（⑤ regresaron、hice、entrega 对）"
+    },
+    "errores": [
+      "⑤1 trajeron←trajo（主语 un camión = él）",
+      "⑤2 revisó←revisé（主语 yo）",
+      "⑤3 llamó←llamé（主语 yo）"
+    ],
+    "debilidad": "yo -é 和 él -ó 人称对不上：看到动作就写 él 形式，没先看主语"
   }
 }
