@@ -6987,5 +6987,65 @@
     "logro": "yo -é / él -ó 人称全对（④ llamé / Puse，⑤ revisé / llamó / mandé / llegó）—— 12-17 的人称问题解决；② 6/6 全对，el pedido / la entrega / la devolución 隔天写对",
     "debilidad": "不规则过去式词干又加重音：traje/trajo、vine 写成 trajé/trajó/trejó/viné。规则动词 yo/él 词尾已掌握",
     "siguiente": "Día 118：复习不规则词干不带重音（traje/trajo、vine/vino、hice/hizo、puse/puso、tuve/tuvo），和规则 -é/-ó 对比着练"
+  },
+  "dia_2026_12_19": {
+    "estado": "已出题，待交卷（12-19）",
+    "dia": 118,
+    "artifact": "https://claude.ai/artifact/4CaJAVTKwYxrBxDrTd1dxc",
+    "tema": "不规则过去式词干不带重音：traje/trajo vine/vino dije/dijo pude/pudo puse/puso tuve/tuvo estuve/estuvo hice/hizo，对比规则 yo -é / él -ó（llamé llamó revisé）",
+    "por_que": "12-18 ① trajé←traje、trejó←trajo、viné←vine，④2 trajó←trajo：yo/él 词尾已掌握，但给不规则词干加了重音",
+    "dictado": [
+      "terminé",
+      "terminó",
+      "traje",
+      "trajo",
+      "puse",
+      "puso",
+      "tuve",
+      "tuvo",
+      "dije",
+      "estuve"
+    ],
+    "nota_dictado": "短文里有 vine/vino/dijo/pude，听写不能考，换成 puse/puso/tuve/tuvo/dije/estuve",
+    "palabras_test": [
+      "la factura",
+      "el camión",
+      "la llave",
+      "la reunión",
+      "el precio",
+      "el recibo"
+    ],
+    "lectura": {
+      "titulo": "Un día largo",
+      "formato": "a/b/c 三选一",
+      "claves": [
+        "b",
+        "a",
+        "b",
+        "b"
+      ]
+    },
+    "habla": [
+      "Ayer ___ muy temprano（vine）",
+      "Él no ___ venir（pudo）",
+      "Se lo ___（dije）"
+    ],
+    "escrito": {
+      "titulo": "La factura",
+      "claves": [
+        "trajo",
+        "revisé",
+        "estuvo",
+        "llamé",
+        "dijo",
+        "puse",
+        "vino"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发了；④⑤ 答案没放在页面上",
+    "rol_diario": "⑥ 角色对话：练习交完、批完之后在聊天里做",
+    "db": "resultados/dia-1219",
+    "nota_audio": "容器里没有浏览器，用 node + jsdom 测了全对 20 / 全错 0、④ 3 题、⑤ 7 行；听写 MP3 没做浏览器解码回测，逐条合成时 whisper 都听对（tuve/tuvo 听成 tube/tubo，按 b/v 同音算对）",
+    "siguiente": "批 ④⑤ 时专看不规则词干有没有加重音；读 db resultados/dia-1219 拿 ①②③ 分"
   }
 }

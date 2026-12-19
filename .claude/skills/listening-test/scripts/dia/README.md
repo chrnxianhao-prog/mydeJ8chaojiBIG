@@ -44,3 +44,9 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - 「看中文自己写」里 `ESTRICTO` 的卡（变位），录音也按严判挑（llamé / llamó 不严判时会挑到 llame / llamo 的录音）。
 - 句首动词容易糊（Hice la entrega → y se la entrega）：句首加 Ayer / Hoy / Ya。
 - 这天的容器没有 /opt/pw-browsers，playwright 也下不了浏览器：改用 node + jsdom 跑了数量、全对 20 / 全错 0、选中、自写卡严判，没做听写 MP3 浏览器解码回测。
+
+## 2026-12-19 补记
+
+- `ejemplo_d1219.py` / `_page.py`：练不规则词干不带重音。③ 短文本身有 vine/vino/dijo/pude，听写换成短文里没有的（puse/puso/tuve/tuvo/dije/estuve），不然泄题检查过不去。
+- 模板开头加了 `<!DOCTYPE html>` 和 `claude:search` meta（发布要求）。
+- 发布用 publish_files 时页面文件要放在 /home/user 下，放 /home/claude 会被拒。发完再 declare_capabilities `{"db": {}}`。
