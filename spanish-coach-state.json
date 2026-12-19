@@ -1,13 +1,13 @@
 {
   "level": "A2",
-  "streak": 2,
-  "total_completed_days": 116,
+  "streak": 3,
+  "total_completed_days": 117,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-17",
+  "last_task_date": "2026-12-18",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
-  "consecutive_completed": 3,
+  "consecutive_completed": 4,
   "vocabulary_learned": [
     "China",
     "México",
@@ -2302,9 +2302,10 @@
     },
     {
       "error": "不规则过去式套规则词尾：traé/traó、trajé —— traje/trajo 不带重音",
-      "count": 3,
+      "count": 4,
       "relearn": true,
-      "date": "2026-10-10"
+      "date": "2026-12-18",
+      "nota": "12-18 又出现：trajé / trajó / trejó / viné"
     },
     {
       "error": "主语是第三人称（la tienda）却用 yo 形式：la tienda tuve → tuvo",
@@ -2823,7 +2824,8 @@
     ]
   },
   "current_focus_areas": [
-    "【明天主菜】-ar 过去时 yo -é / él -ó（今天错三次）+ llegué/llegue 重音",
+    "【明天主菜】不规则过去式词干不带重音：traje/trajo、vine/vino、hice/hizo、puse/puso、tuve/tuvo（12-18 加了 4 次重音）",
+    "yo -é / él -ó 规则词尾：12-18 全对，保持，混在练习里复习",
     "【头号问题回归】时间方向：说将来用了过去时（llegó/fui）→ 现在时表将来 + cuando llegue",
     "听写：声音→拼写映射（gu/q、rg 连缀、非重读 e）",
     "su / le 句首：后面跟东西用 su",
@@ -3415,22 +3417,25 @@
       "word": "el pedido",
       "module": "仓库",
       "date_wrong": "2026-12-17",
-      "correct_count": 0,
-      "nota": "订单、订的货。12-15 新词；12-16 ② 写对（同页刚学，不计）；12-17 ② 写成 el petido（d 写成 t）"
+      "correct_count": 1,
+      "nota": "订单、订的货。12-15 新词；12-16 ② 写对（同页刚学，不计）；12-17 ② 写成 el petido（d 写成 t）；12-18 ② 写对（隔天，计 1）",
+      "last_counted": "2026-12-18"
     },
     {
       "word": "la entrega",
       "module": "仓库",
       "date_wrong": "2026-12-17",
-      "correct_count": 0,
-      "nota": "送货。12-15 新词；12-16 ② 只写 la；12-17 ② 又只写 la e"
+      "correct_count": 1,
+      "nota": "送货。12-15 新词；12-16 ② 只写 la；12-17 ② 又只写 la e；12-18 ② 写对（隔天，计 1）",
+      "last_counted": "2026-12-18"
     },
     {
       "word": "la devolución",
       "module": "仓库",
       "date_wrong": "2026-12-17",
-      "correct_count": 0,
-      "nota": "退货。12-17 新词；12-17 ② 写对（同页刚学，不计）"
+      "correct_count": 1,
+      "nota": "退货。12-17 新词；12-17 ② 写对（同页刚学，不计）；12-18 ② 写对（隔天，计 1）",
+      "last_counted": "2026-12-18"
     },
     {
       "word": "el código",
@@ -3444,28 +3449,45 @@
       "module": "不规则过去式",
       "date_wrong": "2026-12-18",
       "correct_count": 0,
-      "nota": "12-17 ⑤ 写成 trajeron：主语 un camión 是单数 él，要用 trajo"
+      "nota": "12-17 ⑤ 写成 trajeron：主语 un camión 是单数 él，要用 trajo；12-18 听写写成 trejó、④ 写成 trajó：不规则词干不带重音"
     },
     {
       "word": "revisé",
       "module": "高频动词",
       "date_wrong": "2026-12-18",
-      "correct_count": 0,
-      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了"
+      "correct_count": 1,
+      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ⑤ 写对（计 1）",
+      "last_counted": "2026-12-18"
     },
     {
       "word": "llamé",
       "module": "高频动词",
       "date_wrong": "2026-12-18",
-      "correct_count": 0,
-      "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了"
+      "correct_count": 1,
+      "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ④ 写对（计 1）",
+      "last_counted": "2026-12-18"
     },
     {
       "word": "vino",
       "module": "不规则过去式",
       "date_wrong": "2026-12-17",
+      "correct_count": 1,
+      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次；12-18 听写写对（计 1）",
+      "last_counted": "2026-12-18"
+    },
+    {
+      "word": "traje",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-18",
       "correct_count": 0,
-      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次"
+      "nota": "traer 过去 yo = traje（不带重音）。12-18 听写写成 trajé"
+    },
+    {
+      "word": "vine",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-18",
+      "correct_count": 0,
+      "nota": "venir 过去 yo = vine（不带重音）。12-18 听写写成 viné"
     }
   ],
   "module_wrong_banks": {
@@ -3999,9 +4021,15 @@
     "不规则过去式": [
       {
         "word": "venir→vine",
-        "wrong_count": 2,
-        "correct_count": 2,
-        "date_wrong": "2026-08-20"
+        "wrong_count": 3,
+        "correct_count": 0,
+        "date_wrong": "2026-12-18"
+      },
+      {
+        "word": "traer→traje/trajo",
+        "wrong_count": 1,
+        "correct_count": 0,
+        "date_wrong": "2026-12-18"
       }
     ],
     "工作职业": [
@@ -6887,7 +6915,7 @@
     "debilidad": "yo -é 和 él -ó 人称对不上：看到动作就写 él 形式，没先看主语"
   },
   "dia_2026_12_18": {
-    "estado": "出题 2026-12-18（Día 117），学生还没作答",
+    "estado": "完成（12-18 晚交，24/29）",
     "artifact": "https://claude.ai/artifact/DgN8MSAXtrnf5C6rGYXY1W",
     "tema": "pretérito yo -é vs él -ó（先看主语）+ 不规则成对 hice/hizo traje/trajo tuve/tuvo puse/puso vine/vino",
     "por_que": "12-17 ⑤ trajeron←trajo、revisó←revisé、llamó←llamé：ellos 形式全对，yo/él 人称对不上",
@@ -6939,7 +6967,25 @@
     },
     "andamio_escrito": "6 行给原形 + 人称（yo/él）+ 是否不规则，每空一个词",
     "nota_chat": "④⑤ 和 ②③ 题目已在聊天里先发了（12-18 学生要求 ②③ 也在聊天里看）",
-    "rol_diario": "12-18 起每天加 ⑥ 角色对话：练完后老师在聊天里用西语演一个角色问，学生用西语答（页面结尾已写明）",
-    "nota_audio": "本次容器下不了浏览器，听写 MP3 没做浏览器解码回测；逐条合成时 whisper 都听对"
+    "rol_diario": "12-18 起每天加 ⑥ 角色对话：练完后老师在聊天里用西语演一个角色问，学生用西语答（页面结尾已写明）；12-18 的 ⑥（Luis，almacén）在成绩之后开始，不算在这次成绩里",
+    "nota_audio": "本次容器下不了浏览器，听写 MP3 没做浏览器解码回测；逐条合成时 whisper 都听对",
+    "resultado": {
+      "oido": "7/10（traje 写成 trajé、trajo 写成 trejó、vine 写成 viné）",
+      "palabras": "6/6",
+      "lectura": "3/4（第 3 题 ¿Adónde llevó el chofer las cajas? 选了 b al almacén，正确 a a otra tienda）",
+      "habla": "3/3 中错 1：④2 trajó←trajo（④⑤ 合计 8/9，在聊天里批）",
+      "escrito": "6/6（revisé、llamó、hizo、mandé、llegó、tuve 全对）",
+      "total": "24/29（①②③ 来自页面 db resultados/dia-1218，④⑤ 聊天里批）"
+    },
+    "errores": [
+      "① trajé←traje",
+      "① trejó←trajo",
+      "① viné←vine",
+      "③3 b←a（a otra tienda）",
+      "④2 trajó←trajo"
+    ],
+    "logro": "yo -é / él -ó 人称全对（④ llamé / Puse，⑤ revisé / llamó / mandé / llegó）—— 12-17 的人称问题解决；② 6/6 全对，el pedido / la entrega / la devolución 隔天写对",
+    "debilidad": "不规则过去式词干又加重音：traje/trajo、vine 写成 trajé/trajó/trejó/viné。规则动词 yo/él 词尾已掌握",
+    "siguiente": "Día 118：复习不规则词干不带重音（traje/trajo、vine/vino、hice/hizo、puse/puso、tuve/tuvo），和规则 -é/-ó 对比着练"
   }
 }
