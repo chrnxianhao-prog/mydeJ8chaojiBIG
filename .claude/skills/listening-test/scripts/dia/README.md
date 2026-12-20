@@ -50,3 +50,11 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - `ejemplo_d1219.py` / `_page.py`：练不规则词干不带重音。③ 短文本身有 vine/vino/dijo/pude，听写换成短文里没有的（puse/puso/tuve/tuvo/dije/estuve），不然泄题检查过不去。
 - 模板开头加了 `<!DOCTYPE html>` 和 `claude:search` meta（发布要求）。
 - 发布用 publish_files 时页面文件要放在 /home/user 下，放 /home/claude 会被拒。发完再 declare_capabilities `{"db": {}}`。
+
+## 2026-12-20 补记（Día 119）
+
+- 学生选了**「只用 Dalia 不装」**：这天没装 sherpa-onnx / numpy / lameenc，页面里**没有 Kokoro 录音**，声音全靠电脑上 Edge 的 Dalia。
+- `motor_sin_audio.py`：跟 `motor_dia.construir` 一样的 C 和泄题检查，只出 `_data.json`，`_audio.json` 是空的 `{}`。
+- `ejemplo_d1220_page.py` 在 `armar` 之后打补丁：藏掉 Kokoro 按钮、没 Dalia 时点 ▶ 提示「用电脑上的 Edge 打开」、④ 改成「在聊天里写给我」。打完补丁的模板存在 `assets/daily-page-dalia-solo.d1220.template.html`，**没有覆盖** `daily-page-dalia.template.html`（下次要是装了库、有录音，还用原模板）。
+- `prueba_jsdom.js d1220 [dalia]`：node + jsdom 点一遍（有 / 没有 Dalia 两种）：全对 20 / 全错 0、自写卡严判、④⑤ 答案不在页面上。jsdom 装在 scratchpad：`npm install jsdom@24`，脚本里的路径按 /home/user/dia119 写的。
+- 练习区别用 ② 单词的答案（这天把 puerta / llave / pedido 换成 caja / bodega）。

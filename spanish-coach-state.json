@@ -7169,5 +7169,79 @@
     ],
     "logro": "① 听写 9/10，不规则词干这次没加重音（traje/trajo/puse/puso/tuve/tuvo 全对）；③ 4/4；⑤ trajo、puse 写对",
     "debilidad": "自己产出时滑回现在时（dice、esta、reviso、llamo）：认得过去式（听写、阅读都对），但要自己写时写不出来；poder/poner 混（pudo 写成 puso）；venir 过去式自造 vení / veno"
+  },
+  "dia_2026_12_20": {
+    "estado": "已出题（12-20），等学生做",
+    "dia": 119,
+    "artifact": "https://claude.ai/artifact/EhDTgerjWwPb3q6vYpNbVT",
+    "tema": "看时间词选时态（cada día 现在 · ayer 过去 · mañana 将来）；él 过去 -ar → -ó、-er/-ir → -ió；venir/decir/estar 不规则不带重音；poder（没 n）vs poner（有 n）三个时态：pude/pudo/podré/podrá vs puse/puso/pondré/pondrá",
+    "por_que": "Día 118 18/30：自己产出时滑回现在时（dice、esta、reviso、llamo），pudo 写成 puso，vine/vino 自造 vení/veno",
+    "reaprendizaje_2026_12_20": {
+      "plan": "学生要求「一个一个重新熟悉并且讲出来」：1 规则现在时 → 2 规则过去时 → 3 将来时 → 4 不规则一个一个（venir、decir、estar、poder/poner）",
+      "resultado": "四步都过了：现在时、过去时、将来时、三时态混合 6/6，venir / decir / estar 各 3/3，poder/poner 过去 4/4",
+      "errores": [
+        "abrir←abre（没变位，留原形）",
+        "abró←abrió",
+        "comó←comió（-er 忘了 -ió）",
+        "pudo←podrá（将来写成过去）",
+        "podre←podré（将来没重音）",
+        "podra←pondrá、podré/pondré 放反（poder/poner 将来混）"
+      ],
+      "truco": "poner 有 n，将来 pondré 也有 n；poder 没 n，就是 podré",
+      "nota": "同一天里练的，按测试可靠性规则只算混脸熟，不推进错题连对计数"
+    },
+    "dictado": [
+      "terminé",
+      "terminó",
+      "comí",
+      "comió",
+      "salí",
+      "salió",
+      "dije",
+      "estuvo",
+      "pude",
+      "pondré"
+    ],
+    "nota_dictado": "短文里有 llegó/revisó/vino/dijo/pudo，听写避开；revisé 单念时丢重音，换 terminé",
+    "palabras_test": [
+      "la llave",
+      "la reunión",
+      "el recibo",
+      "la puerta",
+      "el pedido",
+      "el correo"
+    ],
+    "lectura": {
+      "titulo": "Luis 的一天（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "b",
+        "a",
+        "a",
+        "a"
+      ]
+    },
+    "habla": [
+      "Ayer yo ___ a las nueve（vine）",
+      "Mañana Luis no ___ venir（podrá）",
+      "Ayer él ___ la llave en la mesa（puso）",
+      "Cada día yo ___ la bodega（abro）"
+    ],
+    "escrito": {
+      "titulo": "Faltaba una caja",
+      "claves": [
+        "llegué",
+        "Abrí",
+        "estuve",
+        "vino",
+        "dijo",
+        "puse",
+        "llamaré"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发了；④ 改成 4 道填空；④⑤ 答案没放在页面上",
+    "rol_diario": "⑥ 角色对话：批完后跟 Luis 聊",
+    "db": "resultados/dia-1220",
+    "nota_audio": "学生选了只用 Dalia 不装合成库：页面没有 Kokoro 录音，只有电脑上的 Edge 能出声；手机上没有声音。node + jsdom 测了全对 20 / 全错 0、自写卡严判、④ 4 题、⑤ 7 行"
   }
 }
