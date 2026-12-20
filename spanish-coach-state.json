@@ -1,13 +1,13 @@
 {
   "level": "A2",
-  "streak": 3,
-  "total_completed_days": 117,
+  "streak": 4,
+  "total_completed_days": 118,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-18",
+  "last_task_date": "2026-12-19",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
-  "consecutive_completed": 4,
+  "consecutive_completed": 5,
   "vocabulary_learned": [
     "China",
     "México",
@@ -2810,6 +2810,24 @@
       "error": "⑤ trajó",
       "correcto": "trajo",
       "nota": "不规则不带重音（只差重音算对）"
+    },
+    {
+      "fecha": "2026-12-19",
+      "error": "④⑤ dice / esta / reviso / llamo（应为 dije / dijo / estuvo / revisé / llamé）",
+      "correcto": "过去式",
+      "nota": "自己写时滑回现在时：句子里有 ayer、la semana pasada 等已经发生的事，动词要换过去式。认得出、写不出"
+    },
+    {
+      "fecha": "2026-12-19",
+      "error": "④2 puso←pudo",
+      "correcto": "pudo",
+      "nota": "poder 过去 pud-（pude/pudo，能）；poner 过去 pus-（puse/puso，放）。d=poder，s=poner"
+    },
+    {
+      "fecha": "2026-12-19",
+      "error": "④1 vení、⑤7 veno（应为 vine / vino）",
+      "correcto": "vine / vino",
+      "nota": "venir 过去词干 vin-：vine（我）、vino（他），不带重音"
     }
   ],
   "week_stats": {
@@ -2824,7 +2842,9 @@
     ]
   },
   "current_focus_areas": [
-    "【明天主菜】不规则过去式词干不带重音：traje/trajo、vine/vino、hice/hizo、puse/puso、tuve/tuvo（12-18 加了 4 次重音）",
+    "【明天主菜】过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
+    "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
+    "不规则词干不带重音：12-19 听写已不加重音，保持",
     "yo -é / él -ó 规则词尾：12-18 全对，保持，混在练习里复习",
     "【头号问题回归】时间方向：说将来用了过去时（llegó/fui）→ 现在时表将来 + cuando llegue",
     "听写：声音→拼写映射（gu/q、rg 连缀、非重读 e）",
@@ -3448,46 +3468,94 @@
       "word": "trajo",
       "module": "不规则过去式",
       "date_wrong": "2026-12-18",
-      "correct_count": 0,
-      "nota": "12-17 ⑤ 写成 trajeron：主语 un camión 是单数 él，要用 trajo；12-18 听写写成 trejó、④ 写成 trajó：不规则词干不带重音"
+      "correct_count": 1,
+      "nota": "12-17 ⑤ 写成 trajeron：主语 un camión 是单数 él，要用 trajo；12-18 听写写成 trejó、④ 写成 trajó：不规则词干不带重音；12-19 ⑤1 写对（隔天，计 1）",
+      "last_counted": "2026-12-19"
     },
     {
       "word": "revisé",
       "module": "高频动词",
-      "date_wrong": "2026-12-18",
-      "correct_count": 1,
-      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ⑤ 写对（计 1）",
-      "last_counted": "2026-12-18"
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ⑤ 写对（计 1）；12-19 ⑤2 写成 reviso（滑回现在时）→ 0"
     },
     {
       "word": "llamé",
       "module": "高频动词",
-      "date_wrong": "2026-12-18",
-      "correct_count": 1,
-      "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ④ 写对（计 1）",
-      "last_counted": "2026-12-18"
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "12-17 ⑤ 写成 llamó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ④ 写对（计 1）；12-19 ⑤4 写成 llamo（滑回现在时）→ 0"
     },
     {
       "word": "vino",
       "module": "不规则过去式",
-      "date_wrong": "2026-12-17",
-      "correct_count": 1,
-      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次；12-18 听写写对（计 1）",
-      "last_counted": "2026-12-18"
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次；12-18 听写写对（计 1）；12-19 ⑤7 又写成 veno（第 5 次）→ 0"
     },
     {
       "word": "traje",
       "module": "不规则过去式",
       "date_wrong": "2026-12-18",
-      "correct_count": 0,
-      "nota": "traer 过去 yo = traje（不带重音）。12-18 听写写成 trajé"
+      "correct_count": 1,
+      "nota": "traer 过去 yo = traje（不带重音）。12-18 听写写成 trajé；12-19 听写写对（隔天，计 1）",
+      "last_counted": "2026-12-19"
     },
     {
       "word": "vine",
       "module": "不规则过去式",
-      "date_wrong": "2026-12-18",
+      "date_wrong": "2026-12-19",
       "correct_count": 0,
-      "nota": "venir 过去 yo = vine（不带重音）。12-18 听写写成 viné"
+      "nota": "venir 过去 yo = vine（不带重音）。12-18 听写写成 viné；12-19 ④1 写成 vení（自造词尾）"
+    },
+    {
+      "word": "dije",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "decir 过去 yo = dije（不带重音）。12-19 听写写成 deje，④3 写成 dice（现在时）"
+    },
+    {
+      "word": "dijo",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "decir 过去 él = dijo。12-19 ⑤5 写成 dice（现在时）"
+    },
+    {
+      "word": "pudo",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "poder 过去 él = pudo（pud-）。12-19 ④2 写成 puso（那是 poner）：poder/poner 混"
+    },
+    {
+      "word": "estuvo",
+      "module": "不规则过去式",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "estar 过去 él = estuvo（estuv-）。12-19 ⑤3 写成 esta（现在时，还缺重音）"
+    },
+    {
+      "word": "la llave",
+      "module": "仓库",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "钥匙（单数）。12-19 ② 写成 las llaves"
+    },
+    {
+      "word": "la reunión",
+      "module": "工作",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "会议。12-19 ② 写成 la recacióm"
+    },
+    {
+      "word": "el recibo",
+      "module": "购物",
+      "date_wrong": "2026-12-19",
+      "correct_count": 0,
+      "nota": "收据。12-19 ② 只写了 el r"
     }
   ],
   "module_wrong_banks": {
@@ -4021,15 +4089,33 @@
     "不规则过去式": [
       {
         "word": "venir→vine",
-        "wrong_count": 3,
+        "wrong_count": 5,
         "correct_count": 0,
-        "date_wrong": "2026-12-18"
+        "date_wrong": "2026-12-19"
       },
       {
         "word": "traer→traje/trajo",
         "wrong_count": 1,
-        "correct_count": 0,
+        "correct_count": 1,
         "date_wrong": "2026-12-18"
+      },
+      {
+        "word": "decir→dije/dijo",
+        "wrong_count": 3,
+        "correct_count": 0,
+        "date_wrong": "2026-12-19"
+      },
+      {
+        "word": "poder→pudo",
+        "wrong_count": 1,
+        "correct_count": 0,
+        "date_wrong": "2026-12-19"
+      },
+      {
+        "word": "estar→estuvo",
+        "wrong_count": 1,
+        "correct_count": 0,
+        "date_wrong": "2026-12-19"
       }
     ],
     "工作职业": [
@@ -6989,7 +7075,7 @@
     "siguiente": "Día 118：复习不规则词干不带重音（traje/trajo、vine/vino、hice/hizo、puse/puso、tuve/tuvo），和规则 -é/-ó 对比着练"
   },
   "dia_2026_12_19": {
-    "estado": "已出题，待交卷（12-19）",
+    "estado": "完成（12-19 晚交，18/30）",
     "dia": 118,
     "artifact": "https://claude.ai/artifact/4CaJAVTKwYxrBxDrTd1dxc",
     "tema": "不规则过去式词干不带重音：traje/trajo vine/vino dije/dijo pude/pudo puse/puso tuve/tuvo estuve/estuvo hice/hizo，对比规则 yo -é / él -ó（llamé llamó revisé）",
@@ -7043,9 +7129,45 @@
       ]
     },
     "nota_chat": "②③④⑤ 题目已在聊天里先发了；④⑤ 答案没放在页面上",
-    "rol_diario": "⑥ 角色对话：练习交完、批完之后在聊天里做",
+    "rol_diario": "⑥ 角色对话：批完后开始（Luis：¿a qué hora viniste ayer?），不算在这次成绩里",
     "db": "resultados/dia-1219",
     "nota_audio": "容器里没有浏览器，用 node + jsdom 测了全对 20 / 全错 0、④ 3 题、⑤ 7 行；听写 MP3 没做浏览器解码回测，逐条合成时 whisper 都听对（tuve/tuvo 听成 tube/tubo，按 b/v 同音算对）",
-    "siguiente": "批 ④⑤ 时专看不规则词干有没有加重音；读 db resultados/dia-1219 拿 ①②③ 分"
+    "siguiente": "Día 119：练过去式 vs 现在时的产出（看到 ayer / la semana pasada 就换过去式），vine / dije / pude / estuve + 规则 yo -é；pude/pudo（poder）和 puse/puso（poner）对比",
+    "resultado": {
+      "oido": "9/10（dije 写成 deje）",
+      "palabras": "3/6（la factura、el camión、el precio 对；las llaves←la llave、la recacióm←la reunión、el r←el recibo）",
+      "lectura": "4/4",
+      "habla": "0/3（④1 vení←vine、④2 puso←pudo、④3 dice←dije）",
+      "escrito": "2/7（⑤1 trajo、⑤6 puse 对；revisé、estuvo、llamé、dijo、vino 错）",
+      "total": "18/30（④⑤ 合计 2/10，在聊天里批）"
+    },
+    "respuestas_45": [
+      "vení",
+      "puso",
+      "dice",
+      "trajo",
+      "reviso",
+      "esta",
+      "llamo",
+      "dice",
+      "puse",
+      "veno"
+    ],
+    "errores": [
+      "① deje←dije",
+      "② las llaves←la llave",
+      "② la recacióm←la reunión",
+      "② el r←el recibo",
+      "④1 vení←vine",
+      "④2 puso←pudo（poder/poner 混）",
+      "④3 dice←dije（现在时）",
+      "⑤2 reviso←revisé（现在时）",
+      "⑤3 esta←estuvo（现在时）",
+      "⑤4 llamo←llamé（现在时）",
+      "⑤5 dice←dijo（现在时）",
+      "⑤7 veno←vino（第 5 次）"
+    ],
+    "logro": "① 听写 9/10，不规则词干这次没加重音（traje/trajo/puse/puso/tuve/tuvo 全对）；③ 4/4；⑤ trajo、puse 写对",
+    "debilidad": "自己产出时滑回现在时（dice、esta、reviso、llamo）：认得过去式（听写、阅读都对），但要自己写时写不出来；poder/poner 混（pudo 写成 puso）；venir 过去式自造 vení / veno"
   }
 }
