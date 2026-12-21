@@ -2842,7 +2842,8 @@
     ]
   },
   "current_focus_areas": [
-    "【明天主菜】过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
+    "【今天主菜 12-21】先看是谁再定词尾：yo -é/-í/vine/puse/dije vs él -ó/-ió/vino/puso/dijo；le dije a …；说别人昨天的事用过去（abrió）",
+    "过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
     "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
     "不规则词干不带重音：12-19 听写已不加重音，保持",
     "yo -é / él -ó 规则词尾：12-18 全对，保持，混在练习里复习",
@@ -7330,5 +7331,65 @@
     "logro": "① 听写 10/10（-ió、pondré 重音全对）；③ 4/4；poder/poner 这次一次没混，动词和时态都选对；⑤ estuve、dijo、puse、llamaré 对；不再滑回现在时",
     "debilidad": "不规则过去/将来的人称（yo 还是 él）：podré←podrá、puse←puso；venir 过去还是自造 veno；-ir 规则 yo 过去写成 -é（abré）；llegar 的 gu 拼写；② 单词拼写 reunión、recibo、correo",
     "siguiente": "Día 120：yo vs él 在过去和将来里成对练（pude/pudo、puse/puso、podré/podrá、pondré/pondrá、vine/vino）；-ar 的 yo -é vs -er/-ir 的 yo -í（llegué、abrí、comí）；单词 la reunión、el recibo、el correo 再考；角色对话里说别人做的事时人称和时态（abrió、le dije）"
+  },
+  "dia_2026_12_21": {
+    "estado": "已出题，等交卷（12-21）",
+    "dia": 120,
+    "artifact": "https://claude.ai/artifact/Wxs1qMrmVgCXhHQe6KcLVa",
+    "tema": "先看是谁再定词尾：yo vs él 的过去（vine/vino、puse/puso、dije/dijo、llegué/llegó、abrí/abrió）；le dije a …；él 将来（llegará、llamará）；单词 la reunión / el recibo / el correo",
+    "por_que": "Día 119 22/31：veno←vine/vino，puse←puso、podré←podrá（yo/él 反了），llegé←llegué，abré←abrí；角色对话 abre←abrió，te dijo con Max←le dije a Max；② reunión/recibo/correo 错",
+    "dictado": [
+      "Ayer vine a las diez.",
+      "Luis llegó muy tarde.",
+      "Yo abrí la oficina.",
+      "Puse la llave aquí.",
+      "Él dijo que sí.",
+      "Luis le dijo a Max que no.",
+      "¿Qué te dijo el jefe?",
+      "Mañana Luis llamará temprano.",
+      "Mañana él revisará el pedido.",
+      "Ayer él salió temprano."
+    ],
+    "nota_dictado": "今天听写改成 10 个短句、整句写（Dalia 念句子本身，不套 Digo ___）；大小写标点不算，重音算。短文里有 llegué/vino/abrió/revisé/dije/puso/llegará，听写的关键动词避开了",
+    "palabras_test": [
+      "la reunión",
+      "el recibo",
+      "el correo",
+      "la factura",
+      "el camión",
+      "la caja"
+    ],
+    "lectura": {
+      "titulo": "我和 Luis 的一天（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "b",
+        "a",
+        "b",
+        "a"
+      ]
+    },
+    "habla": [
+      "Ayer yo ___ tarde（vine）",
+      "Ayer Luis ___ tarde（vino）",
+      "Ayer él ___ la caja en el camión（puso）",
+      "Ayer yo le ___ a Max que faltaba un recibo（dije）",
+      "Mañana el camión ___ a las diez（llegará）"
+    ],
+    "escrito": {
+      "titulo": "Faltaba un recibo",
+      "claves": [
+        "llegué",
+        "abrió",
+        "revisé",
+        "tuve",
+        "dije",
+        "puso",
+        "llamará"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发了；④ 5 道填空；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1221",
+    "nota_audio": "只用 Dalia（电脑上的 Edge），没装任何合成库、没录音；node + jsdom 测了全对 20 / 全错 0、有/没 Dalia 都无 JS 报错"
   }
 }

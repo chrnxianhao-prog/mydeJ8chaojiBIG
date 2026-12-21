@@ -58,3 +58,9 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - `ejemplo_d1220_page.py` 在 `armar` 之后打补丁：藏掉 Kokoro 按钮、没 Dalia 时点 ▶ 提示「用电脑上的 Edge 打开」、④ 改成「在聊天里写给我」。打完补丁的模板存在 `assets/daily-page-dalia-solo.d1220.template.html`，**没有覆盖** `daily-page-dalia.template.html`（下次要是装了库、有录音，还用原模板）。
 - `prueba_jsdom.js d1220 [dalia]`：node + jsdom 点一遍（有 / 没有 Dalia 两种）：全对 20 / 全错 0、自写卡严判、④⑤ 答案不在页面上。jsdom 装在 scratchpad：`npm install jsdom@24`，脚本里的路径按 /home/user/dia119 写的。
 - 练习区别用 ② 单词的答案（这天把 puerta / llave / pedido 换成 caja / bodega）。
+
+## 2026-12-21 补记（Día 120）
+
+- `ejemplo_d1221.py` / `_page.py`：在 `daily-page-dalia-solo.d1220.template.html` 上换文字（只用 Dalia，没录音）。打完补丁的模板存成 `assets/daily-page-dalia-solo.d1221.template.html`。
+- **听写改成 10 个短句、整句写**：`_page.py` 把 TEXTOS 里 `t{i}` 换成句子本身（不套 Digo ___），输入框拉宽。按单词的短文泄题检查不适用，改成只查要考的关键动词。
+- 说明文字里别点名 ④⑤ 的答案（这天差点在 ⑤ 说明和听写说明里写出 tuve / llamará）；`prueba_jsdom.js` 加了「交卷前 ④⑤ 答案泄漏」一行，路径改成 /home/user/dia120。
