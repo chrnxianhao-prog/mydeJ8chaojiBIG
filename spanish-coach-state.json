@@ -2843,6 +2843,7 @@
   },
   "current_focus_areas": [
     "【明天主菜】单词 la reunión / el recibo / el correo（连错三天，换记法：reunión = re + unión 合在一起；recibo = recibir 收到的东西；correo = 两个 r，跟 correr 跑一样）；sí / qué 的重音；vino 只有一个 n。yo vs él 12-22 已稳（④⑤ 11/12），混在练习里保持",
+    "小词别丢：el jefe、a la bodega、por la tarde、en la bodega（12-22 角色对话连丢 4 处）",
     "过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
     "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
     "不规则词干不带重音：12-19 听写已不加重音，保持",
@@ -7413,6 +7414,26 @@
       "escrito": "7/7（llegué、abrió、revisé、tuve、dije、puso、llamará 全对）",
       "total": "25/32（④⑤ 合计 11/12，在聊天里批）"
     },
-    "conclusion": "yo vs él 的过去和 él 将来已经能稳定产出（④⑤ 11/12，听写里的动词全对）。剩下：reunión / recibo / correo 三个词还记不住；sí（是）和 qué（什么）的重音；vino 别写成 vinno。"
+    "conclusion": "yo vs él 的过去和 él 将来已经能稳定产出（④⑤ 11/12，听写里的动词全对）。剩下：reunión / recibo / correo 三个词还记不住；sí（是）和 qué（什么）的重音；vino 别写成 vinno。",
+    "rol_diario": {
+      "escena": "Luis 在仓库问今天和昨天的事（12-22 深夜，6 问，全程西语）",
+      "bien": [
+        "no sé, no me dijo el jefe（sé 带重音、me dijo）",
+        "el correo、el recibo 在对话里写对",
+        "yo solo busqué la etiqueta（busqué 的 qu）",
+        "llegará（将来）",
+        "el jefe no estuvo（estuvo 不带重音）",
+        "会反问 ¿a qué hora viniste?"
+      ],
+      "errores": [
+        "yo llegé ← yo llegué（又漏 u）",
+        "yo no revisó ← yo no revisé（yo 用了 él 的词尾）",
+        "el chofer dice ← el chofer me dijo que（说昨天的事用了现在时）",
+        "al bodega ← a la bodega",
+        "por tarde ← por la tarde（12-19 也错过）",
+        "jefe no estuvo la bodega ← el jefe no estuvo en la bodega（漏 el、en）"
+      ],
+      "nota": "puse、le dije 都没用上（回答绕开了）；点评两处：小词 el / la / en 别丢；说自己用 yo 的词尾 llegué / revisé"
+    }
   }
 }
