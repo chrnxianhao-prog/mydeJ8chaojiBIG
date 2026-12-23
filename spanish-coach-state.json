@@ -1,10 +1,10 @@
 {
   "level": "A2",
   "streak": 5,
-  "total_completed_days": 119,
+  "total_completed_days": 120,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-20",
+  "last_task_date": "2026-12-21",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 6,
@@ -2842,7 +2842,7 @@
     ]
   },
   "current_focus_areas": [
-    "【今天主菜 12-21】先看是谁再定词尾：yo -é/-í/vine/puse/dije vs él -ó/-ió/vino/puso/dijo；le dije a …；说别人昨天的事用过去（abrió）",
+    "【明天主菜】单词 la reunión / el recibo / el correo（连错三天，换记法：reunión = re + unión 合在一起；recibo = recibir 收到的东西；correo = 两个 r，跟 correr 跑一样）；sí / qué 的重音；vino 只有一个 n。yo vs él 12-22 已稳（④⑤ 11/12），混在练习里保持",
     "过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
     "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
     "不规则词干不带重音：12-19 听写已不加重音，保持",
@@ -3477,8 +3477,8 @@
       "word": "revisé",
       "module": "高频动词",
       "date_wrong": "2026-12-19",
-      "correct_count": 0,
-      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ⑤ 写对（计 1）；12-19 ⑤2 写成 reviso（滑回现在时）→ 0"
+      "correct_count": 1,
+      "nota": "12-17 ⑤ 写成 revisó：主语是 yo，要用 -é；yo/él 人称混了；12-18 ⑤ 写对（计 1）；12-19 ⑤2 写成 reviso（滑回现在时）→ 0；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "llamé",
@@ -3490,9 +3490,9 @@
     {
       "word": "vino",
       "module": "不规则过去式",
-      "date_wrong": "2026-12-20",
+      "date_wrong": "2026-12-22",
       "correct_count": 0,
-      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次；12-18 听写写对（计 1）；12-19 ⑤7 又写成 veno（第 5 次）→ 0；12-20 ⑤4 又写成 veno（第 6 次）→ 0"
+      "nota": "venir 过去 él = vino（vin-）。听写写成 veno：12-12、12-16、12-17 共 4 次；12-18 听写写对（计 1）；12-19 ⑤7 又写成 veno（第 5 次）→ 0；12-20 ⑤4 又写成 veno（第 6 次）→ 0；12-22 ④2 写成 vinno（多一个 n，不再是 veno）→ 仍 0"
     },
     {
       "word": "traje",
@@ -3506,22 +3506,22 @@
       "word": "vine",
       "module": "不规则过去式",
       "date_wrong": "2026-12-20",
-      "correct_count": 0,
-      "nota": "venir 过去 yo = vine（不带重音）。12-18 听写写成 viné；12-19 ④1 写成 vení（自造词尾）；12-20 ④1 写成 veno → 0"
+      "correct_count": 1,
+      "nota": "venir 过去 yo = vine（不带重音）。12-18 听写写成 viné；12-19 ④1 写成 vení（自造词尾）；12-20 ④1 写成 veno → 0；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "dije",
       "module": "不规则过去式",
       "date_wrong": "2026-12-19",
-      "correct_count": 1,
-      "nota": "decir 过去 yo = dije（不带重音）。12-19 听写写成 deje，④3 写成 dice（现在时）；12-20 听写写对（隔天，计 1）"
+      "correct_count": 2,
+      "nota": "decir 过去 yo = dije（不带重音）。12-19 听写写成 deje，④3 写成 dice（现在时）；12-20 听写写对（隔天，计 1）；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "dijo",
       "module": "不规则过去式",
       "date_wrong": "2026-12-19",
-      "correct_count": 1,
-      "nota": "decir 过去 él = dijo。12-19 ⑤5 写成 dice（现在时）；12-20 ⑤5 写对（隔天，计 1）"
+      "correct_count": 2,
+      "nota": "decir 过去 él = dijo。12-19 ⑤5 写成 dice（现在时）；12-20 ⑤5 写对（隔天，计 1）；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "pudo",
@@ -3547,23 +3547,23 @@
     {
       "word": "la reunión",
       "module": "工作",
-      "date_wrong": "2026-12-20",
+      "date_wrong": "2026-12-22",
       "correct_count": 0,
-      "nota": "会议。12-19 ② 写成 la recacióm；12-20 ② 写成 la runión"
+      "nota": "会议。12-19 ② 写成 la recacióm；12-20 ② 写成 la runión；12-22 ② 写成 la reunción"
     },
     {
       "word": "el recibo",
       "module": "购物",
-      "date_wrong": "2026-12-20",
+      "date_wrong": "2026-12-22",
       "correct_count": 0,
-      "nota": "收据。12-19 ② 只写了 el r；12-20 ② 写成 el reviso"
+      "nota": "收据。12-19 ② 只写了 el r；12-20 ② 写成 el reviso；12-22 ② 又只写了 el r"
     },
     {
       "word": "el correo",
       "module": "工作",
-      "date_wrong": "2026-12-20",
+      "date_wrong": "2026-12-22",
       "correct_count": 0,
-      "nota": "邮件。12-20 ② 只写了 el c"
+      "nota": "邮件。12-20 ② 只写了 el c；12-22 ② 写成 el cerro"
     },
     {
       "word": "podrá",
@@ -3576,22 +3576,36 @@
       "word": "puso",
       "module": "不规则过去式",
       "date_wrong": "2026-12-20",
-      "correct_count": 0,
-      "nota": "poner 过去 él = puso。12-20 ④3 写成 puse（动词和时态对，人称错：主语 él）"
+      "correct_count": 1,
+      "nota": "poner 过去 él = puso。12-20 ④3 写成 puse（动词和时态对，人称错：主语 él）；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "llegué",
       "module": "规则过去式",
       "date_wrong": "2026-12-20",
-      "correct_count": 0,
-      "nota": "llegar 过去 yo = llegué（g 和 é 中间加 u 保持读音）。12-20 ⑤1 写成 llegé"
+      "correct_count": 1,
+      "nota": "llegar 过去 yo = llegué（g 和 é 中间加 u 保持读音）。12-20 ⑤1 写成 llegé；12-22 Día 120 写对（计 1）"
     },
     {
       "word": "abrí",
       "module": "规则过去式",
       "date_wrong": "2026-12-20",
+      "correct_count": 1,
+      "nota": "abrir 过去 yo = abrí（-er/-ir 的 yo 是 -í，不是 -é）。12-20 ⑤2 写成 abré；12-22 Día 120 写对（计 1）"
+    },
+    {
+      "word": "sí",
+      "module": "重音",
+      "date_wrong": "2026-12-22",
       "correct_count": 0,
-      "nota": "abrir 过去 yo = abrí（-er/-ir 的 yo 是 -í，不是 -é）。12-20 ⑤2 写成 abré"
+      "nota": "「是、对」要带重音，没重音的 si 是「如果」。12-22 听写写成 si"
+    },
+    {
+      "word": "qué",
+      "module": "重音",
+      "date_wrong": "2026-12-22",
+      "correct_count": 0,
+      "nota": "问句里的「什么」要带重音。12-22 听写 ¿Qué te dijo el jefe? 写成 que"
     }
   ],
   "module_wrong_banks": {
@@ -7333,7 +7347,7 @@
     "siguiente": "Día 120：yo vs él 在过去和将来里成对练（pude/pudo、puse/puso、podré/podrá、pondré/pondrá、vine/vino）；-ar 的 yo -é vs -er/-ir 的 yo -í（llegué、abrí、comí）；单词 la reunión、el recibo、el correo 再考；角色对话里说别人做的事时人称和时态（abrió、le dije）"
   },
   "dia_2026_12_21": {
-    "estado": "已出题，等交卷（12-21）",
+    "estado": "完成（12-22 晚交，25/32）",
     "dia": 120,
     "artifact": "https://claude.ai/artifact/Wxs1qMrmVgCXhHQe6KcLVa",
     "tema": "先看是谁再定词尾：yo vs él 的过去（vine/vino、puse/puso、dije/dijo、llegué/llegó、abrí/abrió）；le dije a …；él 将来（llegará、llamará）；单词 la reunión / el recibo / el correo",
@@ -7390,6 +7404,15 @@
     },
     "nota_chat": "②③④⑤ 题目已在聊天里先发了；④ 5 道填空；④⑤ 答案没放在页面上",
     "db": "resultados/dia-1221",
-    "nota_audio": "只用 Dalia（电脑上的 Edge），没装任何合成库、没录音；node + jsdom 测了全对 20 / 全错 0、有/没 Dalia 都无 JS 报错"
+    "nota_audio": "只用 Dalia（电脑上的 Edge），没装任何合成库、没录音；node + jsdom 测了全对 20 / 全错 0、有/没 Dalia 都无 JS 报错",
+    "resultado": {
+      "oido": "7/10（7 句里的动词全对：vine、llegó、abrí、puse、dijo、le dijo a、llamará、revisará、salió；错：dize←diez、si←sí、que←qué，重音错在 sí / qué 上，不在动词上）",
+      "palabras": "3/6（la factura、el camión、la caja 对；la reunción←la reunión、el r←el recibo、el cerro←el correo：这三个词连续第二、三天错）",
+      "lectura": "4/4",
+      "habla": "4/5（vine、puso、dije、llegará 对；vinno←vino，多了一个 n，但已经不是 veno）",
+      "escrito": "7/7（llegué、abrió、revisé、tuve、dije、puso、llamará 全对）",
+      "total": "25/32（④⑤ 合计 11/12，在聊天里批）"
+    },
+    "conclusion": "yo vs él 的过去和 él 将来已经能稳定产出（④⑤ 11/12，听写里的动词全对）。剩下：reunión / recibo / correo 三个词还记不住；sí（是）和 qué（什么）的重音；vino 别写成 vinno。"
   }
 }
