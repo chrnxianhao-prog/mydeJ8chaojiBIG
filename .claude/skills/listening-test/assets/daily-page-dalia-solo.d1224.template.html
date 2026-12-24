@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>每日练习 · 小词别漏</title>
+<meta name="claude:search" content="每日西班牙语练习页（小词别漏：el / la、en la、por la tarde，yo 的过去 -é）：用浏览器朗读声音听句子跟读、盲听、看中文自己写，然后做听写、单词和阅读三节小测并交卷。一页长卷，按节往下做，带播放按钮和填空框。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Petrona:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --ground:#F1F4F3; --surface:#FFFFFF; --ink:#15201E; --ink-soft:#566360;
+    --line:#D6DEDB; --accent:#0F766E; --accent-ink:#FFFFFF;
+    --yo:#7C3AED; --ud:#0F766E; --warn:#B45309;
+    --display:"Petrona",Georgia,"Songti SC",serif;
+    --body:"IBM Plex Sans",system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:#0E1413; --surface:#18211F; --ink:#E7EDEB; --ink-soft:#97A5A1;
+      --line:#2A3633; --accent:#2DD4BF; --accent-ink:#0E1413;
+      --yo:#A78BFA; --ud:#2DD4BF; --warn:#F59E0B;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:#0E1413; --surface:#18211F; --ink:#E7EDEB; --ink-soft:#97A5A1;
+    --line:#2A3633; --accent:#2DD4BF; --accent-ink:#0E1413;
+    --yo:#A78BFA; --ud:#2DD4BF; --warn:#F59E0B;
+  }
+  * { box-sizing:border-box; }
+  body {
+    background:var(--ground); color:var(--ink); font-family:var(--body);
+    font-size:16px; line-height:1.6; padding:42px 20px 72px;
+    display:flex; justify-content:center;
+  }
+  main { width:100%; max-width:620px; display:flex; flex-direction:column; gap:30px; }
+  .eyebrow {
+    font-family:var(--mono); font-size:12px; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--ink-soft); margin:0 0 10px;
+  }
+  h1 {
+    font-family:var(--display); font-size:clamp(2rem,7vw,2.6rem); font-weight:600;
+    line-height:1.1; letter-spacing:-.015em; text-wrap:balance; margin:0 0 14px;
+  }
+  .lede { margin:0; color:var(--ink-soft); max-width:58ch; }
+  .lede b { color:var(--ink); font-weight:600; }
+  section { display:flex; flex-direction:column; gap:11px; }
+  section > h2 {
+    font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--ink-soft); margin:0; font-weight:500;
+  }
+  section > .sub { margin:-6px 0 2px; font-size:14.5px; color:var(--ink-soft); }
+  section > .sub b { color:var(--ink); font-weight:600; }
+  .card {
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:13px 16px; display:flex; flex-direction:column; gap:9px;
+  }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button {
+    font-family:var(--body); font-size:13.5px; font-weight:500; color:var(--ink);
+    background:transparent; border:1px solid var(--line); border-radius:999px;
+    padding:6px 13px; display:inline-flex; align-items:center; gap:7px;
+    cursor:pointer; transition:border-color .15s,color .15s,background .15s;
+  }
+  button:hover { border-color:var(--accent); color:var(--accent); }
+  button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  button.play { padding-left:9px; }
+  button.play[data-state="playing"] { border-color:var(--accent); color:var(--accent); }
+  button.play .dot {
+    width:16px; height:16px; flex:none; border-radius:50%; background:var(--accent);
+    color:var(--accent-ink); display:grid; place-items:center; font-size:6.5px; line-height:1;
+  }
+  button.play[data-k="yo"] .dot { background:var(--yo); }
+  button.play[data-k="ud"] .dot { background:var(--ud); }
+  button.rev { font-size:13px; color:var(--ink-soft); margin-left:auto; }
+  .oculto { display:none !important; }
+  .resp { display:flex; flex-direction:column; gap:2px; }
+  .rap .zhq { font-size:1.12rem; font-weight:600; margin:0; }
+  .rap button.go { font-weight:600; color:var(--accent); border:1.5px solid var(--accent); background:transparent;
+    border-radius:999px; padding:6px 16px; font-size:14px; cursor:pointer; font-variant-numeric:tabular-nums; }
+  .rap button.go[data-state="contando"] { background:var(--accent); color:var(--accent-ink); }
+  .resp .es { font-family:var(--display); font-size:1.08rem; font-weight:600; margin:0; }
+  .resp .zh { font-size:13.5px; color:var(--ink-soft); margin:0; }
+  /* 规则卡 */
+  .verbo { display:flex; align-items:baseline; gap:9px; }
+  .verbo .inf { font-family:var(--display); font-size:1.15rem; font-weight:600; }
+  .verbo .zh { font-size:13px; color:var(--ink-soft); }
+  .flecha {
+    display:flex; align-items:center; gap:9px; flex-wrap:wrap;
+    font-family:var(--mono); font-size:14px;
+  }
+  .flecha .f-yo { color:var(--yo); font-weight:500; }
+  .flecha .f-ud { color:var(--ud); font-weight:600; }
+  .flecha .sep { color:var(--ink-soft); }
+  .ej { margin:0; font-size:14px; }
+  .ej b { font-family:var(--display); font-size:1.02rem; font-weight:600; }
+  .ej span { color:var(--ink-soft); }
+  /* 小测 */
+  .q { background:var(--surface); border:1px solid var(--line); border-radius:10px;
+       padding:12px 15px; display:flex; flex-direction:column; gap:8px; }
+  .q[data-mark="ok"]  { border-color:var(--accent); }
+  .q[data-mark="mal"] { border-color:var(--warn); }
+  .q .n { font-family:var(--mono); font-size:12px; color:var(--ink-soft); }
+  .opts { display:flex; gap:8px; flex-wrap:wrap; }
+  .opts button[aria-pressed="true"] {
+    background:var(--accent); border-color:var(--accent); color:var(--accent-ink);
+    font-weight:600; border-width:2px; outline:2px solid var(--accent); outline-offset:2px;
+  }
+  .opts button[aria-pressed="true"]:hover { color:var(--accent-ink); }
+  .opts button:disabled { opacity:.45; cursor:not-allowed; border-style:dashed; }
+  .opts button[aria-pressed="true"]::before { content:"✓"; font-size:12px; margin-right:2px; }
+  .fb { margin:0; font-size:13.5px; }
+  .fb[data-mark="ok"]  { color:var(--accent); }
+  .fb[data-mark="mal"] { color:var(--warn); }
+  .fb.oculto { display:none !important; }
+  .par .zh.oculto { display:none !important; }
+  .card .verbo { margin-bottom:2px; }
+  button.grande {
+    font-size:15px; font-weight:600; padding:11px 24px; align-self:flex-start;
+    border-color:var(--accent); color:var(--accent);
+  }
+  button.grande:hover { background:var(--accent); color:var(--accent-ink); }
+  #marcador {
+    background:var(--surface); border:1px solid var(--line);
+    border-left:3px solid var(--accent); border-radius:10px; padding:16px 18px;
+  }
+  #marcador h3 { font-family:var(--display); font-size:1.5rem; margin:0 0 5px; font-weight:600; }
+  #marcador p { margin:0; color:var(--ink-soft); font-size:14.5px; }
+  .after { border-top:1px solid var(--line); padding-top:18px; margin:0;
+           color:var(--ink-soft); font-size:15px; }
+  .after b { color:var(--ink); font-weight:600; }
+  #guardado { font-family:var(--mono); font-size:12px; color:var(--ink-soft); }
+
+  /* 标签页 */
+  .tabs-bar {
+    position:sticky; top:0; z-index:5; background:var(--ground);
+    padding:10px 0; margin:-10px 0;
+  }
+  .tabs {
+    display:flex; gap:6px; background:var(--surface); width:max-content;
+    border:1px solid var(--line); border-radius:999px; padding:4px;
+  }
+  .tabs button {
+    border:none; border-radius:999px; padding:8px 20px; font-size:14.5px; font-weight:600;
+    color:var(--ink-soft);
+  }
+  .tabs button[aria-selected="true"] { background:var(--accent); color:var(--accent-ink); }
+  .tabs button:hover { color:var(--ink); }
+  .tabs button[aria-selected="true"]:hover { color:var(--accent-ink); }
+  .panel { display:flex; flex-direction:column; gap:30px; }
+  .panel[hidden] { display:none; }
+  /* 输入框 */
+  .fila { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .fila input {
+    font-family:var(--display); font-size:1.05rem; color:var(--ink);
+    background:transparent; border:none; border-bottom:1.5px solid var(--line);
+    padding:4px 6px; width:160px; text-align:center;
+  }
+  .fila input:focus { outline:none; border-bottom-color:var(--accent); }
+  .frase { font-family:var(--display); font-size:1.06rem; margin:0; line-height:1.45; }
+  .frase .hueco { color:var(--ink-soft); letter-spacing:.06em; }
+  .cue { font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); }
+  .aviso {
+    background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--warn);
+    border-radius:10px; padding:13px 16px; font-size:14.5px; color:var(--ink-soft);
+  }
+  .aviso b { color:var(--ink); font-weight:600; }
+
+
+  /* 五节大纲新增 */
+  .familia { display:flex; flex-direction:column; gap:6px; }
+  .formas { display:flex; gap:7px; flex-wrap:wrap; }
+  .forma-et {
+    font-family:var(--mono); font-size:11px; color:var(--ink-soft);
+    align-self:center; margin-right:2px;
+  }
+  .texto-lectura {
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    padding:16px 18px; display:flex; flex-direction:column; gap:9px;
+  }
+  .texto-lectura .linea { display:flex; gap:9px; align-items:flex-start; }
+  .texto-lectura .linea .num {
+    font-family:var(--mono); font-size:11px; color:var(--ink-soft); flex:none;
+    width:16px; padding-top:5px;
+  }
+  .texto-lectura .linea p {
+    font-family:var(--display); font-size:1.04rem; margin:0; line-height:1.5; flex:1;
+  }
+  .tarea {
+    background:var(--surface); border:1px solid var(--line);
+    border-left:3px solid var(--yo); border-radius:10px; padding:14px 17px;
+    display:flex; flex-direction:column; gap:8px;
+  }
+  .tarea ol, .tarea ul { margin:0; padding-left:22px; display:flex; flex-direction:column; gap:7px; }
+  .tarea li { font-size:15px; }
+  .tarea li b { color:var(--ink); }
+  .tarea .aqui {
+    font-family:var(--mono); font-size:12px; color:var(--yo);
+    letter-spacing:.04em; text-transform:uppercase;
+  }
+  .debe { display:flex; gap:7px; flex-wrap:wrap; }
+  .debe span {
+    font-family:var(--mono); font-size:12.5px; padding:4px 10px;
+    border:1px solid var(--yo); color:var(--yo); border-radius:999px;
+  }
+
+  .lineas { display:flex; flex-direction:column; gap:9px; }
+  .lineas .ln { display:flex; flex-direction:column; gap:2px; }
+  .lineas .ln p { margin:0; font-family:var(--display); font-size:1.03rem; }
+  .lineas .ln span { font-size:12.5px; color:var(--ink-soft); font-family:var(--mono); }
+  .par { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .par .zh { font-size:13px; color:var(--ink-soft); margin-left:auto; }
+  button.play[data-k="tu"] .dot { background:var(--yo); }
+  button.play[data-k="ud"] .dot { background:var(--ud); }
+
+  @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+</style>
+
+<main>
+  <header>
+    <p class="eyebrow">Día 121 · 24 dic 2026</p>
+    <h1>El jefe, en la bodega, por la tarde</h1>
+    <p class="lede">
+      <b>¡Hola, Haoge!</b> 上次的小作文 <b>7/7 全对</b>，阅读 4/4，<b>yo 和 él 的过去分清了</b> 👍 角色对话里 estuvo、me dijo、no sé、busqué、llegará 都对，correo 和 recibo 也写对了。<br>
+      还在丢分的是<b>小词</b>：jefe → <b>el jefe</b>，bodega → <b>en la bodega / a la bodega</b>，por tarde → <b>por la tarde</b>。另外 yo llegé → <b>llegué</b>、yo no revisó → <b>yo no revisé</b>，单词 reunión / recibo / correo，还有 <b>sí / qué</b> 的重音。<br>
+      今天就练：<b>名词前带 el / la，说地点带 en la / a la，说时间带 por la</b>；yo 的过去写 <b>-é</b>。
+    </p>
+  </header>
+
+  <div class="card" id="voces">
+    <p style="margin:0;font-size:14px"><b>声音</b>　<span style="color:var(--ink-soft)">今天<b>只用 Dalia</b>（Edge 浏览器「大声朗读」的墨西哥女声）：请在<b>电脑上用 Edge</b> 打开这一页，手机上没有声音。</span></p>
+    <div class="opts">
+      <button type="button" data-voz="dalia" aria-pressed="false">Dalia（默认）</button>
+      <button type="button" data-voz="kokoro" aria-pressed="false" hidden>Kokoro（备用）</button>
+    </div>
+    <p class="fb" id="voz-estado" style="margin:0"></p>
+  </div>
+
+  <div class="tabs-bar">
+    <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-panel="practica" aria-selected="true">练习</button>
+    <button type="button" role="tab" data-panel="prueba" aria-selected="false">测试</button>
+  </div>
+  </div>
+
+  <div class="panel" id="practica">
+    <section>
+      <h2>① 看着字学：6 个</h2>
+      <p class="sub"><b>字和中文都摆出来了。</b>都是③阅读和⑤小作文里会碰到的。每个听 2 遍、跟着念出声。</p>
+      <div id="previo"></div>
+    </section>
+
+    <section>
+      <h2>② 小词别漏：el / la · en la / a la · por la</h2>
+      <div class="tarea" style="border-left-color:var(--ud)">
+        <p style="margin:0;font-size:15px;line-height:1.9">
+          名词前带 <b>el / la</b>：<b>el</b> jefe · <b>el</b> correo · <b>el</b> recibo · <b>la</b> bodega · <b>la</b> reunión · <b>la</b> tarde<br>
+          在哪儿 → <b>en la</b> bodega · 到哪儿 → <b>a la</b> bodega · <b>al</b> almacén（a + el = al）<br>
+          时间：<b>por la</b> tarde · <b>por la</b> mañana · <b>por la</b> noche（别漏 la）<br>
+          yo 的过去 <b>-é</b>：revis<b>é</b> · lleg<b>ué</b>（g → gu）· bus<b>qué</b>（c → qu）<br>
+          <b>sí</b>（是的）· <b>¿qué?</b>（问句）带重音；si（如果）· que（连接词）不带
+        </p>
+        <p style="margin:0;font-size:13.5px;color:var(--ink-soft)">
+          不加 u 的 llegé 念成 llejé，不加 qu 的 buscé 念成 busé。救命句：<b>¿Cómo se dice esto en español?</b>
+        </p>
+      </div>
+      <p class="sub">每组三句都点，<b>注意词尾</b>，听完再翻中文。</p>
+      <div id="tres"></div>
+    </section>
+
+    <section>
+      <h2>③ 盲听 6 句（上面过完再来）</h2>
+      <p class="sub">每句里都有上面<b>一个</b>词，其它词你都学过。<b>先听 2–3 遍</b>，试着跟着说出来 → 再点「看原文」看自己哪里没听出来 → 最后「翻中文」。<b>听不出来的词记下来在聊天里告诉我</b>，我下次专门练。</p>
+      <div id="ciegas"></div>
+    </section>
+
+    <section>
+      <h2>今日句块：下午到仓库，找收据</h2>
+      <p class="sub">五句连起来：我下午到的仓库 → 老板在办公室 → 发生什么了 → 我找了收据 → 对，找到了。每句跟读 3 遍，然后<b>五句连着说一遍</b>。</p>
+      <div id="bloques"></div>
+    </section>
+
+    <section>
+      <h2>口语快答：看中文，5 秒内说出来</h2>
+      <p class="sub">点「开始」，<b>倒数 5 秒内张嘴说西语</b>（念出声，或者用语音输入）。说不全也要说，<b>想不起来的词就用 ¿Cómo se dice…? 绕过去</b>。5 秒到了答案自己出来，点 ▶ 听 Dalia 念一遍再跟一遍。</p>
+      <div id="rapido"></div>
+    </section>
+
+    <section>
+      <h2>看中文自己写</h2>
+      <p class="sub">8 张，<b>重音算分</b>：llegué 要 <b>gu + é</b>，busqué 要 <b>qu + é</b>，revisé 的 é、reunión 的 ó、sí 的 í 都要带。名词<b>带 el / la</b>。<b>写完用语音念一遍。</b></p>
+      <div id="viejas"></div>
+    </section>
+
+    <p class="after" style="border:none;padding:0">听熟了再切<b>测试</b>。</p>
+  </div>
+
+  <div class="panel" id="prueba" hidden>
+    <p class="aviso">
+      练习那页过完了再做。<b>听写的重音照样是考点：漏了、多了都算错</b>。单词和阅读不严判重音。
+    </p>
+
+    <section>
+      <h2>① 听写（10 句）</h2>
+      <p class="sub">点 ▶ 听，每题是<b>一个短句</b>，<b>整句写下来，小词别漏</b>（el / la、en la、a la、por la）。大小写和标点不算分，<b>重音算分</b>：yo 的 -é、sí、qué 都要带。听不清就点「念两遍」。</p>
+      <div id="test"></div>
+    </section>
+
+    <section>
+      <h2>② 单词（6 题）</h2>
+      <p class="sub">中文 → 西语，名词<b>带冠词 el / la</b>。跟聊天里发的是同一组。</p>
+      <div id="palabras"></div>
+    </section>
+
+    <section>
+      <h2>③ 阅读理解（4 题）</h2>
+      <p class="sub">我在仓库的一个下午。toda la tarde、encontré、me preguntó、pasó 上面学过。<b>先点 ▶ 听一遍再读</b>，每题选 a / b。</p>
+      <div class="texto-lectura" id="texto"></div>
+      <div id="lectura"></div>
+    </section>
+
+    <button class="grande" type="button" id="entregar">交卷（前三节）</button>
+    <div id="marcador" class="oculto"></div>
+
+    <section>
+      <h2>④ 填空（6 题，别漏小词）</h2>
+      <div class="tarea">
+        <span class="aqui">→ 在聊天里写给我（按编号）</span>
+        <ol id="habla"></ol>
+      </div>
+    </section>
+
+    <section>
+      <h2>⑤ 小作文</h2>
+      <div class="tarea">
+        <span class="aqui">→ 在聊天里写给我　·　每行写半句</span>
+        <p style="margin:0"><b id="es-titulo"></b></p>
+        <p style="margin:0;font-size:14px;color:var(--ink-soft)" id="es-pide"></p>
+        <div class="lineas" id="es-lineas"></div>
+      </div>
+    </section>
+
+    <p class="after">
+      前三节的分自动传回来。<b>口语和小作文在聊天里交。</b><br>
+      交完还有 <b>⑥ 角色对话</b>：我在聊天里演一个角色用西语问你，你用西语答。
+      <span id="guardado"></span>
+    </p>
+  </div>
+</main>
+
+<script>
+  const CLIPS = __AUDIO__;
+  const D = __DATA__;
+  const TEXTOS = __TEXTOS__;
+
+  // ── 声音：Edge 浏览器里有 Dalia 就用它现场念，没有就放页面里的 Kokoro 录音 ──
+  let modo = "kokoro", dalia = null;
+  const sintesis = (function () { try { return window.speechSynthesis || null; } catch (e) { return null; } })();
+  const btnK = document.querySelector('#voces [data-voz="kokoro"]');
+  const btnD = document.querySelector('#voces [data-voz="dalia"]');
+  const vozEstado = document.getElementById("voz-estado");
+  function pintarVoz() {
+    btnK.setAttribute("aria-pressed", modo === "kokoro" ? "true" : "false");
+    btnD.setAttribute("aria-pressed", modo === "dalia" ? "true" : "false");
+    btnD.disabled = !dalia;
+    vozEstado.dataset.mark = dalia ? "ok" : "";
+    vozEstado.textContent = dalia
+      ? (modo === "dalia" ? "✓ 正在用 Dalia 念：" + dalia.name : "这台设备有 Dalia，点上面切换")
+      : "这台设备上没找到 Dalia。" + "请在电脑上用 Edge 打开这一页才有声音（今天只用 Dalia，没做录音，手机上没有声音）";
+  }
+  function buscarDalia() {
+    try {
+      const vs = sintesis ? sintesis.getVoices() : [];
+      dalia = vs.find(function (v) { return /dalia/i.test(v.name) && /es[-_]MX/i.test(v.lang); }) ||
+              vs.find(function (v) { return /dalia/i.test(v.name); }) || null;
+    } catch (e) { dalia = null; }
+    if (!dalia && modo === "dalia") modo = "kokoro";
+    if (dalia) {
+      let pref = null;
+      try { pref = localStorage.getItem("voz"); } catch (e) {}
+      modo = "dalia";
+    }
+    pintarVoz();
+  }
+  buscarDalia();
+  try { if (sintesis) sintesis.onvoiceschanged = function () {
+    buscarDalia();
+  }; } catch (e) {}
+  [btnK, btnD].forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (b.disabled) return;
+      modo = b.dataset.voz; pintarVoz();
+      try { localStorage.setItem("voz", modo); } catch (e) {}
+    });
+  });
+  function decirDalia(key, button) {
+    const txt = TEXTOS[key.replace(/_dos$/, "")];
+    if (!txt) return false;
+    if (button.dataset.state === "playing") {
+      sintesis.cancel(); button.dataset.state = "idle"; return true;
+    }
+    sintesis.cancel();
+    document.querySelectorAll('button.play[data-state="playing"]').forEach(function (x) { x.dataset.state = "idle"; });
+    const veces = /_dos$/.test(key) ? 2 : 1;
+    for (let i = 0; i < veces; i++) {
+      const u = new SpeechSynthesisUtterance(txt);
+      try { u.voice = dalia; } catch (e) {}
+      u.lang = dalia.lang || "es-MX"; u.rate = 0.9;
+      if (i === veces - 1) u.onend = function () { button.dataset.state = "idle"; };
+      sintesis.speak(u);
+    }
+    button.dataset.state = "playing";
+    return true;
+  }
+
+
+  // ── 标签页 ──────────────────────────────────
+  const tabs = document.querySelectorAll(".tabs button");
+  function abrir(nombre) {
+    tabs.forEach(function (b) {
+      b.setAttribute("aria-selected", b.dataset.panel === nombre ? "true" : "false");
+    });
+    ["practica", "prueba"].forEach(function (p) {
+      document.getElementById(p).hidden = p !== nombre;
+    });
+    try { localStorage.setItem("dia1224.tab", nombre); } catch (e) {}
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  tabs.forEach(function (b) {
+    b.addEventListener("click", function () { abrir(b.dataset.panel); });
+  });
+  try {
+    const guardadoTab = localStorage.getItem("dia1224.tab");
+    if (guardadoTab === "prueba") abrir("prueba");
+  } catch (e) {}
+
+  const sinTilde = function (s) {
+    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  };
+  const limpiar = function (s) {
+    return s.trim().toLowerCase().replace(/[.,;:¿?¡!]/g, "").replace(/\s+/g, " ").trim();
+  };
+
+  const cache = {};
+  let current = null;
+
+  function play(key, button) {
+    if (!CLIPS[key] && !(dalia && sintesis)) {
+      vozEstado.textContent = "没有声音：请在电脑上用 Edge 打开这一页才有声音（今天只用 Dalia，没做录音，手机上没有声音）";
+      vozEstado.scrollIntoView({ block: "center", behavior: "smooth" });
+      return;
+    }
+    if (modo === "dalia" && dalia && sintesis) {
+      if (current) { current.audio.pause(); current.audio.currentTime = 0; current.button.dataset.state = "idle"; current = null; }
+      if (decirDalia(key, button)) return;
+    }
+    if (current && current.button !== button) {
+      current.audio.pause(); current.audio.currentTime = 0;
+      current.button.dataset.state = "idle";
+    }
+    if (!cache[key]) cache[key] = new Audio("data:audio/mpeg;base64," + CLIPS[key]);
+    const audio = cache[key];
+    if (!audio.paused) {
+      audio.pause(); audio.currentTime = 0;
+      button.dataset.state = "idle"; current = null; return;
+    }
+    audio.currentTime = 0; audio.play();
+    button.dataset.state = "playing";
+    current = { audio: audio, button: button };
+    audio.onended = function () { button.dataset.state = "idle"; current = null; };
+  }
+
+  function cablear(el) {
+    el.querySelectorAll("button.play").forEach(function (b) {
+      b.addEventListener("click", function () { play(b.dataset.key, b); });
+    });
+  }
+
+  // ── 练习：三个时间 ──
+  const hostTr = document.getElementById("tres");
+  D.tres.forEach(function (g) {
+    const el = document.createElement("div");
+    el.className = "card";
+    let h = '<div class="verbo"><span class="inf">' + g.verbo + "</span></div>";
+    g.filas.forEach(function (f) {
+      h += '<div class="par">' +
+        '<button class="play" type="button" data-key="g' + g.g + "_" + f.k + '" data-state="idle">' +
+          '<span class="dot">&#9654;</span>' + f.es + "</button>" +
+        '<span class="zh oculto">' + f.zh + "　·　" + f.regla + "</span></div>";
+    });
+    h += '<div class="btns"><button class="rev" type="button">翻中文</button></div>';
+    el.innerHTML = h;
+    hostTr.appendChild(el);
+    cablear(el);
+    const rev = el.querySelector("button.rev");
+    rev.addEventListener("click", function () {
+      const zs = el.querySelectorAll(".zh");
+      const abierto = !zs[0].classList.contains("oculto");
+      zs.forEach(function (z) { z.classList.toggle("oculto", abierto); });
+      rev.textContent = abierto ? "翻中文" : "藏起来";
+    });
+  });
+
+  // ── 练习：今日句块（同三组的卡片样式）──
+  const hostB = document.getElementById("bloques");
+  (D.bloques || []).forEach(function (g) {
+    const el = document.createElement("div");
+    el.className = "card";
+    let h = '<div class="verbo"><span class="inf">' + g.verbo + "</span></div>";
+    g.filas.forEach(function (f) {
+      h += '<div class="par">' +
+        '<button class="play" type="button" data-key="g' + g.g + "_" + f.k + '" data-state="idle">' +
+          '<span class="dot">&#9654;</span>' + f.es + "</button>" +
+        '<span class="zh oculto">' + f.zh + "</span></div>";
+    });
+    h += '<div class="btns"><button class="rev" type="button">翻中文</button></div>';
+    el.innerHTML = h;
+    hostB.appendChild(el);
+    cablear(el);
+    const rev = el.querySelector("button.rev");
+    rev.addEventListener("click", function () {
+      const zs = el.querySelectorAll(".zh");
+      const abierto = !zs[0].classList.contains("oculto");
+      zs.forEach(function (z) { z.classList.toggle("oculto", abierto); });
+      rev.textContent = abierto ? "翻中文" : "藏起来";
+    });
+  });
+
+  // ── 练习：老词主动回忆 ──
+  const hostV = document.getElementById("viejas");
+  D.viejas.forEach(function (f) {
+    const el = document.createElement("div");
+    el.className = "card";
+    el.innerHTML =
+      '<p class="cue" style="margin:0;font-size:14px">' + f.zh + "　<b>" + f.pista + "</b></p>" +
+      '<div class="fila"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="写出来">' +
+        '<button class="rev" type="button" data-a="chk" style="margin-left:0">对一下</button>' +
+        '<button class="rev" type="button" data-a="hint" style="margin-left:0">提示</button></div>' +
+      '<p class="fb oculto"></p>' +
+      '<div class="btns">' +
+        '<button class="play oculto" type="button" data-key="v' + f.i + '" data-state="idle"><span class="dot">&#9654;</span>词</button>' +
+        '<button class="play oculto" type="button" data-key="v' + f.i + '_ej" data-state="idle"><span class="dot">&#9654;</span>例句</button>' +
+      "</div>" +
+      '<div class="resp oculto"><p class="ej"><b>' + f.ej + "</b>　<span>" + f.ejzh + "</span></p></div>";
+    hostV.appendChild(el);
+    cablear(el);
+    const inp = el.querySelector("input"), fb = el.querySelector(".fb"), caja = el.querySelector(".resp");
+    let fallos = 0;
+    function abrirTodo() {
+      caja.classList.remove("oculto");
+      el.querySelectorAll("button.play").forEach(function (b) { b.classList.remove("oculto"); });
+    }
+    el.querySelector('[data-a="chk"]').addEventListener("click", function () {
+      const dado = limpiar(inp.value), esperado = limpiar(f.es);
+      fb.classList.remove("oculto");
+      if (!dado) { fb.dataset.mark = "mal"; fb.textContent = "先写点什么，写不出来就点「提示」"; return; }
+      if (f.estricto && dado !== esperado && sinTilde(dado) === sinTilde(esperado)) {
+        el.dataset.mark = "mal"; fb.dataset.mark = "mal";
+        fb.textContent = "差一点：字母对了，重音不对 → " + f.es;
+      } else if (dado === esperado || sinTilde(dado) === sinTilde(esperado)) {
+        el.dataset.mark = "ok"; fb.dataset.mark = "ok";
+        fb.textContent = "✓ " + f.es + (dado === esperado ? "" : "　（注意重音）");
+        abrirTodo();
+      } else if (sinTilde(esperado).replace(/^(el|la) /, "") === sinTilde(dado) && /^(el|la) /.test(esperado)) {
+        el.dataset.mark = "mal"; fb.dataset.mark = "mal";
+        fb.textContent = "差一点：词对了，名词要带冠词 → " + f.es;
+      } else {
+        fallos++; el.dataset.mark = "mal"; fb.dataset.mark = "mal";
+        fb.textContent = fallos >= 2 ? "✗ 答案：" + f.es + "　抄一遍再听一次" : "✗ 再想想，首字母：" + f.pista;
+        if (fallos >= 2) abrirTodo();
+      }
+    });
+    el.querySelector('[data-a="hint"]').addEventListener("click", function () {
+      fb.classList.remove("oculto"); fb.dataset.mark = "";
+      fb.textContent = "首字母和字数：" + f.pista + "　例句里有它：" + f.ej.replace(new RegExp(f.es.replace(/^(el|la) /, ""), "i"), "______");
+    });
+  });
+
+  // ── 练习：口语快答 ──
+  const hostR = document.getElementById("rapido");
+  (D.rapido || []).forEach(function (f) {
+    const el = document.createElement("div");
+    el.className = "card rap";
+    el.innerHTML =
+      '<p class="zhq">' + (f.k + 1) + '. ' + f.zh + '</p>' +
+      '<div class="btns"><button class="go" type="button" data-state="idle">开始（5 秒）</button></div>' +
+      '<div class="resp oculto"><p class="es">' + f.es + '</p>' +
+        '<div class="btns"><button class="play" type="button" data-key="r' + f.k + '" data-state="idle">' +
+        '<span class="dot">&#9654;</span>听 Dalia 念</button></div></div>';
+    hostR.appendChild(el);
+    cablear(el);
+    const go = el.querySelector("button.go"), caja = el.querySelector(".resp");
+    let timer = null;
+    go.addEventListener("click", function () {
+      if (go.dataset.state === "contando") { clearInterval(timer); mostrar(); return; }
+      if (go.dataset.state === "hecho") {
+        caja.classList.add("oculto"); go.dataset.state = "idle"; go.textContent = "开始（5 秒）"; return;
+      }
+      let n = 5; go.dataset.state = "contando"; go.textContent = "说！" + n;
+      timer = setInterval(function () {
+        n -= 1;
+        if (n <= 0) { clearInterval(timer); mostrar(); } else { go.textContent = "说！" + n; }
+      }, 1000);
+    });
+    function mostrar() {
+      caja.classList.remove("oculto"); go.dataset.state = "hecho"; go.textContent = "藏起来再来一遍";
+    }
+  });
+
+  // ── 练习：盲听 ──
+  const hostC = document.getElementById("ciegas");
+  D.ciegas.forEach(function (f) {
+    const el = document.createElement("div");
+    el.className = "card";
+    el.innerHTML =
+      '<div class="btns">' +
+        '<button class="play" type="button" data-key="c' + f.k + '" data-state="idle">' +
+          '<span class="dot">&#9654;</span>第 ' + (f.k + 1) + ' 句</button>' +
+        '<button class="rev" type="button" data-que="es">看原文</button>' +
+        '<button class="rev" type="button" data-que="zh">翻中文</button>' +
+      "</div>" +
+      '<p class="es oculto" data-caja="es">' + f.es + '</p>' +
+      '<p class="zh oculto" data-caja="zh">' + f.zh + "</p>";
+    hostC.appendChild(el);
+    cablear(el);
+    el.querySelectorAll("button.rev").forEach(function (b) {
+      const caja = el.querySelector('[data-caja="' + b.dataset.que + '"]');
+      const rotulo = b.textContent;
+      b.addEventListener("click", function () {
+        const abierto = !caja.classList.contains("oculto");
+        caja.classList.toggle("oculto", abierto);
+        b.textContent = abierto ? rotulo : "藏起来";
+        b.setAttribute("aria-pressed", abierto ? "false" : "true");
+      });
+    });
+  });
+
+  // ── 练习：短文生词预习 ──
+  const hostPv = document.getElementById("previo");
+  D.previo.forEach(function (f) {
+    const el = document.createElement("div");
+    el.className = "card";
+    el.innerHTML =
+      '<div class="btns">' +
+        '<button class="play" type="button" data-key="pv' + f.i + '" data-state="idle">' +
+          '<span class="dot">&#9654;</span>听</button>' +
+        '<button class="rev" type="button">翻答案</button>' +
+      "</div>" +
+      '<div class="resp"><p class="es">' + f.es + '</p><p class="zh">' + f.zh + '</p><p class="zh">记法：' + f.gancho + "</p></div>";
+    hostPv.appendChild(el);
+    cablear(el);
+    const rev = el.querySelector("button.rev"), caja = el.querySelector(".resp");
+    rev.addEventListener("click", function () {
+      const abierto = !caja.classList.contains("oculto");
+      caja.classList.toggle("oculto", abierto);
+      rev.textContent = abierto ? "翻答案" : "盖住考自己";
+    });
+    rev.textContent = "盖住考自己";
+  });
+
+  // ── ① 听写 ──
+  const hostT = document.getElementById("test");
+  D.dictado.forEach(function (q, n) {
+    const el = document.createElement("div");
+    el.className = "q";
+    el.innerHTML =
+      '<div class="btns"><span class="n">' + (n + 1) + ".</span>" +
+        '<button class="play" type="button" data-key="t' + q.i + '" data-state="idle">' +
+          '<span class="dot">&#9654;</span>听</button>' +
+        '<button class="play" type="button" data-key="t' + q.i + '_dos" data-state="idle">' +
+          '<span class="dot">&#9654;</span>念两遍</button>' +
+      "</div>" +
+      '<div class="fila"><input type="text" autocomplete="off" autocapitalize="off" ' +
+        'spellcheck="false" placeholder="整句写下来" style="width:100%;text-align:left"></div>' +
+      '<p class="fb oculto"></p>';
+    hostT.appendChild(el);
+    cablear(el);
+  });
+
+  // ── ② 单词 ──
+  const hostPa = document.getElementById("palabras");
+  D.palabras.forEach(function (q, n) {
+    const el = document.createElement("div");
+    el.className = "q";
+    el.innerHTML =
+      '<div class="fila"><span class="n">' + (n + 1) + '.</span>' +
+        '<span class="cue">' + q.zh + "</span></div>" +
+      '<div class="fila"><input type="text" autocomplete="off" autocapitalize="off" ' +
+        'spellcheck="false" placeholder="带冠词"></div>' +
+      '<p class="fb oculto"></p>';
+    hostPa.appendChild(el);
+  });
+
+  // ── ③ 阅读：短文 + 判断 ──
+  const hostTx = document.getElementById("texto");
+  D.texto.forEach(function (f) {
+    const el = document.createElement("div");
+    el.className = "linea";
+    el.innerHTML =
+      '<span class="num">' + (f.i + 1) + "</span>" +
+      "<p>" + f.es + "</p>" +
+      '<button class="play" type="button" data-key="tx' + f.i + '" data-state="idle">' +
+        '<span class="dot">&#9654;</span></button>';
+    hostTx.appendChild(el);
+    cablear(el);
+  });
+
+  const hostLe = document.getElementById("lectura");
+  const juzgado = {};
+  D.lectura.forEach(function (q, n) {
+    const el = document.createElement("div");
+    el.className = "q";
+    // 12-18 起：有 ops 的是 a/b/c 三选一，没有的照旧判断对错
+    const botones = q.ops
+      ? q.ops.map(function (o, j) {
+          return '<button type="button" data-v="' + j + '" aria-pressed="false">' + "abc"[j] + ") " + o + "</button>";
+        }).join("")
+      : '<button type="button" data-v="1" aria-pressed="false">对</button>' +
+        '<button type="button" data-v="0" aria-pressed="false">错</button>';
+    el.innerHTML =
+      '<p class="enun"><span class="n">' + (n + 1) + '.</span><span>' + q.t + "</span></p>" +
+      '<div class="opts">' + botones + "</div>" +
+      '<p class="fb oculto"></p>';
+    hostLe.appendChild(el);
+    el.querySelectorAll(".opts button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        el.querySelectorAll(".opts button").forEach(function (o) {
+          o.setAttribute("aria-pressed", "false");
+        });
+        b.setAttribute("aria-pressed", "true");
+        juzgado[n] = q.ops ? Number(b.dataset.v) : b.dataset.v === "1";
+      });
+    });
+  });
+
+  // ── ④⑤ 只放题目，不判分 ──
+  const hostHa = document.getElementById("habla");
+  D.habla.forEach(function (s) {
+    const li = document.createElement("li");
+    li.innerHTML = s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    hostHa.appendChild(li);
+  });
+  document.getElementById("es-titulo").textContent = "«" + D.escrito.titulo + "»";
+  document.getElementById("es-pide").innerHTML = D.escrito.pide;
+  const hostLn = document.getElementById("es-lineas");
+  D.escrito.lineas.forEach(function (par, n) {
+    const el = document.createElement("div");
+    el.className = "ln";
+    el.innerHTML = "<p>" + (n + 1) + ". " + par[0] + "</p><span>" + par[1] + "</span>";
+    hostLn.appendChild(el);
+  });
+
+
+  let db = null;
+  const guardado = document.getElementById("guardado");
+  // window.claude 拿不到时 .use 是同步抛错，.catch 接不住 ——
+  // 一抛整个脚本就断在这儿，下面交卷的绑定压根跑不到，按了没反应。
+  try {
+    window.claude.use("db").then(function (x) { db = x; }).catch(function () {});
+  } catch (e) {
+    guardado.textContent = "成绩存不了，做完截图发我";
+  }
+
+  document.getElementById("entregar").addEventListener("click", async function () {
+    const detalle = { oido: [], palabras: [], lectura: [] };
+    let bienO = 0, bienP = 0, bienL = 0;
+
+    D.dictado.forEach(function (q, n) {
+      const el = hostT.children[n], fb = el.querySelector(".fb");
+      const dado = limpiar(el.querySelector("input").value);
+      const esperado = limpiar(q.resp);
+      const exacto = dado === esperado;
+      const casi = !exacto && dado.length > 0 && sinTilde(dado) === sinTilde(esperado);
+      // 重音本身就是当天考点时（q.tilde），漏重音不给分 —— 否则等于没考
+      const ok = exacto || (casi && !q.tilde);
+      if (ok) bienO++;
+      el.dataset.mark = ok ? "ok" : "mal";
+      fb.dataset.mark = ok ? "ok" : "mal";
+      fb.classList.remove("oculto");
+      fb.textContent = exacto ? "✓ " + q.resp
+        : (casi && q.tilde) ? "✗ 重音" + (/[áéíóú]/.test(dado) ? "不该加" : "漏了") + " → " + q.resp + "　（你写的 " + dado + "，重音一变词就变了）"
+        : casi ? "✓ 只差重音 → " + q.resp
+        : "✗ " + q.resp + (dado ? "　（你写的：" + dado + "）" : "");
+      detalle.oido.push({ n: n + 1, resp: q.resp, dado: dado, exacto: exacto, casi: casi });
+    });
+
+    D.palabras.forEach(function (q, n) {
+      const el = hostPa.children[n], fb = el.querySelector(".fb");
+      const dado = limpiar(el.querySelector("input").value);
+      const esperado = limpiar(q.resp);
+      const exacto = dado === esperado;
+      const casi = !exacto && dado.length > 0 && sinTilde(dado) === sinTilde(esperado);
+      const sinArt = !exacto && !casi && dado.length > 0 &&
+        sinTilde(esperado).replace(/^(el|la) /, "") === sinTilde(dado).replace(/^(el|la) /, "");
+      const ok = exacto || casi;
+      if (ok) bienP++;
+      el.dataset.mark = ok ? "ok" : "mal";
+      fb.dataset.mark = ok ? "ok" : "mal";
+      fb.classList.remove("oculto");
+      fb.innerHTML = (exacto ? "✓ " + q.resp
+          : casi ? "✓ 只差重音 → " + q.resp
+          : sinArt ? "✗ " + q.resp + "　（词对了，冠词漏了）"
+          : "✗ " + q.resp) +
+        '　<button class="play" type="button" data-key="w' + n +
+          '" data-state="idle"><span class="dot">&#9654;</span>词</button>' +
+        '<button class="play" type="button" data-key="w' + n +
+          '_ej" data-state="idle"><span class="dot">&#9654;</span>例句</button>';
+      cablear(fb);
+      detalle.palabras.push({ n: n + 1, resp: q.resp, dado: dado, exacto: exacto, casi: casi, sinArt: sinArt });
+    });
+
+    D.lectura.forEach(function (q, n) {
+      const el = hostLe.children[n], fb = el.querySelector(".fb");
+      const ok = q.ops ? juzgado[n] === q.resp : juzgado[n] === q.v;
+      if (ok) bienL++;
+      el.dataset.mark = ok ? "ok" : "mal";
+      fb.dataset.mark = ok ? "ok" : "mal";
+      fb.classList.remove("oculto");
+      fb.textContent = (ok ? "✓ " : "✗ 应该是「" + (q.ops ? "abc"[q.resp] + ") " + q.ops[q.resp] : (q.v ? "对" : "错")) + "」 · ") + q.por;
+      detalle.lectura.push({ n: n + 1, ok: ok, dado: juzgado[n] });
+    });
+
+    const total = D.dictado.length + D.palabras.length + D.lectura.length;
+    const bien = bienO + bienP + bienL;
+    const m = document.getElementById("marcador");
+    m.classList.remove("oculto");
+    m.innerHTML = "<h3>" + bien + " / " + total + "</h3>" +
+      "<p>听写 " + bienO + "/" + D.dictado.length +
+      "　单词 " + bienP + "/" + D.palabras.length +
+      "　阅读 " + bienL + "/" + D.lectura.length +
+      "<br>口语和小作文在聊天里交，那两节我亲自批。</p>";
+    m.scrollIntoView({ behavior: "smooth", block: "center" });
+
+    if (!db) return;
+    try {
+      await db.doc("resultados/dia-1224").set({
+        fecha: "2026-12-24", tema: "palabras pequeñas (el/la, en la, a la/al, por la tarde), yo -é en pasado (llegué, busqué, revisé), palabras reunión/recibo/correo, sí/qué",
+        oido: bienO, oidoTotal: D.dictado.length,
+        palabras: bienP, palabrasTotal: D.palabras.length,
+        lectura: bienL, lecturaTotal: D.lectura.length,
+        detalle: detalle, updatedAt: new Date().toISOString()
+      });
+      guardado.textContent = "成绩已回传";
+    } catch (e) { guardado.textContent = "成绩没存上，截图发我"; }
+  });
+</script>

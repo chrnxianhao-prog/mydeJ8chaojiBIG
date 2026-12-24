@@ -4,7 +4,7 @@
   "total_completed_days": 120,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-21",
+  "last_task_date": "2026-12-24",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 6,
@@ -7435,5 +7435,68 @@
       ],
       "nota": "puse、le dije 都没用上（回答绕开了）；点评两处：小词 el / la / en 别丢；说自己用 yo 的词尾 llegué / revisé"
     }
+  },
+  "dia_2026_12_24": {
+    "estado": "已出题（12-24），等学生交卷",
+    "dia": 121,
+    "artifact": "https://claude.ai/artifact/SZy8JAZVW2NBy93De9EHbG",
+    "tema": "小词别漏：名词前 el / la、在哪儿 en la、到哪儿 a la / al、por la tarde；yo 的过去 -é（llegué gu、busqué qu、revisé）；单词 la reunión / el recibo / el correo；sí / qué 重音",
+    "por_que": "Día 120 25/32：② reunión/recibo/correo 又错，听写 sí/qué 漏重音；角色对话漏小词（jefe、la bodega、por tarde），yo llegé←llegué、yo no revisó←revisé",
+    "dictado": [
+      "Pagué la factura por la noche.",
+      "Saqué las cajas de la bodega.",
+      "Trabajé en la oficina toda la mañana.",
+      "Mandé el recibo por correo.",
+      "Luis vino a la tienda.",
+      "Sí, el camión ya salió.",
+      "¿Qué hiciste por la mañana?",
+      "El jefe está en la reunión.",
+      "Mañana trabajaré en la bodega.",
+      "Puse la caja en la mesa."
+    ],
+    "nota_dictado": "10 个短句整句写（Dalia 念句子本身）；大小写标点不算，重音算。短文里有 llegué/revisé/tuve/dije/llegó/llegaré，听写的关键动词避开（pagué gu、saqué qu 同 llegué/busqué 的拼法）",
+    "palabras_test": [
+      "la reunión",
+      "el recibo",
+      "el correo",
+      "la bodega",
+      "el jefe",
+      "la tarde"
+    ],
+    "lectura": {
+      "titulo": "我在仓库的一个下午（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ]
+    },
+    "habla": [
+      "Ayer yo ___ a las ocho（llegué）",
+      "Ayer trabajé ___ bodega（en la）",
+      "Ayer Luis vino ___ bodega（a la）",
+      "Ayer yo no ___ el correo（revisé）",
+      "Tengo una reunión ___ tarde（por la）",
+      "¿Vienes mañana? ___, vengo（Sí）"
+    ],
+    "escrito": {
+      "titulo": "Una tarde en la bodega",
+      "claves": [
+        "llegué",
+        "por la tarde",
+        "El jefe",
+        "revisé",
+        "tuve",
+        "busqué",
+        "en la bodega",
+        "llamaré"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发了；④ 6 道填空；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1224",
+    "nota_audio": "只用 Dalia（电脑上的 Edge），没装合成库、没录音；node + jsdom 测了全对 20 / 全错 0、有/没 Dalia 都无 JS 报错",
+    "siguiente": "交卷后读 db 批 ①②③、聊天里批 ④⑤，然后 ⑥ 跟 Luis 角色对话（逼出 el / la、en la / a la、por la tarde、llegué / revisé）"
   }
 }

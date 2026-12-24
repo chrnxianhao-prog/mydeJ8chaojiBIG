@@ -1,7 +1,7 @@
 const fs = require("fs"); const { JSDOM, VirtualConsole } = require("jsdom");
 const N = process.argv[2], conDalia = process.argv[3] === "dalia";
-const html = fs.readFileSync(`/home/user/dia120/${N}.html`, "utf8");
-const D = JSON.parse(fs.readFileSync(`/home/user/dia120/${N}_data.json`, "utf8"));
+const html = fs.readFileSync(`/home/user/dia121/${N}.html`, "utf8");
+const D = JSON.parse(fs.readFileSync(`/home/user/dia121/${N}_data.json`, "utf8"));
 const errs = []; const vc = new VirtualConsole(); vc.on("jsdomError", e => errs.push(String(e.message || e)));
 const dichos = [];
 const dom = new JSDOM(html, { runScripts: "dangerously", pretendToBeVisual: true, virtualConsole: vc, url: "https://example.org/",
@@ -33,10 +33,10 @@ setTimeout(() => {
       [...bs].find(b => Number(b.dataset.v) === v).click(); });
     q("#entregar").click(); return q("#marcador h3") && q("#marcador h3").textContent; };
   console.log("lectura botones:", qa("#lectura .q")[0].querySelectorAll(".opts button").length, qa("#lectura .q")[0].textContent.slice(0, 80));
-  console.log("交卷前 ④⑤ 答案泄漏:", ["tuve","llamará","dije a Max","dije a Luis que faltaba","llegará a las diez"].filter(x => q("#prueba").textContent.includes(x)));
+  console.log("交卷前 ④⑤ 答案泄漏:", ["busqué el recibo","llamaré"].filter(x => q("#prueba").textContent.includes(x)));
   console.log("全对 →", llenar(true)); console.log("全错 →", llenar(false));
   console.log("④:", qa("#habla li").map(l => l.textContent).join(" / "));
   console.log("⑤:", qa("#es-lineas > *").length, "行 |", q("#es-titulo").textContent);
-  console.log("答案泄漏检查 ④⑤:", ["tuve","llamará","revisará","salió"].filter(x => q("#prueba").textContent.includes(x)));
+  console.log("答案泄漏检查 ④⑤:", ["llamaré","busqué el recibo en"].filter(x => q("#prueba").textContent.includes(x)));
   console.log("JS 报错:", errs.length ? errs : "无"); process.exit(0);
 }, 500);
