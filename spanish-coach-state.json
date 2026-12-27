@@ -1,13 +1,13 @@
 {
   "level": "A2",
-  "streak": 5,
-  "total_completed_days": 121,
+  "streak": 6,
+  "total_completed_days": 122,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2026-12-27",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
-  "consecutive_completed": 6,
+  "consecutive_completed": 7,
   "vocabulary_learned": [
     "China",
     "México",
@@ -2828,6 +2828,12 @@
       "error": "④1 vení、⑤7 veno（应为 vine / vino）",
       "correcto": "vine / vino",
       "nota": "venir 过去词干 vin-：vine（我）、vino（他），不带重音"
+    },
+    {
+      "fecha": "2026-12-27",
+      "error": "por tarde / por mañana / por noche / de（应为 por la tarde / de la tarde）；recibo、camión 前漏 el；la oficina 前漏 en",
+      "correcto": "por la / de la / el / en",
+      "nota": "小词整块记：por la tarde、a las tres de la tarde、el recibo、en la oficina。时态已经按时间词选对了"
     }
   ],
   "week_stats": {
@@ -3549,21 +3555,21 @@
       "word": "la reunión",
       "module": "工作",
       "date_wrong": "2026-12-22",
-      "correct_count": 0,
+      "correct_count": 1,
       "nota": "会议。12-19 ② 写成 la recacióm；12-20 ② 写成 la runión；12-22 ② 写成 la reunción"
     },
     {
       "word": "el recibo",
       "module": "购物",
       "date_wrong": "2026-12-26",
-      "correct_count": 0,
+      "correct_count": 1,
       "nota": "收据。12-19 ② 只写了 el r；12-20 ② 写成 el reviso；12-22 ② 又只写了 el r"
     },
     {
       "word": "el correo",
       "module": "工作",
       "date_wrong": "2026-12-22",
-      "correct_count": 0,
+      "correct_count": 1,
       "nota": "邮件。12-20 ② 只写了 el c；12-22 ② 写成 el cerro"
     },
     {
@@ -3583,9 +3589,9 @@
     {
       "word": "llegué",
       "module": "规则过去式",
-      "date_wrong": "2026-12-20",
-      "correct_count": 1,
-      "nota": "llegar 过去 yo = llegué（g 和 é 中间加 u 保持读音）。12-20 ⑤1 写成 llegé；12-22 Día 120 写对（计 1）"
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "12-27 ⑤ 写成 llegé"
     },
     {
       "word": "abrí",
@@ -3611,8 +3617,9 @@
     {
       "word": "pagué",
       "module": "仓库",
-      "date_wrong": "2026-12-26",
-      "correct_count": 0
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "12-27 ④ 写成 pagé"
     },
     {
       "word": "trabajé",
@@ -3629,8 +3636,9 @@
     {
       "word": "por la tarde",
       "module": "仓库",
-      "date_wrong": "2026-12-26",
-      "correct_count": 0
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "12-27 又写成 por tarde（④⑤、听写）"
     },
     {
       "word": "hiciste",
@@ -3643,6 +3651,20 @@
       "module": "仓库",
       "date_wrong": "2026-12-26",
       "correct_count": 0
+    },
+    {
+      "word": "de la tarde",
+      "module": "仓库",
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "有钟点（a las dos）后面用 de la tarde，12-27 写成 pro tarde / de"
+    },
+    {
+      "word": "por la mañana",
+      "module": "仓库",
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "12-27 写成 por mañana，漏 la"
     }
   ],
   "module_wrong_banks": {
@@ -7561,7 +7583,7 @@
     }
   },
   "dia_2026_12_27": {
-    "estado": "已发（等交卷）",
+    "estado": "完成（12-27 下午交，19/34）",
     "dia": 122,
     "artifact": "https://claude.ai/artifact/2JpEpsRRk7jspwQUtepAoR",
     "tema": "时间词 por la mañana/tarde（没钟点）vs a las tres de la tarde（有钟点）；看时间词选时态：ayer 过去、todos los días 现在、mañana 将来；llegaré/revisé 重音、pagué/busqué gu/qu、mañana 的 ñ、recibo 用 c",
@@ -7620,6 +7642,15 @@
     },
     "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
     "db": "resultados/dia-1227",
-    "siguiente": "交卷后读 db、批 ④⑤、推成绩；再 ⑥ 跟 Luis 角色对话（por la / de la、ayer 过去、每天现在、llegaré）"
+    "siguiente": "交卷后读 db、批 ④⑤、推成绩；再 ⑥ 跟 Luis 角色对话（por la / de la、ayer 过去、每天现在、llegaré）",
+    "resultado": {
+      "oido": "2/10（对：Todos los días trabajo en la bodega、Todos los días como a la una de la tarde；重音全对了：saqué、cargué、mandaré、trabajará、firmó。错多是漏小词：por tarde←por la tarde、recibo←el recibo（2 次）、camión←el camión、la oficina←en la oficina、por noche←por la noche；salé←sale（现在不带重音）、él tragué←entregué、hid←iré）",
+      "palabras": "6/6（recibo、reunión、correo 全对）",
+      "lectura": "4/4",
+      "habla": "3/6（llego、revisé、llegaré 时态全对；pagé←pagué（gu）；⑤ de←de la；⑥ por←por la：de / por 选对了，漏了 la）",
+      "escrito": "4/8（llego、pagué、busqué、revisaré 对；por mañana←por la mañana、llegé←llegué、pro tarde←de la tarde（有钟点 a las dos）、por tarde←por la tarde）",
+      "total": "19/34（④⑤ 7/14，在线程里批）"
+    },
+    "conclusion": "时态按时间词选全对了（ayer 过去、todos los días 现在、mañana 将来），听写里 -é / gu / qu / 将来重音也全对。剩下最大的问题是漏小词：por la / de la 里的 la、名词前的 el、en。手写时 gu 还偶尔丢（pagé、llegé）。下一天：por la / de la 整块记、名词带 el、en la；llegué / pagué 的 gu。"
   }
 }
