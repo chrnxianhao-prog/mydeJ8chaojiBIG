@@ -1,7 +1,7 @@
 {
   "level": "A2",
   "streak": 5,
-  "total_completed_days": 120,
+  "total_completed_days": 121,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2026-12-24",
@@ -2842,7 +2842,7 @@
     ]
   },
   "current_focus_areas": [
-    "【明天主菜】单词 la reunión / el recibo / el correo（连错三天，换记法：reunión = re + unión 合在一起；recibo = recibir 收到的东西；correo = 两个 r，跟 correr 跑一样）；sí / qué 的重音；vino 只有一个 n。yo vs él 12-22 已稳（④⑤ 11/12），混在练习里保持",
+    "【明天主菜】听写里的 yo -é：听到句末/词尾重读的 é 就写重音（trabajé、mandé），pagué / saqué 的 gu / qu；recibo 是 c 不是 s（recibir）；por la tarde / por la mañana 的 la（12-26 漏两次）。reunión、correo 12-26 已写对，隔天再测",
     "小词别丢：el jefe、a la bodega、por la tarde、en la bodega（12-22 角色对话连丢 4 处）",
     "过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
     "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
@@ -3555,7 +3555,7 @@
     {
       "word": "el recibo",
       "module": "购物",
-      "date_wrong": "2026-12-22",
+      "date_wrong": "2026-12-26",
       "correct_count": 0,
       "nota": "收据。12-19 ② 只写了 el r；12-20 ② 写成 el reviso；12-22 ② 又只写了 el r"
     },
@@ -3607,6 +3607,42 @@
       "date_wrong": "2026-12-22",
       "correct_count": 0,
       "nota": "问句里的「什么」要带重音。12-22 听写 ¿Qué te dijo el jefe? 写成 que"
+    },
+    {
+      "word": "pagué",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
+    },
+    {
+      "word": "trabajé",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
+    },
+    {
+      "word": "mandé",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
+    },
+    {
+      "word": "por la tarde",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
+    },
+    {
+      "word": "hiciste",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
+    },
+    {
+      "word": "está",
+      "module": "仓库",
+      "date_wrong": "2026-12-26",
+      "correct_count": 0
     }
   ],
   "module_wrong_banks": {
@@ -7437,7 +7473,7 @@
     }
   },
   "dia_2026_12_24": {
-    "estado": "已出题（12-24），等学生交卷",
+    "estado": "完成（12-26 晚交，24/34）",
     "dia": 121,
     "artifact": "https://claude.ai/artifact/SZy8JAZVW2NBy93De9EHbG",
     "tema": "小词别漏：名词前 el / la、在哪儿 en la、到哪儿 a la / al、por la tarde；yo 的过去 -é（llegué gu、busqué qu、revisé）；单词 la reunión / el recibo / el correo；sí / qué 重音",
@@ -7497,6 +7533,14 @@
     "nota_chat": "②③④⑤ 题目已在聊天里先发了；④ 6 道填空；④⑤ 答案没放在页面上",
     "db": "resultados/dia-1224",
     "nota_audio": "只用 Dalia（电脑上的 Edge），没装合成库、没录音；node + jsdom 测了全对 20 / 全错 0、有/没 Dalia 都无 JS 报错",
-    "siguiente": "交卷后读 db 批 ①②③、聊天里批 ④⑤，然后 ⑥ 跟 Luis 角色对话（逼出 el / la、en la / a la、por la tarde、llegué / revisé）"
+    "resultado": {
+      "oido": "4/10（对：Luis vino a la tienda、Sí, el camión ya salió（sí 带重音了）、Mañana trabajaré en la bodega、Puse la caja en la mesa；错：pagé←pagué（gu）、saquelas←saqué las、trabaje lo oficina←trabajé en la、mande el resivo←mandé el recibo、qué is←qué hiciste、esta←está）",
+      "palabras": "5/6（reunión、correo 终于写对；el resivo←el recibo）",
+      "lectura": "4/4",
+      "habla": "4/6（llegué、a la、revisé、Sí 对；②写成 estuve←en la；⑤ por←por la）",
+      "escrito": "7/8（llegué、El jefe、revisé、tuve、busqué、en la bodega、llamaré 对；a la tarde←por la tarde）",
+      "total": "24/34（④⑤ 11/14，在聊天里批）"
+    },
+    "conclusion": "给了动词原形时 yo -é 和 gu/qu 都写对（llegué、busqué、revisé）；听写里 -é 重音和 u 丢（trabaje、mande、pagé），听到的 -é 还没跟拼写连起来。reunión、correo 过关；recibo 写成 resivo（c 念 s）。小词：por la tarde 又漏 la（两处），en la 填成了动词。"
   }
 }
