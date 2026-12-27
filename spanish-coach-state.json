@@ -2842,7 +2842,7 @@
     ]
   },
   "current_focus_areas": [
-    "【明天主菜】听写里的 yo -é：听到句末/词尾重读的 é 就写重音（trabajé、mandé），pagué / saqué 的 gu / qu；recibo 是 c 不是 s（recibir）；por la tarde / por la mañana 的 la（12-26 漏两次）。reunión、correo 12-26 已写对，隔天再测",
+    "【明天主菜】听写里的 yo -é：听到句末/词尾重读的 é 就写重音（trabajé、mandé），pagué / saqué 的 gu / qu；recibo 是 c 不是 s（recibir）；por la tarde / por la mañana 的 la（12-26 漏两次）。reunión、correo 12-26 已写对，隔天再测；12-27 角色对话：地点小词已对，时间小词 por la mañana/tarde 自己一次没说对（a la manana、por tarde），有钟点要 de la（a las nueve de la mañana）；昨天的事用了将来 checaré",
     "小词别丢：el jefe、a la bodega、por la tarde、en la bodega（12-22 角色对话连丢 4 处）",
     "过去式产出：有 ayer / la semana pasada 就换过去式，别滑回现在时（12-19 ④⑤ 写了 dice / esta / reviso / llamo）；vine / dije / pude / estuve + 规则 yo -é",
     "poder（pude/pudo）vs poner（puse/puso）对比：12-19 pudo 写成 puso",
@@ -7541,6 +7541,23 @@
       "escrito": "7/8（llegué、El jefe、revisé、tuve、busqué、en la bodega、llamaré 对；a la tarde←por la tarde）",
       "total": "24/34（④⑤ 11/14，在聊天里批）"
     },
-    "conclusion": "给了动词原形时 yo -é 和 gu/qu 都写对（llegué、busqué、revisé）；听写里 -é 重音和 u 丢（trabaje、mande、pagé），听到的 -é 还没跟拼写连起来。reunión、correo 过关；recibo 写成 resivo（c 念 s）。小词：por la tarde 又漏 la（两处），en la 填成了动词。"
+    "conclusion": "给了动词原形时 yo -é 和 gu/qu 都写对（llegué、busqué、revisé）；听写里 -é 重音和 u 丢（trabaje、mande、pagé），听到的 -é 还没跟拼写连起来。reunión、correo 过关；recibo 写成 resivo（c 念 s）。小词：por la tarde 又漏 la（两处），en la 填成了动词。",
+    "rol_diario": {
+      "escena": "Luis 在仓库问昨天和明天的事（12-27 凌晨，6 问，全程西语）",
+      "bien": [
+        "llegué（带 u 和重音，连续两问都对）",
+        "llegué a la bodega、estuve en la oficina（小词全对）",
+        "no lo sé、el recibo está（recibo 写对，sé / está 带重音）",
+        "¿Quién? ¿Max o yo?（听不清会用西语问）",
+        "llegaré（将来时用对）"
+      ],
+      "errores": [
+        "el recibo está el camión←está en el camión（漏 en）",
+        "a la manana←por la mañana（说时间用 por la；ñ）",
+        "yo checare … por tarde←revisé / chequé … por la tarde（昨天的事用了将来；又漏 la）",
+        "llegare … pro la manana todos los dias←Llego a las nueve de la mañana todos los días（有钟点用 de la；每天的习惯用现在时；llegaré / mañana / días 的重音和 ñ）"
+      ],
+      "conclusion": "小词在地点上已经能用对（a la bodega、en la oficina），时间上还没有：por la mañana / tarde 一次都没自己说对。下一天主菜：时间小词 por la / de la（有钟点）+ 昨天的事别用将来。"
+    }
   }
 }
