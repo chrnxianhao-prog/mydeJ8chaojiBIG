@@ -64,3 +64,10 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - `ejemplo_d1221.py` / `_page.py`：在 `daily-page-dalia-solo.d1220.template.html` 上换文字（只用 Dalia，没录音）。打完补丁的模板存成 `assets/daily-page-dalia-solo.d1221.template.html`。
 - **听写改成 10 个短句、整句写**：`_page.py` 把 TEXTOS 里 `t{i}` 换成句子本身（不套 Digo ___），输入框拉宽。按单词的短文泄题检查不适用，改成只查要考的关键动词。
 - 说明文字里别点名 ④⑤ 的答案（这天差点在 ⑤ 说明和听写说明里写出 tuve / llamará）；`prueba_jsdom.js` 加了「交卷前 ④⑤ 答案泄漏」一行，路径改成 /home/user/dia120。
+
+## 2026-12-27 补记（Día 122）
+
+- `ejemplo_d1227.py` / `_page.py`：在 `daily-page-dalia-solo.d1224.template.html` 上换文字（只用 Dalia），存成 `assets/daily-page-dalia-solo.d1227.template.html`。练时间词 por la / de la、按 ayer / todos los días / mañana 选时态。
+- 基于 d1224 模板时 `secciones` 的键要按 d1224 的标题前缀写（如「② 小词别漏」），不是 d1221 的「② 先看是谁」。
+- `python3 -I` 会把脚本目录踢出 sys.path，`import motor_sin_audio` 失败：这些是自己写的脚本，直接 `python3` 跑。
+- `prueba_jsdom.js` 路径改成 /home/user/dia122，④⑤ 泄漏检查改成当天的 busqué el recibo en / revisaré el correo。

@@ -4,7 +4,7 @@
   "total_completed_days": 121,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-24",
+  "last_task_date": "2026-12-27",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 6,
@@ -7559,5 +7559,67 @@
       ],
       "conclusion": "小词在地点上已经能用对（a la bodega、en la oficina），时间上还没有：por la mañana / tarde 一次都没自己说对。下一天主菜：时间小词 por la / de la（有钟点）+ 昨天的事别用将来。"
     }
+  },
+  "dia_2026_12_27": {
+    "estado": "已发（等交卷）",
+    "dia": 122,
+    "artifact": "https://claude.ai/artifact/2JpEpsRRk7jspwQUtepAoR",
+    "tema": "时间词 por la mañana/tarde（没钟点）vs a las tres de la tarde（有钟点）；看时间词选时态：ayer 过去、todos los días 现在、mañana 将来；llegaré/revisé 重音、pagué/busqué gu/qu、mañana 的 ñ、recibo 用 c",
+    "por_que": "Día 121 24/34：听写丢 -é 重音和 gu；recibo→resivo；por la 漏 la；角色对话 a la mañana / por tarde、昨天的事用将来 checaré、每天的事用将来、llegare 丢重音、manana 丢 ñ",
+    "dictado": [
+      "Ayer saqué las cajas por la tarde.",
+      "Todos los días trabajo en la bodega.",
+      "Mañana mandaré el recibo por la mañana.",
+      "Ayer entregué el pedido a las once de la mañana.",
+      "El camión sale a las cuatro de la tarde.",
+      "Luis trabajará en la oficina por la noche.",
+      "Ayer cargué el camión en la bodega.",
+      "Todos los días como a la una de la tarde.",
+      "Mañana iré a la oficina por la tarde.",
+      "Ayer el jefe firmó el recibo por la noche."
+    ],
+    "nota_dictado": "10 个短句整句写（Dalia 念）；重音和 ñ 算分。听写关键动词避开短文里的 llego/llegué/tuve/pagué/revisé/abrió/llegaré/vendrá",
+    "palabras_test": [
+      "el recibo",
+      "la mañana",
+      "la noche",
+      "la reunión",
+      "el correo",
+      "la factura"
+    ],
+    "lectura": {
+      "titulo": "每天、昨天和明天（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ]
+    },
+    "habla": [
+      "Todos los días yo ___ a las ocho（llego）",
+      "Ayer yo ___ el correo（revisé）",
+      "Mañana yo ___ a la bodega（llegaré）",
+      "Ayer yo ___ la factura（pagué）",
+      "a las tres ___ tarde（de la）",
+      "Trabajo en la bodega ___ mañana（por la）"
+    ],
+    "escrito": {
+      "titulo": "Todos los días, ayer y mañana",
+      "claves": [
+        "llego",
+        "por la mañana",
+        "llegué",
+        "de la tarde",
+        "pagué",
+        "busqué",
+        "revisaré",
+        "por la tarde"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1227",
+    "siguiente": "交卷后读 db、批 ④⑤、推成绩；再 ⑥ 跟 Luis 角色对话（por la / de la、ayer 过去、每天现在、llegaré）"
   }
 }
