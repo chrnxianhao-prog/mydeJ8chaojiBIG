@@ -7583,7 +7583,7 @@
     }
   },
   "dia_2026_12_27": {
-    "estado": "完成（12-27 下午交，19/34）",
+    "estado": "完成（12-27 下午交 19/34 + 角色对话 6 问）",
     "dia": 122,
     "artifact": "https://claude.ai/artifact/2JpEpsRRk7jspwQUtepAoR",
     "tema": "时间词 por la mañana/tarde（没钟点）vs a las tres de la tarde（有钟点）；看时间词选时态：ayer 过去、todos los días 现在、mañana 将来；llegaré/revisé 重音、pagué/busqué gu/qu、mañana 的 ñ、recibo 用 c",
@@ -7651,6 +7651,52 @@
       "escrito": "4/8（llego、pagué、busqué、revisaré 对；por mañana←por la mañana、llegé←llegué、pro tarde←de la tarde（有钟点 a las dos）、por tarde←por la tarde）",
       "total": "19/34（④⑤ 7/14，在线程里批）"
     },
-    "conclusion": "时态按时间词选全对了（ayer 过去、todos los días 现在、mañana 将来），听写里 -é / gu / qu / 将来重音也全对。剩下最大的问题是漏小词：por la / de la 里的 la、名词前的 el、en。手写时 gu 还偶尔丢（pagé、llegé）。下一天：por la / de la 整块记、名词带 el、en la；llegué / pagué 的 gu。"
+    "conclusion": "时态按时间词选全对了（ayer 过去、todos los días 现在、mañana 将来），听写里 -é / gu / qu / 将来重音也全对。剩下最大的问题是漏小词：por la / de la 里的 la、名词前的 el、en。手写时 gu 还偶尔丢（pagé、llegé）。下一天：por la / de la 整块记、名词带 el、en la；llegué / pagué 的 gu。",
+    "rol_diario": {
+      "personaje": "Luis（仓库同事）",
+      "preguntas": 6,
+      "bien": [
+        "llego a la bodega（每天用现在）",
+        "llegué a las nueve también（gu + 重音）",
+        "en la oficina",
+        "chaqué la factura y el pedido（过去 -é + qu，冠词全对；上次这里用了将来）",
+        "¿a qué hora hay reunión?（qué 重音，会反问）",
+        "llegaré、tendré（将来带重音，tendré 不规则也对）",
+        "mañana 的 ñ"
+      ],
+      "errores": [
+        {
+          "dado": "a las nueve por mañana",
+          "correcto": "a las nueve de la mañana",
+          "nota": "有钟点用 de la，又漏 la"
+        },
+        {
+          "dado": "ayer solo en la oficina, porque no presona llegamos",
+          "correcto": "ayer estuve solo en la oficina porque no llegó nadie",
+          "nota": "漏动词 estuve；nadie llegó"
+        },
+        {
+          "dado": "chaqué",
+          "correcto": "chequé",
+          "nota": "拼写 che"
+        },
+        {
+          "dado": "casi llegaré a las nueve",
+          "correcto": "llegaré como a las nueve",
+          "nota": "大约 = como；casi = 差点"
+        },
+        {
+          "dado": "mañana es ocupado",
+          "correcto": "mañana estaré ocupado",
+          "nota": "忙是状态用 estar，说明天用将来"
+        },
+        {
+          "dado": "mucho pedidos",
+          "correcto": "muchos pedidos",
+          "nota": "复数跟着变"
+        }
+      ],
+      "conclusion": "时态六问全对（现在 / 过去 / 将来按时间词选），llegué、llegaré、tendré 重音都对。剩下：有钟点的 de la mañana 还在漏 la；ocupado 用 estar。"
+    }
   }
 }
