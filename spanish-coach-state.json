@@ -1,13 +1,13 @@
 {
   "level": "A2",
-  "streak": 6,
-  "total_completed_days": 122,
+  "streak": 7,
+  "total_completed_days": 123,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-27",
+  "last_task_date": "2026-12-28",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
-  "consecutive_completed": 7,
+  "consecutive_completed": 8,
   "vocabulary_learned": [
     "China",
     "México",
@@ -3659,10 +3659,9 @@
     {
       "word": "de la tarde",
       "module": "仓库",
-      "date_wrong": "2026-12-27",
-      "correct_count": 1,
-      "nota": "有钟点（a las dos）后面用 de la tarde，12-27 写成 pro tarde / de；12-28 听写写对（隔天，计 1）",
-      "last_counted": "2026-12-28"
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "有钟点（a las dos）后面用 de la tarde，12-27 写成 pro tarde / de；12-28 听写写对（隔天，计 1）；12-28 角色对话说成 a las sise por tarde"
     },
     {
       "word": "por la mañana",
@@ -3677,7 +3676,7 @@
       "module": "仓库",
       "date_wrong": "2026-12-28",
       "correct_count": 0,
-      "nota": "忙用 estar：12-27 角色对话说成 mañana es ocupado；12-28 ④⑤ 又写成 estoy（mañana 要将来），③ 把 estaré ocupado 读成 libre"
+      "nota": "忙用 estar：12-27 角色对话说成 mañana es ocupado；12-28 ④⑤ 又写成 estoy（mañana 要将来），③ 把 estaré ocupado 读成 libre；12-28 角色对话说成 mañana no ocupadé"
     },
     {
       "word": "no llegó nadie",
@@ -3690,10 +3689,9 @@
     {
       "word": "de la mañana",
       "module": "仓库",
-      "date_wrong": "2026-12-27",
-      "correct_count": 1,
-      "nota": "有钟点后面用 de la mañana：12-27 角色对话说成 a las nueve por mañana；12-28 听写和⑤写对（隔天，计 1）",
-      "last_counted": "2026-12-28"
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "有钟点后面用 de la mañana：12-27 角色对话说成 a las nueve por mañana；12-28 听写和⑤写对（隔天，计 1）；12-28 角色对话又说 a las nueve por mañana（写对、说错，口语还没换过来）"
     },
     {
       "word": "en la oficina",
@@ -3708,6 +3706,34 @@
       "date_wrong": "2026-12-28",
       "correct_count": 0,
       "nota": "12-28 听写漏 a：no llegó nadie la oficina"
+    },
+    {
+      "word": "las personas",
+      "module": "高频词",
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "12-27、12-28 两次写成 presonas"
+    },
+    {
+      "word": "nadie",
+      "module": "仓库",
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "12-28 角色对话写成 naidie（拼写）"
+    },
+    {
+      "word": "creo que",
+      "module": "高频词",
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "12-28 角色对话写成 cero que"
+    },
+    {
+      "word": "solamente",
+      "module": "高频词",
+      "date_wrong": "2026-12-28",
+      "correct_count": 0,
+      "nota": "12-28 角色对话写成 solomente"
     }
   ],
   "module_wrong_banks": {
@@ -7743,7 +7769,7 @@
     }
   },
   "dia_2026_12_28": {
-    "estado": "已交卷批改（12-28 晚 23/34），等角色对话 ⑥",
+    "estado": "完成（12-28 晚交 23/34 + 角色对话 7 问）",
     "dia": 123,
     "artifact": "https://claude.ai/artifact/3E1jKQX7A79KeLw1pVPz7d",
     "tema": "时间小词当整块记：有钟点 a las ocho de la mañana / 没钟点 por la tarde；gu（llegué、pagué）；estar ocupado（忙用 estar 不用 es）；no llegó nadie；el recibo / en la oficina",
@@ -7811,6 +7837,42 @@
       "escrito": "5/8（llegué、de la mañana、pagué、el recibo、por la tarde 对；③ llegó 没写；⑤ estoy en la oficina←en la oficina（「在」不是 estoy）；⑧ estoy←estaré）",
       "total": "23/34（④⑤ 10/14，在线程里批）"
     },
-    "conclusion": "时间小词进步大：por la tarde / de la mañana / de la tarde 在听写和④⑤里基本都带了 la；llegué 全对。新的问题集中在 estar：está 丢重音、明天的事用了 estoy（该 estaré）、中文「在」直译成 estoy。pagué 手写对、听写写成 paque。下一步：estar 一套（estoy / está / estuvo / estaré）、「在 + 地方」只用 en、pagué 的 gu、a la / en la。"
+    "conclusion": "时间小词进步大：por la tarde / de la mañana / de la tarde 在听写和④⑤里基本都带了 la；llegué 全对。新的问题集中在 estar：está 丢重音、明天的事用了 estoy（该 estaré）、中文「在」直译成 estoy。pagué 手写对、听写写成 paque。下一步：estar 一套（estoy / está / estuvo / estaré）、「在 + 地方」只用 en、pagué 的 gu、a la / en la。",
+    "rol_diario": {
+      "personaje": "Luis（仓库同事）",
+      "preguntas": 7,
+      "bien": [
+        "soy Yinho（自我介绍）",
+        "porque nosotros descansamos 2 días",
+        "no sé, yo no recibí el recibo, yo solamente busqué el pedido（recibí -í、el recibo、busqué qu+é 全对）",
+        "llegan 10 personas a la bodega（马上用上 Luis 的纠正：复数 llegan、a la bodega）",
+        "no, nadie. nosotros no trabajamos por la noche（nadie、por la noche 对）",
+        "a las nueve también"
+      ],
+      "errores": [
+        "te llamó Haoge←te llamo（llamó 是「他打过电话」）",
+        "hoy muy ocupado←hoy estoy muy ocupado（漏 estar，两次）",
+        "mañana no ocupadé←mañana no estaré ocupado（把将来词尾加到形容词上）",
+        "pero eso←pero por eso",
+        "llegará muchas cosas en la bodega todos los días←todos los días llegan muchas cosas a la bodega（每天用现在、复数、llegar a）",
+        "a las nueve por mañana / a las seis por tarde←de la mañana / de la tarde（口语里有钟点还说 por）",
+        "拼写：solomente←solamente、cero←creo、presonas←personas（第二次）、naidie←nadie、sise←seis"
+      ],
+      "comentario": "对话里理解和反应都快了，会用 porque、por eso 连句子，纠正马上能用上。两个要改的：1) 忙用 estar，明天要 estaré ocupado（不是 ocupadé）；2) 说钟点时嘴上还是 por mañana，要换成 de la mañana。"
+    },
+    "informe": {
+      "estable": [
+        "单词带 el / la（② 6/6 连两天）",
+        "yo 过去：llegué、busqué、recibí",
+        "写的时候时间小词带 la（por la tarde、de la mañana）",
+        "对话里纠正马上用上"
+      ],
+      "practicar": [
+        "estar 一套：estoy / está（带重音）/ estaré；「在 + 地方」只要 en，不加 estoy",
+        "说话时有钟点用 de la mañana / de la tarde",
+        "拼写：personas、nadie、creo、seis、pagué"
+      ],
+      "dia_124": "听写练 estoy / está / estaré、nadie、a la oficina；练习区 hoy estoy / ayer estuve / mañana estaré、está en；④⑤ 按 hoy / ayer / mañana 选 estar；⑥ 对话每个钟点说完整 de la mañana / de la tarde"
+    }
   }
 }
