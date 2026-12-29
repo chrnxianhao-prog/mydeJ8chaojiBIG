@@ -4,7 +4,7 @@
   "total_completed_days": 123,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-28",
+  "last_task_date": "2026-12-29",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 8,
@@ -932,7 +932,8 @@
     "culpa/error对比专项(第二次巩固，选词稳定)",
     "miedo/asustado接续动词规则(tener miedo vs estar/parecer asustado)",
     "negar词干变化(niego/niegas/niega)首次教学，3/3全对",
-    "命令式 usted 形（新内容，学生要求重新开始不碰旧账）"
+    "命令式 usted 形（新内容，学生要求重新开始不碰旧账）",
+    "2026-12-29a estar 一整套 + de la con hora"
   ],
   "grammar_points_covered": [
     "ser",
@@ -7874,5 +7875,68 @@
       ],
       "dia_124": "听写练 estoy / está / estaré、nadie、a la oficina；练习区 hoy estoy / ayer estuve / mañana estaré、está en；④⑤ 按 hoy / ayer / mañana 选 estar；⑥ 对话每个钟点说完整 de la mañana / de la tarde"
     }
+  },
+  "dia_2026_12_29a": {
+    "estado": "进行中（12-29 中午份，页面已做）",
+    "dia": 124,
+    "sesion": "中午（a）；同一天晚上还有一份（b，db dia-1229b）",
+    "artifact": "https://claude.ai/artifact/SWPvy4vDU2ZyEoRyxN3nZ6",
+    "tema": "estar 一整套：hoy estoy / ahora está / ayer estuve / mañana estaré（重音）；有钟点 de la；没钟点 por la；nadie；personas；小词 a la / en la / el recibo",
+    "por_que": "Día 123 23/34：小词基本带上了，但 estar 一套不稳：está 丢重音、明天的事用 estoy（该 estaré）、「在」直译成 estoy；角色对话说 a las nueve por mañana←de la mañana；拼写 naidie / presonas",
+    "dictado": [
+      "Hoy estoy en la bodega por la mañana.",
+      "El recibo está en la oficina.",
+      "Ayer estuve en la reunión por la tarde.",
+      "Mañana estaré aquí a las ocho de la mañana.",
+      "Luis está ocupado por la noche.",
+      "No vino nadie a la bodega.",
+      "Hay diez personas en la oficina.",
+      "El camión llega a las tres de la tarde.",
+      "Ayer Luis estuvo en la bodega.",
+      "Mañana no estaré ocupado."
+    ],
+    "nota_dictado": "10 个短句整句写（Dalia 念）；重音和 ñ 算分。③ 短文（聊天里已发）本身有 estoy / está / estuve / estaré / nadie / de la mañana，泄题检查只查短文里没有的词",
+    "palabras_test": [
+      "la bodega",
+      "el recibo",
+      "la reunión",
+      "la noche",
+      "el camión",
+      "el cliente"
+    ],
+    "lectura": {
+      "titulo": "今天、昨天、明天都在哪儿（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ]
+    },
+    "habla": [
+      "Hoy yo ___ en la oficina（estoy）",
+      "Ahora Luis ___ en la bodega（está）",
+      "Ayer yo ___ ocupado（estuve）",
+      "Mañana yo no ___ ocupado（estaré）",
+      "Salgo a las seis ___ tarde（de la）",
+      "No vino ___ a la reunión（nadie）"
+    ],
+    "escrito": {
+      "titulo": "Hoy en la bodega",
+      "claves": [
+        "estoy",
+        "de la mañana",
+        "está",
+        "está",
+        "estuve",
+        "nadie",
+        "estaré",
+        "por la tarde"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1229a",
+    "siguiente": "交卷后读 db、批 ④⑤、推成绩；再 ⑥ 跟 Luis 角色对话（钟点 de la、estar 说谁在哪儿、忙不忙）；最后出学习报告（下一次＝晚上份）"
   }
 }

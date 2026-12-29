@@ -78,3 +78,10 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - 基于 d1227 模板时 `secciones` 的键按 d1227 的标题前缀写（「② 先看时间词」）。TRES 一组可以放 4 句，模板照样渲染。
 - ③ 短文（聊天里先发的）本身有 llegué / pagué / nadie / ocupado，听写又要考这些整块：泄题检查只查短文里没有的关键词（CLAVE）。
 - `prueba_jsdom.js` 路径改成 /home/user/dia123 再跑。
+
+## 2026-12-29 补记（Día 124 中午）
+
+- 从这天起**一天两份**：中午 `dMMDDa`（db `resultados/dia-MMDDa`），晚上 `dMMDDb`（`dia-MMDDb`）。`pagina.armar(mmdd="1229a")` 的正则本来就收字母，直接用。
+- `ejemplo_d1229a.py` / `_page.py`：在 `daily-page-dalia-solo.d1228.template.html` 上换文字（只用 Dalia），存成 `assets/daily-page-dalia-solo.d1229a.template.html`。练 estar 一整套（estoy / está / estuve / estaré）、带钟点 de la、nadie、personas。
+- 基于 d1228 模板时 `secciones` 的键按 d1228 的标题前缀写（「② 时间小词」）。
+- 这个容器里仓库 clone 是 depth 1 的 study 分支，旧的 commit 看不到，不影响推送。
