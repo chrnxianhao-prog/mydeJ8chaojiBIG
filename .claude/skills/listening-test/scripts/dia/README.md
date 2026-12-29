@@ -71,3 +71,10 @@ python3 -m pip install -q "sherpa-onnx<2" numpy lameenc playwright   # 2.0.1 的
 - 基于 d1224 模板时 `secciones` 的键要按 d1224 的标题前缀写（如「② 小词别漏」），不是 d1221 的「② 先看是谁」。
 - `python3 -I` 会把脚本目录踢出 sys.path，`import motor_sin_audio` 失败：这些是自己写的脚本，直接 `python3` 跑。
 - `prueba_jsdom.js` 路径改成 /home/user/dia122，④⑤ 泄漏检查改成当天的 busqué el recibo en / revisaré el correo。
+
+## 2026-12-28 补记（Día 123）
+
+- `ejemplo_d1228.py` / `_page.py`：在 `daily-page-dalia-solo.d1227.template.html` 上换文字（只用 Dalia），存成 `assets/daily-page-dalia-solo.d1228.template.html`。练时间小词整块记（de la / por la）、gu、estar ocupado、nadie。
+- 基于 d1227 模板时 `secciones` 的键按 d1227 的标题前缀写（「② 先看时间词」）。TRES 一组可以放 4 句，模板照样渲染。
+- ③ 短文（聊天里先发的）本身有 llegué / pagué / nadie / ocupado，听写又要考这些整块：泄题检查只查短文里没有的关键词（CLAVE）。
+- `prueba_jsdom.js` 路径改成 /home/user/dia123 再跑。

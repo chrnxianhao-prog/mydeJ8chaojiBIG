@@ -3665,6 +3665,27 @@
       "date_wrong": "2026-12-27",
       "correct_count": 0,
       "nota": "12-27 写成 por mañana，漏 la"
+    },
+    {
+      "word": "estaré ocupado",
+      "module": "仓库",
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "忙用 estar：12-27 角色对话说成 mañana es ocupado"
+    },
+    {
+      "word": "no llegó nadie",
+      "module": "仓库",
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "没有人来：12-27 角色对话说成 no presona llegamos"
+    },
+    {
+      "word": "de la mañana",
+      "module": "仓库",
+      "date_wrong": "2026-12-27",
+      "correct_count": 0,
+      "nota": "有钟点后面用 de la mañana：12-27 角色对话说成 a las nueve por mañana"
     }
   ],
   "module_wrong_banks": {
@@ -7698,5 +7719,67 @@
       ],
       "conclusion": "时态六问全对（现在 / 过去 / 将来按时间词选），llegué、llegaré、tendré 重音都对。剩下：有钟点的 de la mañana 还在漏 la；ocupado 用 estar。"
     }
+  },
+  "dia_2026_12_28": {
+    "estado": "已出题（12-28 晚），等交卷",
+    "dia": 123,
+    "artifact": "https://claude.ai/artifact/3E1jKQX7A79KeLw1pVPz7d",
+    "tema": "时间小词当整块记：有钟点 a las ocho de la mañana / 没钟点 por la tarde；gu（llegué、pagué）；estar ocupado（忙用 estar 不用 es）；no llegó nadie；el recibo / en la oficina",
+    "por_que": "Día 122 19/34：时态按时间词全选对了，但漏小词（por mañana、por tarde、de←de la、recibo 前漏 el、漏 en）；pagé / llegé 丢 u；角色对话 a las nueve por mañana←de la mañana、mañana es ocupado←estaré ocupado、no presona llegamos←no llegó nadie",
+    "dictado": [
+      "Ayer llegué a las siete de la mañana.",
+      "Hoy estoy ocupado por la tarde.",
+      "No llegó nadie a la oficina.",
+      "El recibo está en la oficina.",
+      "Ayer pagué el pedido por la noche.",
+      "Luis está ocupado por la mañana.",
+      "La reunión es a las cuatro de la tarde.",
+      "Mañana trabajaré en la bodega por la tarde.",
+      "Ayer no vino nadie por la noche.",
+      "El camión llega a las diez de la mañana."
+    ],
+    "nota_dictado": "10 个短句整句写（Dalia 念）；重音和 ñ 算分。③ 短文本身有 llegué / pagué / nadie / ocupado（聊天里已发，题目按要求放这些整块），泄题检查只查短文里没有的词",
+    "palabras_test": [
+      "el recibo",
+      "la oficina",
+      "la bodega",
+      "la tarde",
+      "la mañana",
+      "el camión"
+    ],
+    "lectura": {
+      "titulo": "仓库里的昨天和明天（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ]
+    },
+    "habla": [
+      "Ayer yo ___ a las siete（llegué）",
+      "Ayer yo ___ la factura（pagué）",
+      "Llego a las nueve ___ mañana（de la）",
+      "Trabajo ___ tarde（por la）",
+      "Mañana yo ___ ocupado（estaré）",
+      "Ayer no llegó ___（nadie）"
+    ],
+    "escrito": {
+      "titulo": "Un día en la bodega",
+      "claves": [
+        "llegué",
+        "de la mañana",
+        "llegó",
+        "pagué",
+        "en la oficina",
+        "el recibo",
+        "Por la tarde",
+        "estaré"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1228",
+    "siguiente": "交卷后读 db、批 ④⑤、推成绩；再 ⑥ 跟 Luis 角色对话（estar ocupado、nadie、有钟点 de la / 没钟点 por la）；最后出当天学习报告"
   }
 }
