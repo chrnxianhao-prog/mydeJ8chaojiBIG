@@ -1,7 +1,7 @@
 {
   "level": "A2",
   "streak": 7,
-  "total_completed_days": 123,
+  "total_completed_days": 124,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2026-12-29",
@@ -3606,9 +3606,9 @@
     {
       "word": "sí",
       "module": "重音",
-      "date_wrong": "2026-12-22",
+      "date_wrong": "2026-12-29",
       "correct_count": 0,
-      "nota": "「是、对」要带重音，没重音的 si 是「如果」。12-22 听写写成 si"
+      "nota": "「是、对」要带重音，没重音的 si 是「如果」。12-22 听写写成 si；12-29 角色对话两次写成 si"
     },
     {
       "word": "qué",
@@ -3713,7 +3713,7 @@
       "module": "高频词",
       "date_wrong": "2026-12-29",
       "correct_count": 0,
-      "nota": "12-27、12-28、12-29 三次写成 presonas（per 在前）"
+      "nota": "12-27、12-28、12-29 三次写成 presonas（per 在前）；12-29 角色对话拼对"
     },
     {
       "word": "nadie",
@@ -3725,9 +3725,9 @@
     {
       "word": "creo que",
       "module": "高频词",
-      "date_wrong": "2026-12-28",
+      "date_wrong": "2026-12-29",
       "correct_count": 0,
-      "nota": "12-28 角色对话写成 cero que"
+      "nota": "12-28 角色对话写成 cero que；12-29 角色对话又写成 cero que（第二次）"
     },
     {
       "word": "solamente",
@@ -3742,6 +3742,48 @@
       "date_wrong": "2026-12-29",
       "correct_count": 0,
       "nota": "12-29 写成 el caliente（caliente 是「热的」）"
+    },
+    {
+      "word": "tuve",
+      "module": "动词",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 角色对话写成 tenen（tener 的 yo 过去）"
+    },
+    {
+      "word": "tenemos",
+      "module": "动词",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 角色对话写成 tienemos（nosotros 不变 ie）"
+    },
+    {
+      "word": "estuve muy ocupado",
+      "module": "estar",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 说成 ayer mucho ocupado（漏 estuve，形容词前用 muy）"
+    },
+    {
+      "word": "no estoy seguro",
+      "module": "estar",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 说成 no seguro（漏 estar）"
+    },
+    {
+      "word": "¿necesitas ayuda?",
+      "module": "高频词",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 说成 necesitará ayudar"
+    },
+    {
+      "word": "mil",
+      "module": "高频词",
+      "date_wrong": "2026-12-29",
+      "correct_count": 0,
+      "nota": "12-29 写成 mili"
     }
   ],
   "module_wrong_banks": {
@@ -7884,7 +7926,7 @@
     }
   },
   "dia_2026_12_29a": {
-    "estado": "批改完（12-29 晚交 32/34），待角色对话",
+    "estado": "完成（12-29 晚交 32/34 + 角色对话 6 问）",
     "dia": 124,
     "sesion": "中午（a）；同一天晚上还有一份（b，db dia-1229b）",
     "artifact": "https://claude.ai/artifact/SWPvy4vDU2ZyEoRyxN3nZ6",
@@ -7944,7 +7986,7 @@
     },
     "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
     "db": "resultados/dia-1229a",
-    "siguiente": "⑥ 跟 Luis 角色对话（说出来的钟点 de la、estar 说谁在哪儿、忙不忙）；然后出学习报告（下一次＝晚上份 dia-1229b）",
+    "siguiente": "12-29 晚上份（dia-1229b）：听写练 tuve / tenemos / estuve muy ocupado / no estoy seguro / creo que / sí；练习区 tener 一整套 + estar + 形容词（muy ocupado、seguro）；④⑤ 按时间词选 tener / estar；⑥ 让回答必须用到 estuve muy ocupado、tuve、creo que",
     "resultado": {
       "oido": "9/10（estoy / está / estuve / estaré / estuvo 重音全对；de la mañana、de la tarde、por la tarde、por la noche 小词全带上；nadie 拼对了；错：presonas←personas（第三次））",
       "palabras": "5/6（el caliente←el cliente：caliente 是「热的」）",
@@ -7953,6 +7995,43 @@
       "escrito": "8/8（estoy、de la mañana、está、está、estuve、nadie、estaré、por la tarde）",
       "total": "32/34（上次 23/34）"
     },
-    "conclusion": "estar 一整套这次全对（重音也带了），时间词选形式没再出错；de la / por la 写的时候稳了。剩下的是拼写：personas（写成 presonas 第三次）、cliente（写成 caliente）"
+    "conclusion": "estar 一整套这次全对（重音也带了），时间词选形式没再出错；de la / por la 写的时候稳了。剩下的是拼写：personas（写成 presonas 第三次）、cliente（写成 caliente）",
+    "rol_diario": {
+      "personaje": "Luis（仓库同事）",
+      "preguntas": 6,
+      "bien": [
+        "qué pasó / ahora estoy en la casa（estoy、qué 重音）",
+        "no vine a la bodega（vine + a la）",
+        "a las nueve llegaré a la bodega（llegaré 重音）",
+        "creo que estará en la oficina（用将来表示猜测）",
+        "yo no recibí el recibo / dónde está（recibí -í、el recibo、dónde 重音）",
+        "nosotros … diez personas（personas 这次拼对了）"
+      ],
+      "errores": [
+        "el jefe si sabe / si, ayer…←sí（「是的」要重音，两次）",
+        "necesitará ayudar←¿necesitas ayuda?（对 tú 用 necesitas；ayuda 是名词）",
+        "cero que←creo que（第二次）",
+        "no seguro el recibo dónde está←no estoy seguro de dónde está el recibo（「确定」也用 estar）",
+        "ayer mucho ocupado←ayer estuve muy ocupado（漏 estuve；形容词前用 muy）",
+        "tenen←tuve（tener 的 yo 过去）",
+        "mili←mil",
+        "tienemos←tenemos（tener 的 nosotros 不变 ie）"
+      ],
+      "comentario": "写的时候 estar 一整套全对，可一开口还是会漏 estar（ayer mucho ocupado、no seguro）。tener 的变位（tuve、tenemos）是新暴露的问题。"
+    },
+    "informe": {
+      "estable": [
+        "estar 一整套（写）：estoy / está / estuve / estaré，④⑤ 14/14，听写里 estar 重音全对",
+        "写的时候 de la / por la 全带上",
+        "vine、llegaré、recibí、a la bodega、el recibo",
+        "会用 estará 表示猜测"
+      ],
+      "practicar": [
+        "说话时也带 estar：ayer estuve muy ocupado（不是 mucho ocupado）、no estoy seguro",
+        "tener：tengo / tenemos / tuve / tendré（tenen、tienemos 都不对）",
+        "拼写：personas（听写第三次 presonas）、creo（不是 cero）、sí 带重音、el cliente、mil"
+      ],
+      "siguiente_sesion": "12-29 晚上份（dia-1229b）：听写练 tuve / tenemos / estuve muy ocupado / no estoy seguro / creo que / sí；练习区 tener 一整套 + estar + 形容词（muy ocupado、seguro）；④⑤ 按时间词选 tener / estar；⑥ 让回答必须用到 estuve muy ocupado、tuve、creo que"
+    }
   }
 }
