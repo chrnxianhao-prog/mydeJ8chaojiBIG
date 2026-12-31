@@ -4,7 +4,7 @@
   "total_completed_days": 125,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-30",
+  "last_task_date": "2026-12-31",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 8,
@@ -3726,8 +3726,8 @@
       "word": "creo que",
       "module": "高频词",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 听写、④、⑤ 都写成 cero（第三次）"
+      "correct_count": 1,
+      "nota": "12-30 听写、④、⑤ 都写成 cero（第三次）；12-30 22:24 生词复习写对（没写成 cero）"
     },
     {
       "word": "solamente",
@@ -3740,8 +3740,8 @@
       "word": "el cliente",
       "module": "仓库",
       "date_wrong": "2026-12-29",
-      "correct_count": 0,
-      "nota": "12-29 写成 el caliente（caliente 是「热的」）"
+      "correct_count": 1,
+      "nota": "12-29 写成 el caliente（caliente 是「热的」）；12-30 22:24 漏冠词；22:27 第二轮对"
     },
     {
       "word": "tuve",
@@ -3803,15 +3803,15 @@
       "word": "la gorra",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 听写成 corra（g 不是 c）"
+      "correct_count": 1,
+      "nota": "12-30 听写成 corra（g 不是 c）；12-30 22:24 生词复习写对"
     },
     {
       "word": "el envío",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 听写成 invios"
+      "correct_count": 1,
+      "nota": "12-30 听写成 invios；12-30 22:24 写成 el recibo；22:27 第二轮对（漏重音）"
     },
     {
       "word": "la prisa",
@@ -3824,8 +3824,8 @@
       "word": "la transferencia",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 听写没写出"
+      "correct_count": 1,
+      "nota": "12-30 听写没写出；12-30 22:24 空着；22:27 第二轮对"
     },
     {
       "word": "la herramienta",
@@ -3866,15 +3866,15 @@
       "word": "cincuenta",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 写成 ciencuanta"
+      "correct_count": 1,
+      "nota": "12-30 写成 ciencuanta；12-30 22:24 写成 cincuanta；22:27 第二轮对"
     },
     {
       "word": "necesito",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-30",
-      "correct_count": 0,
-      "nota": "12-30 写成 nesiceto"
+      "correct_count": 1,
+      "nota": "12-30 写成 nesiceto；12-30 22:24 生词复习写对"
     },
     {
       "word": "las gorras llegan el lunes",
@@ -3889,6 +3889,13 @@
       "date_wrong": "2026-12-30",
       "correct_count": 0,
       "nota": "12-30 说成 o llegará mi tienda"
+    },
+    {
+      "word": "el paquete",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 1,
+      "nota": "12-30 22:24 写成 baquete；22:27 第二轮对"
     }
   ],
   "module_wrong_banks": {
@@ -8287,5 +8294,86 @@
       ],
       "siguiente": "Día 126 中午（dia-1231a）：WhatsApp 客户换卖工具（martillo、taladro）或衣服尺码；听写重点 creo que、sí、数字、复数一致、¿tienes?；④⑤ 逼用 creo que；⑥ 客户问问题时让他先回答再反问"
     }
+  },
+  "vocab_repaso": {
+    "regla": "用户 12-30：「很多次都不认识没有挺多，要加深印象，我有些词都想不起来。」每份练习开头先做生词复习（中文 → 西语，再用这个词说一句 WhatsApp 短句）；错过或忘了的词在接下来 3 份练习里都出，连对两次才拿掉。",
+    "estado_2026_12_30": "第一轮 6/10；错的 5 个（el envío、la transferencia、el paquete、cincuenta、el cliente）第二轮全对，算对一次，还要再对一次"
+  },
+  "dia_2026_12_31a": {
+    "estado": "已出题，等交卷",
+    "dia": 126,
+    "sesion": "中午（a）；WhatsApp 谈单（锤子、鞋子、衣服）",
+    "artifact": "https://claude.ai/artifact/WaTvpzPQzcYgCJHEKPkZ7m",
+    "tema": "WhatsApp con clientes: creo que, números (cincuenta / ochenta / cien / mil), género y número (muchos / muchas), formas de tú",
+    "por_que": "Día 125 中午 20/34；对话里 mucho gorras、la precio、ochienta、ciencuanta、nesiceto、si←sí、对 tú 说 vienes 不会；生词复习规则第一份",
+    "vocab_repaso": {
+      "preguntas": [
+        "发货、运费",
+        "转账",
+        "一包、一箱",
+        "50",
+        "客户",
+        "帽子",
+        "我觉得"
+      ],
+      "claves": [
+        "el envío",
+        "la transferencia",
+        "el paquete",
+        "cincuenta",
+        "el cliente",
+        "la gorra",
+        "creo que"
+      ]
+    },
+    "dictado": [
+      "Creo que el martillo cuesta ochenta pesos.",
+      "Tenemos mil pantalones en talla grande.",
+      "Si compras cincuenta, te doy un descuento.",
+      "El envío cuesta cien pesos.",
+      "¿Puedes pagar por transferencia hoy?"
+    ],
+    "nota_dictado": "5 句 WhatsApp 消息整句写（Dalia 念）；重音和 ñ 算分。③ 聊天和听写有意复现同一批复习词，不查泄题",
+    "palabras_test": [
+      "el martillo",
+      "los pantalones",
+      "el descuento",
+      "cien",
+      "mil",
+      "los zapatos"
+    ],
+    "lectura": {
+      "titulo": "WhatsApp：客户买锤子、讲价（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "b",
+        "a",
+        "a",
+        "a"
+      ]
+    },
+    "habla": [
+      "___ que el paquete llega el martes（Creo）",
+      "Tenemos ___ pantalones en talla grande（muchos）",
+      "Las camisas ___ el viernes（llegan）",
+      "¿___ tiempo para hablar hoy?（Tienes）",
+      "El martillo cuesta ___ pesos（cincuenta）",
+      "¿___ pagar con transferencia?（Puedes）"
+    ],
+    "escrito": {
+      "titulo": "Responder al cliente en WhatsApp",
+      "claves": [
+        "Sí",
+        "Creo",
+        "muchos",
+        "blancas",
+        "ochenta",
+        "envío",
+        "cien",
+        "Puedes"
+      ]
+    },
+    "nota_chat": "生词复习和 ②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1231a"
   }
 }
