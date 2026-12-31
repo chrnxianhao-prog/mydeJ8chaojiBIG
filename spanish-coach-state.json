@@ -3725,9 +3725,9 @@
     {
       "word": "creo que",
       "module": "高频词",
-      "date_wrong": "2026-12-29",
+      "date_wrong": "2026-12-30",
       "correct_count": 0,
-      "nota": "12-28 角色对话写成 cero que；12-29 角色对话又写成 cero que（第二次）"
+      "nota": "12-30 听写、④、⑤ 都写成 cero（第三次）"
     },
     {
       "word": "solamente",
@@ -3784,6 +3784,62 @@
       "date_wrong": "2026-12-29",
       "correct_count": 0,
       "nota": "12-29 写成 mili"
+    },
+    {
+      "word": "tendré",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 ④ 写成 tedré（漏 n）"
+    },
+    {
+      "word": "¿tienes?",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 ⑤ 问对方写成 tengo（对 tú 用 tienes）"
+    },
+    {
+      "word": "la gorra",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 听写成 corra（g 不是 c）"
+    },
+    {
+      "word": "el envío",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 听写成 invios"
+    },
+    {
+      "word": "la prisa",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 听写成 blisa"
+    },
+    {
+      "word": "la transferencia",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 听写没写出"
+    },
+    {
+      "word": "la herramienta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 写成 hermarrte"
+    },
+    {
+      "word": "el color",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 写成 corlo"
     }
   ],
   "module_wrong_banks": {
@@ -8035,7 +8091,7 @@
     }
   },
   "dia_2026_12_30a": {
-    "estado": "进行中（页面已发，等交卷）",
+    "estado": "批改完（12-30 晚交 20/34），等 ⑥ 角色对话",
     "dia": 125,
     "sesion": "中午（a）；第一份 WhatsApp 谈单场景（工具 / 百货 / 服装），不再用仓库 / Luis",
     "artifact": "https://claude.ai/artifact/SnnJmnCqDTyKisWBBvvfFz",
@@ -8094,6 +8150,15 @@
       ]
     },
     "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
-    "db": "resultados/dia-1230a"
+    "db": "resultados/dia-1230a",
+    "resultado": {
+      "oido": "2/10（对 1、2：tienes、tenemos、sí 都对；错：tuve 听成 tu vi、muchos 漏 s、envíos←invios、¿Estás←esta、cantidad 漏 d、gorra←corra（g 听成 c）、está 漏重音、creo←cero、el envío / martes 没写出、prisa←blisa、transferencia 没写出）",
+      "palabras": "4/6（el color←el corlo、la herramienta←la hermarrte）",
+      "lectura": "4/4",
+      "habla": "4/6（tedré←tendré（漏 n）、cero←Creo）",
+      "escrito": "6/8（cero←Creo、tengo←Tienes（问对方用 tú：¿tienes?））",
+      "total": "20/34（上次 32/34；换了新场景、新词多）"
+    },
+    "conclusion": "tener 现在式 tenemos / tienes / tiene 和过去 tuve 写的时候对了（上次的 tienemos / tenen 没再出现），estoy / estuve + muy 对，sí 带重音对。还在丢分：creo 写成 cero（第三次，听写、④、⑤ 都错）；问对方「你有…吗」该用 ¿tienes?，写成了 tengo；tendré 漏 n；新词听不准：gorra（g 不是 c）、envío、prisa、transferencia、herramienta、color 拼写"
   }
 }
