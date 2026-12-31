@@ -1,10 +1,10 @@
 {
   "level": "A2",
   "streak": 7,
-  "total_completed_days": 124,
+  "total_completed_days": 125,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-29",
+  "last_task_date": "2026-12-30",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 8,
@@ -3606,9 +3606,9 @@
     {
       "word": "sí",
       "module": "重音",
-      "date_wrong": "2026-12-29",
+      "date_wrong": "2026-12-30",
       "correct_count": 0,
-      "nota": "「是、对」要带重音，没重音的 si 是「如果」。12-22 听写写成 si；12-29 角色对话两次写成 si"
+      "nota": "12-30 对话 si tengo cuenta 漏重音"
     },
     {
       "word": "qué",
@@ -3768,8 +3768,8 @@
       "word": "no estoy seguro",
       "module": "estar",
       "date_wrong": "2026-12-29",
-      "correct_count": 0,
-      "nota": "12-29 说成 no seguro（漏 estar）"
+      "correct_count": 1,
+      "nota": "12-29 说成 no seguro（漏 estar）；12-30 对话里两次都对"
     },
     {
       "word": "¿necesitas ayuda?",
@@ -3840,6 +3840,55 @@
       "date_wrong": "2026-12-30",
       "correct_count": 0,
       "nota": "12-30 写成 corlo"
+    },
+    {
+      "word": "muchas gorras",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 说成 mucho gorras（阴性复数）"
+    },
+    {
+      "word": "el precio",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 对话说成 la precio"
+    },
+    {
+      "word": "ochenta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 写成 ochienta"
+    },
+    {
+      "word": "cincuenta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 写成 ciencuanta"
+    },
+    {
+      "word": "necesito",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 写成 nesiceto"
+    },
+    {
+      "word": "las gorras llegan el lunes",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 说成 eso gorras llegará de el lunes"
+    },
+    {
+      "word": "¿vienes a mi tienda?",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-30",
+      "correct_count": 0,
+      "nota": "12-30 说成 o llegará mi tienda"
     }
   ],
   "module_wrong_banks": {
@@ -8091,7 +8140,7 @@
     }
   },
   "dia_2026_12_30a": {
-    "estado": "批改完（12-30 晚交 20/34），等 ⑥ 角色对话",
+    "estado": "完成（12-30 晚交 20/34 + WhatsApp 客户对话 7 问）",
     "dia": 125,
     "sesion": "中午（a）；第一份 WhatsApp 谈单场景（工具 / 百货 / 服装），不再用仓库 / Luis",
     "artifact": "https://claude.ai/artifact/SnnJmnCqDTyKisWBBvvfFz",
@@ -8159,6 +8208,84 @@
       "escrito": "6/8（cero←Creo、tengo←Tienes（问对方用 tú：¿tienes?））",
       "total": "20/34（上次 32/34；换了新场景、新词多）"
     },
-    "conclusion": "tener 现在式 tenemos / tienes / tiene 和过去 tuve 写的时候对了（上次的 tienemos / tenen 没再出现），estoy / estuve + muy 对，sí 带重音对。还在丢分：creo 写成 cero（第三次，听写、④、⑤ 都错）；问对方「你有…吗」该用 ¿tienes?，写成了 tengo；tendré 漏 n；新词听不准：gorra（g 不是 c）、envío、prisa、transferencia、herramienta、color 拼写"
+    "conclusion": "tener 现在式 tenemos / tienes / tiene 和过去 tuve 写的时候对了（上次的 tienemos / tenen 没再出现），estoy / estuve + muy 对，sí 带重音对。还在丢分：creo 写成 cero（第三次，听写、④、⑤ 都错）；问对方「你有…吗」该用 ¿tienes?，写成了 tengo；tendré 漏 n；新词听不准：gorra（g 不是 c）、envío、prisa、transferencia、herramienta、color 拼写",
+    "rol_diario": {
+      "personaje": "WhatsApp 上的客户（买黑色鸭舌帽，开店）",
+      "preguntas": 7,
+      "bien": [
+        "Sí 带重音、tengo、gorras（听写写成 corras，对话里拼对了）",
+        "cien、doce、solamente（上次 solomente）",
+        "necesitas（对 tú 用对了）",
+        "si＝「如果」不带重音用对了",
+        "no estoy seguro 两次都对（上次 no seguro）",
+        "enviaré 将来 + 重音",
+        "tengo cuenta、transferencia、efectivo"
+      ],
+      "errores": [
+        [
+          "mucho gorras",
+          "muchas gorras（阴性复数）"
+        ],
+        [
+          "cien por una",
+          "cien pesos cada una"
+        ],
+        [
+          "la precio",
+          "el precio"
+        ],
+        [
+          "necesitas paquete / qué menos",
+          "si compras un paquete, el precio es más bajo"
+        ],
+        [
+          "ochienta",
+          "ochenta"
+        ],
+        [
+          "enviar（当名词用）",
+          "¿necesitas envío?"
+        ],
+        [
+          "o llegará mi tienda",
+          "o vienes a mi tienda"
+        ],
+        [
+          "nesiceto",
+          "necesito"
+        ],
+        [
+          "ciencuanta",
+          "cincuenta"
+        ],
+        [
+          "eso gorras llegará de el lunes",
+          "las gorras llegan el lunes"
+        ],
+        [
+          "si tengo cuenta",
+          "sí, tengo cuenta"
+        ]
+      ],
+      "nota": "对话里没用到 creo que（全用 no estoy seguro）；周一能不能到问了三次才答"
+    },
+    "informe": {
+      "estable": [
+        "tener 现在式 tengo / tenemos / tienes 和过去 tuve",
+        "estar + 形容词：no estoy seguro、estoy muy ocupado",
+        "将来 + 重音（enviaré、tendré 听写里对）",
+        "③ 阅读 4/4"
+      ],
+      "practicar": [
+        "creo（第三次写成 cero，对话里也没敢用）",
+        "sí（是的）带重音 vs si（如果）",
+        "阴阳性和单复数一致：muchas / esas / las gorras，el precio，las gorras llegan",
+        "数字：cincuenta、ochenta、cien、mil",
+        "necesito 拼写",
+        "对 tú 的问法：¿tienes? ¿vienes? ¿puedes?",
+        "新词：la gorra、el envío、la prisa、la transferencia、la herramienta、el color"
+      ],
+      "siguiente": "Día 126 中午（dia-1231a）：WhatsApp 客户换卖工具（martillo、taladro）或衣服尺码；听写重点 creo que、sí、数字、复数一致、¿tienes?；④⑤ 逼用 creo que；⑥ 客户问问题时让他先回答再反问"
+    }
   }
 }
