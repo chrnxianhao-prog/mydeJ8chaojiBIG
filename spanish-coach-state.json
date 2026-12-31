@@ -1,7 +1,7 @@
 {
   "level": "A2",
   "streak": 7,
-  "total_completed_days": 125,
+  "total_completed_days": 126,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2026-12-31",
@@ -3606,9 +3606,9 @@
     {
       "word": "sí",
       "module": "重音",
-      "date_wrong": "2026-12-30",
+      "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-30 对话 si tengo cuenta 漏重音"
+      "nota": "12-30 对话 si tengo cuenta 漏重音；12-31 对话最后一句又写成 si（「是的」要重音）"
     },
     {
       "word": "qué",
@@ -3909,7 +3909,56 @@
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 听写写成 si compra（对客户说你：compras）"
+      "nota": "12-31 听写写成 si compra（对客户说你：compras）；12-31 对话说成 si comparas（comparar 是「比较」）"
+    },
+    {
+      "word": "ciento cincuenta / ciento treinta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 对话里价格全写阿拉伯数字（150、130），没写出西语"
+    },
+    {
+      "word": "doce / diez",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 对话写 12、10；dize←diez"
+    },
+    {
+      "word": "cada uno / cada par",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 说 cada una（par 是阳性）"
+    },
+    {
+      "word": "te doy un descuento",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 说成 tengo descuento"
+    },
+    {
+      "word": "la tarjeta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 写成 trajeta"
+    },
+    {
+      "word": "diferente",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 写成 difirente"
+    },
+    {
+      "word": "¿cómo quieres pagar?",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 说成 qué quieres pagar"
     }
   ],
   "module_wrong_banks": {
@@ -8327,7 +8376,7 @@
     "en_pagina": "用户 12-31：「7个词也做到一起吧」→ 生词复习放在练习页的测试页上，单独交（resultados/dia-MMDDx-repaso）"
   },
   "dia_2026_12_31a": {
-    "estado": "已批 ①–⑤ 16/29 + 生词复习 6/7，做 ⑥",
+    "estado": "完成（①–⑤ 16/29 + 生词复习 6/7 + WhatsApp 客户对话 7 问）",
     "dia": 126,
     "sesion": "中午（a）；WhatsApp 谈单（锤子、鞋子、衣服）",
     "artifact": "https://claude.ai/artifact/WaTvpzPQzcYgCJHEKPkZ7m",
@@ -8411,6 +8460,47 @@
       "escrito": "7/8（ocheta←ochenta；sí、creo、muchos、blancas、envío 重音都对）",
       "total": "16/29（不含生词复习；上次 20/34）"
     },
-    "conclusion": "creo que 第一次在听写、④、⑤ 全写对（不再是 cero）；muchos / blancas 阴阳性单复数对；el envío 重音带上了；cien / mil 对。还在丢分：问对方用 tú 的动词（④ tengo / puedo，但 ⑤ puedes 写对）；cuesta 写成 cuesto / cuensta；复数主语动词要 -n（llegan）；数字 ochenta（ocheta）、cincuenta（cincuanta）；新词 pantalones、martillo、descuento"
+    "conclusion": "creo que 第一次在听写、④、⑤ 全写对（不再是 cero）；muchos / blancas 阴阳性单复数对；el envío 重音带上了；cien / mil 对。还在丢分：问对方用 tú 的动词（④ tengo / puedo，但 ⑤ puedes 写对）；cuesta 写成 cuesto / cuensta；复数主语动词要 -n（llegan）；数字 ochenta（ocheta）、cincuenta（cincuanta）；新词 pantalones、martillo、descuento",
+    "rol_diario": {
+      "personaje": "WhatsApp 上的客户，买 50 双黑鞋",
+      "preguntas": 7,
+      "bien": [
+        "Sí 带重音（第 1 句）",
+        "muchos zapatos 阴阳性单复数对",
+        "对客户说你：necesitas、quieres（tú 形式对）",
+        "si＝如果 用对了（si compras…）",
+        "colores 复数、efectivo",
+        "讲价逻辑清楚：买 10 包打折到 130"
+      ],
+      "errores": [
+        "数字全写阿拉伯数字：150 / 130 / 12 / 10 → ciento cincuenta / ciento treinta / doce / diez",
+        "cada una ← cada uno / cada par",
+        "si comparas ← si compras",
+        "dize paquete ← diez paquetes",
+        "tengo descuento ← te doy un descuento",
+        "difirente ← diferente",
+        "nergros ← negros；solo negro ← solo negros",
+        "trajeta ← tarjeta",
+        "si ← Sí（最后一句）",
+        "qué quieres pagar ← ¿cómo quieres pagar?",
+        "只答「sí」没回答 12 还是 10"
+      ]
+    },
+    "informe": {
+      "ya_firme": [
+        "creo que（听写、④、⑤、复习全对，毕业）",
+        "el envío、el paquete、el cliente、la gorra 毕业",
+        "muchos / muchas、blancas 阴阳性",
+        "自己问客户时用 tú：necesitas、quieres、puedes"
+      ],
+      "practicar": [
+        "价格和数量用西语写：diez、doce、cincuenta、ochenta、cien、ciento treinta、ciento cincuenta",
+        "回答客户「¿Tienes? / ¿Puedes?」的填空别换成 yo",
+        "cuesta（不是 cuesto / cuensta）、cada uno / cada par",
+        "te doy un descuento、si compras",
+        "拼写：pantalones、martillo、descuento、tarjeta、transferencia、diferente、negros"
+      ],
+      "siguiente": "Día 126 晚上（dia-1231b）：生词复习放页面上（la transferencia、cincuenta、ochenta、los pantalones、el martillo、el descuento、la tarjeta、diez / doce）；场景：客户买裤子和衬衫、讲价、问付款；重点：数字写字、cuesta / cuestan、cada uno / cada una、te doy un descuento、tú 形式"
+    }
   }
 }
