@@ -8033,5 +8033,67 @@
       ],
       "siguiente_sesion": "12-29 晚上份（dia-1229b）：听写练 tuve / tenemos / estuve muy ocupado / no estoy seguro / creo que / sí；练习区 tener 一整套 + estar + 形容词（muy ocupado、seguro）；④⑤ 按时间词选 tener / estar；⑥ 让回答必须用到 estuve muy ocupado、tuve、creo que"
     }
+  },
+  "dia_2026_12_30a": {
+    "estado": "进行中（页面已发，等交卷）",
+    "dia": 125,
+    "sesion": "中午（a）；第一份 WhatsApp 谈单场景（工具 / 百货 / 服装），不再用仓库 / Luis",
+    "artifact": "https://claude.ai/artifact/SnnJmnCqDTyKisWBBvvfFz",
+    "tema": "WhatsApp 跟客户谈单：tener 一整套（tengo / tienes / tiene / tenemos / tuve / tendré）；estar + 形容词（estoy muy ocupado、estuve muy ocupado、no estoy seguro、está disponible）；creo que；sí 带重音",
+    "por_que": "Día 124 中午 32/34，estar 一整套稳了；角色对话里：ayer mucho ocupado←estuve muy ocupado、no seguro←no estoy seguro、tenen / tienemos←tuve / tenemos、cero←creo、si←sí、mili←mil。12-29 晚上份跳过了。用户 12-29：换场景，主场景是 WhatsApp 跟客户谈单（工具百货服装）",
+    "dictado": [
+      "Hola, ¿tienes martillos?",
+      "Sí, tenemos cien martillos.",
+      "Ayer tuve muchos clientes.",
+      "Hoy estoy muy ocupado con los envíos.",
+      "¿Estás seguro de la cantidad?",
+      "La gorra negra está disponible.",
+      "Creo que el envío llega el martes.",
+      "Mañana tendré más gorras.",
+      "Mi cliente tiene prisa.",
+      "Sí, puedes pagar por transferencia."
+    ],
+    "nota_dictado": "10 句短 WhatsApp 消息整句写（Dalia 念）；重音和 ñ 算分。③ 聊天本身有 tenemos / tengo / tendré / estuve / creo，泄题检查只查聊天里没有的词",
+    "palabras_test": [
+      "el precio",
+      "la talla",
+      "el color",
+      "el pedido",
+      "la herramienta",
+      "la camisa"
+    ],
+    "lectura": {
+      "titulo": "WhatsApp：客户问衬衫（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "b",
+        "b",
+        "a",
+        "a"
+      ]
+    },
+    "habla": [
+      "Sí, nosotros ___ camisas en azul（tenemos）",
+      "Ayer yo no ___ tiempo para contestar（tuve）",
+      "El viernes yo ___ más herramientas（tendré）",
+      "Ayer estuve ___ ocupado（muy）",
+      "No ___ seguro del precio（estoy）",
+      "___ que el pedido llega el lunes（Creo）"
+    ],
+    "escrito": {
+      "titulo": "Responder al cliente en WhatsApp",
+      "claves": [
+        "estuve",
+        "tuve",
+        "Sí",
+        "tenemos",
+        "Creo",
+        "estoy",
+        "tendré",
+        "Tienes"
+      ]
+    },
+    "nota_chat": "②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
+    "db": "resultados/dia-1230a"
   }
 }
