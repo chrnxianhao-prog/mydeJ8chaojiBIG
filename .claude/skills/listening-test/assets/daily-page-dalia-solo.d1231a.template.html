@@ -297,6 +297,14 @@
     </p>
 
     <section>
+      <h2>生词复习（7 题）</h2>
+      <p class="sub">凭记忆写西语，名词<b>带 el / la</b>。这一节<b>单独交</b>：写完点下面「交生词复习」，不影响已经交过的①②③。</p>
+      <div id="repaso"></div>
+      <p><button type="button" class="grande" id="entregar-repaso">交生词复习</button> <span id="guardado-repaso" class="sub"></span></p>
+      <p class="fb oculto" id="marcador-repaso"></p>
+    </section>
+
+    <section>
       <h2>① 听写（5 句）</h2>
       <p class="sub">点 ▶ 听，每题是<b>一句 WhatsApp 消息</b>，<b>整句写下来</b>。重点听<b>数字</b>（cincuenta / ochenta / cien / mil）和 <b>creo que</b>。大小写和标点不算分，<b>重音和 ñ 算分</b>。听不清就点「念两遍」。</p>
       <div id="test"></div>
@@ -671,6 +679,44 @@
       '<p class="fb oculto"></p>';
     hostT.appendChild(el);
     cablear(el);
+  });
+
+  // ── 生词复习（单独交卷）──
+  const hostRe = document.getElementById("repaso");
+  (D.repaso || []).forEach(function (q, n) {
+    const el = document.createElement("div");
+    el.className = "q";
+    el.innerHTML =
+      '<div class="fila"><span class="n">' + (n + 1) + '.</span>' +
+        '<span class="cue"></span></div>' +
+      '<div class="fila"><input type="text" autocomplete="off" autocapitalize="off" ' +
+        'spellcheck="false" placeholder="带冠词"></div>' +
+      '<p class="fb oculto"></p>';
+    el.querySelector(".cue").textContent = q.zh;
+    hostRe.appendChild(el);
+  });
+  document.getElementById("entregar-repaso").addEventListener("click", async function () {
+    const det = []; let bien = 0;
+    D.repaso.forEach(function (q, n) {
+      const el = hostRe.children[n], fb = el.querySelector(".fb");
+      const dado = limpiar(el.querySelector("input").value), esperado = limpiar(q.resp);
+      const exacto = dado === esperado;
+      const casi = !exacto && dado.length > 0 && sinTilde(dado) === sinTilde(esperado);
+      const ok = exacto || casi;
+      if (ok) bien++;
+      el.dataset.mark = ok ? "ok" : "mal"; fb.dataset.mark = ok ? "ok" : "mal";
+      fb.classList.remove("oculto");
+      fb.textContent = exacto ? "✓ " + q.resp : casi ? "✓ 只差重音 → " + q.resp : "✗ " + q.resp + (dado ? "　（你写的：" + dado + "）" : "");
+      det.push({ n: n + 1, resp: q.resp, dado: dado, exacto: exacto, casi: casi });
+    });
+    const m = document.getElementById("marcador-repaso");
+    m.classList.remove("oculto"); m.textContent = "生词复习 " + bien + " / " + D.repaso.length;
+    const g = document.getElementById("guardado-repaso");
+    if (!db) { g.textContent = "成绩存不了，截图发我"; return; }
+    try {
+      await db.doc("resultados/dia-1231a-repaso").set({ fecha: "2026-12-31", repaso: bien, repasoTotal: D.repaso.length, detalle: det, updatedAt: new Date().toISOString() });
+      g.textContent = "成绩已回传";
+    } catch (e) { g.textContent = "成绩没存上，截图发我"; }
   });
 
   // ── ② 单词 ──
