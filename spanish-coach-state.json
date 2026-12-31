@@ -3726,8 +3726,8 @@
       "word": "creo que",
       "module": "高频词",
       "date_wrong": "2026-12-30",
-      "correct_count": 1,
-      "nota": "12-30 听写、④、⑤ 都写成 cero（第三次）；12-30 22:24 生词复习写对（没写成 cero）"
+      "correct_count": 2,
+      "nota": "12-30 听写、④、⑤ 都写成 cero（第三次）；12-30 22:24 生词复习写对（没写成 cero）；12-31 听写、④、⑤ 都写对"
     },
     {
       "word": "solamente",
@@ -3795,9 +3795,9 @@
     {
       "word": "¿tienes?",
       "module": "WhatsApp 谈单",
-      "date_wrong": "2026-12-30",
+      "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-30 ⑤ 问对方写成 tengo（对 tú 用 tienes）"
+      "nota": "12-30 ⑤ 问对方写成 tengo（对 tú 用 tienes）；12-31 ④ 又写成 tengo（问对方用 tú，第二次）"
     },
     {
       "word": "la gorra",
@@ -3858,16 +3858,16 @@
     {
       "word": "ochenta",
       "module": "WhatsApp 谈单",
-      "date_wrong": "2026-12-30",
+      "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-30 写成 ochienta"
+      "nota": "12-30 写成 ochienta；12-31 听写和 ⑤ 都写成 ocheta"
     },
     {
       "word": "cincuenta",
       "module": "WhatsApp 谈单",
-      "date_wrong": "2026-12-30",
-      "correct_count": 1,
-      "nota": "12-30 写成 ciencuanta；12-30 22:24 写成 cincuanta；22:27 第二轮对"
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-30 写成 ciencuanta；12-30 22:24 写成 cincuanta；22:27 第二轮对；12-31 听写又写成 cincuanta，重新计"
     },
     {
       "word": "necesito",
@@ -3896,6 +3896,55 @@
       "date_wrong": "2026-12-30",
       "correct_count": 1,
       "nota": "12-30 22:24 写成 baquete；22:27 第二轮对"
+    },
+    {
+      "word": "los pantalones",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 听写 patanoles、② patalones"
+    },
+    {
+      "word": "el martillo",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 ② 写成 el herramienta（herramienta 是「工具」，阴性）"
+    },
+    {
+      "word": "el descuento",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 ② 只写出 el de"
+    },
+    {
+      "word": "¿puedes?",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 ④ 写成 puedo（⑤ 里写对了 puedes）"
+    },
+    {
+      "word": "el martillo cuesta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 听写 cuesto / cuensta（东西「花费」：cuesta）"
+    },
+    {
+      "word": "las camisas llegan",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 ④ 写成 llega（复数要 llegan）"
+    },
+    {
+      "word": "si compras",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2026-12-31",
+      "correct_count": 0,
+      "nota": "12-31 听写写成 si compra（对客户说你：compras）"
     }
   ],
   "module_wrong_banks": {
@@ -8300,7 +8349,7 @@
     "estado_2026_12_30": "第一轮 6/10；错的 5 个（el envío、la transferencia、el paquete、cincuenta、el cliente）第二轮全对，算对一次，还要再对一次"
   },
   "dia_2026_12_31a": {
-    "estado": "已出题，等交卷",
+    "estado": "已批 ①–⑤（16/29），等生词复习和 ⑥",
     "dia": 126,
     "sesion": "中午（a）；WhatsApp 谈单（锤子、鞋子、衣服）",
     "artifact": "https://claude.ai/artifact/WaTvpzPQzcYgCJHEKPkZ7m",
@@ -8374,6 +8423,15 @@
       ]
     },
     "nota_chat": "生词复习和 ②③④⑤ 题目已在聊天里先发；④⑤ 答案没放在页面上",
-    "db": "resultados/dia-1231a"
+    "db": "resultados/dia-1231a",
+    "resultado": {
+      "oido": "0/5（整句判分；creo que、mil、cien、el envío（带重音）都写对；错：cuesto / cuensta←cuesta、ocheta←ochenta、patanoles←pantalones、compra←compras、cincuanta←cincuenta；第 3、5 句后半没写完（te doy un descuento / por transferencia））",
+      "palabras": "3/6（el herramienta←el martillo、los patalones←los pantalones、el de←el descuento）",
+      "lectura": "3/4（第 1 题选了 setenta，没打折是 ochenta）",
+      "habla": "3/6（llega←llegan、tengo←Tienes、puedo←Puedes）",
+      "escrito": "7/8（ocheta←ochenta；sí、creo、muchos、blancas、envío 重音都对）",
+      "total": "16/29（不含生词复习；上次 20/34）"
+    },
+    "conclusion": "creo que 第一次在听写、④、⑤ 全写对（不再是 cero）；muchos / blancas 阴阳性单复数对；el envío 重音带上了；cien / mil 对。还在丢分：问对方用 tú 的动词（④ tengo / puedo，但 ⑤ puedes 写对）；cuesta 写成 cuesto / cuensta；复数主语动词要 -n（llegan）；数字 ochenta（ocheta）、cincuenta（cincuanta）；新词 pantalones、martillo、descuento"
   }
 }
