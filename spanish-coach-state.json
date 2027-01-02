@@ -1,7 +1,7 @@
 {
   "level": "A2",
   "streak": 7,
-  "total_completed_days": 126,
+  "total_completed_days": 127,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
   "last_task_date": "2027-01-01",
@@ -3909,7 +3909,7 @@
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 听写写成 si compra（对客户说你：compras）；12-31 对话说成 si comparas（comparar 是「比较」） ｜01-01 ①④⑤ 四处都写成 comparas"
+      "nota": "12-31 听写写成 si compra（对客户说你：compras）；12-31 对话说成 si comparas（comparar 是「比较」） ｜01-01 ①④⑤ 四处都写成 comparas ｜01-01 对话没用上"
     },
     {
       "word": "ciento cincuenta / ciento treinta",
@@ -3922,8 +3922,8 @@
       "word": "doce / diez",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 1,
-      "nota": "12-31 对话写 12、10；dize←diez ｜01-01 对"
+      "correct_count": 0,
+      "nota": "12-31 对话写 12、10；dize←diez ｜01-01 对 ｜01-01 对话 dize（回 0）"
     },
     {
       "word": "cada uno / cada par",
@@ -3936,8 +3936,8 @@
       "word": "te doy un descuento",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 1,
-      "nota": "12-31 说成 tengo descuento ｜01-01 对"
+      "correct_count": 0,
+      "nota": "12-31 说成 tengo descuento ｜01-01 对 ｜01-01 对话 doy un descuenta（correct_count 回 0）"
     },
     {
       "word": "la tarjeta",
@@ -3958,7 +3958,7 @@
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 1,
-      "nota": "12-31 说成 qué quieres pagar ｜01-01 对"
+      "nota": "12-31 说成 qué quieres pagar ｜01-01 对 ｜01-01 对话里自己问出（comó 重音放错）"
     },
     {
       "word": "los pantalones cuestan",
@@ -3994,6 +3994,34 @@
       "date_wrong": "2027-01-01",
       "correct_count": 0,
       "nota": "01-01 ② 只写出 el"
+    },
+    {
+      "word": "-ientos（doscientos / setecientos / novecientos）",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 对话 docientos、sietecientos、nuevecientos；tres mil y novecientos（千后不加 y）"
+    },
+    {
+      "word": "abrimos",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 对话 abremos（abrir 是 -ir：abrimos）"
+    },
+    {
+      "word": "cada una / cada uno",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 对话 por un"
+    },
+    {
+      "word": "¿cuánto tiempo tardas en llegar?",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 对话 cuanto tiempo llegar"
     }
   ],
   "module_wrong_banks": {
@@ -8540,7 +8568,7 @@
     }
   },
   "dia_2027_01_01b": {
-    "estado": "①–⑤ 已批 18/29 + 生词复习 6/8；⑥ 对话进行中",
+    "estado": "完成（①–⑤ 18/29 + 生词复习 6/8 + WhatsApp 客户对话 7 问）",
     "dia": 127,
     "sesion": "晚上（b）；WhatsApp 谈单（裤子、夹克），讲价加付款",
     "artifact": "https://claude.ai/artifact/GduLzVHxPJQwW8nbZrVNWe",
@@ -8625,6 +8653,45 @@
       "habla": "4/6（comparas←compras、cuestas←cuestan）",
       "escrito": "6/8（comparas←compras、trasferencia←transferencia；Sí 重音、cuesta、ciento cincuenta、diez、doy、quieres 对）",
       "total": "18/29（不含生词复习；上次 16/29）"
+    },
+    "rol_diario": {
+      "escena": "WhatsApp：我扮客户买夹克和牛仔裤（讲价、付款、取货、发票、几点开门）",
+      "preguntas": 7,
+      "bien": [
+        "数字全用西语写（doscientos、ciento cincuenta、tres mil），上次全是阿拉伯数字",
+        "总价自己算对：12×200+10×150=3900",
+        "tú 形式：necesitas、quieres、pagas",
+        "自己问出 ¿cómo quieres pagar?",
+        "la transferencia 拼对",
+        "a las nueve、todos los días 习惯用现在时",
+        "主动讲价、反问客户，对话自然"
+      ],
+      "errores": [
+        "si←Sí（三次）；tu←tú；comó←cómo；esta←está",
+        "las chaquetas es / custas←cuestan",
+        "por un←cada una / cada uno",
+        "docientos←doscientos；nuevecientos←novecientos；sietecientos←setecientos；tres mil y novecientos←tres mil novecientos；dize←diez",
+        "doy un descuenta←te doy un descuento",
+        "todo cuestan es←el total es",
+        "efecitivo←en efectivo",
+        "tengo←los tengo；cuanto tiempo llegar←¿cuánto tiempo tardas en llegar?",
+        "esperá←esperas",
+        "abremos←abrimos；todos los día←todos los días",
+        "chauqtas / cahquetas←chaquetas"
+      ]
+    },
+    "informe": {
+      "estables": "数字写成字、算总价、tú 形式、¿cómo quieres pagar?、la transferencia（对话里）",
+      "practicar": [
+        "si compras（comparas 四次）",
+        "cuesta / cuestan",
+        "数字拼写 doscientos / setecientos / novecientos / diez / treinta，千后不加 y",
+        "Sí / cómo / está / tú 的重音",
+        "cada una / cada uno",
+        "te doy un descuento",
+        "-ir 动词 nosotros：abrimos"
+      ],
+      "siguiente": "Día 128 中午 dia-0102a：WhatsApp 谈单卖工具或百货；重点 si compras、cuesta / cuestan、几百的数字和 tres mil、Sí 重音、te doy un descuento；生词复习 la transferencia、el martillo、el total、en efectivo、doscientos、treinta、los pantalones、el descuento、la tarjeta、diez"
     }
   }
 }
