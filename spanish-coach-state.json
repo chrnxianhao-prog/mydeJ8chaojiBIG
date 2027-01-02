@@ -8502,5 +8502,84 @@
       ],
       "siguiente": "Día 126 晚上（dia-1231b）：生词复习放页面上（la transferencia、cincuenta、ochenta、los pantalones、el martillo、el descuento、la tarjeta、diez / doce）；场景：客户买裤子和衬衫、讲价、问付款；重点：数字写字、cuesta / cuestan、cada uno / cada una、te doy un descuento、tú 形式"
     }
+  },
+  "dia_2027_01_01b": {
+    "estado": "练习页已发，等交卷",
+    "dia": 127,
+    "sesion": "晚上（b）；WhatsApp 谈单（裤子、夹克），讲价加付款",
+    "artifact": "https://claude.ai/artifact/GduLzVHxPJQwW8nbZrVNWe",
+    "tema": "WhatsApp con clientes: números en letras (ciento cincuenta / doscientos / diez / doce), cuesta / cuestan, te doy un descuento, ¿cómo quieres pagar?",
+    "por_que": "Día 126 中午 16/29、生词复习 6/7；对话里数字写阿拉伯数字、dize、si comparas、tengo descuento、trajeta、si←sí、qué quieres pagar",
+    "vocab_repaso": {
+      "preguntas": [
+        "转账",
+        "50",
+        "锤子",
+        "裤子",
+        "折扣",
+        "银行卡",
+        "12",
+        "10"
+      ],
+      "claves": [
+        "la transferencia",
+        "cincuenta",
+        "el martillo",
+        "los pantalones",
+        "el descuento",
+        "la tarjeta",
+        "doce",
+        "diez"
+      ],
+      "db": "resultados/dia-0101b-repaso"
+    },
+    "dictado": [
+      "La chaqueta negra cuesta ciento cincuenta pesos.",
+      "Los pantalones cuestan ciento treinta pesos.",
+      "Si compras diez, te doy un descuento.",
+      "¿Cómo quieres pagar, con tarjeta o en efectivo?",
+      "Tengo doce chaquetas y doscientos pantalones."
+    ],
+    "palabras_test": [
+      "el efectivo",
+      "la chaqueta",
+      "el total",
+      "la factura",
+      "barato",
+      "caro"
+    ],
+    "lectura": {
+      "titulo": "WhatsApp：客户买牛仔裤、讲价、付款（聊天里已发）",
+      "formato": "a/b 二选一",
+      "claves": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ]
+    },
+    "habla": [
+      "¿Cómo ___ pagar?（quieres）",
+      "Si ___ veinte（compras）",
+      "La chaqueta ___ trescientos（cuesta）",
+      "Los pantalones ___ doscientos（cuestan）",
+      "Te ___ un descuento（doy）",
+      "Necesito ___ camisas（doce）"
+    ],
+    "escrito": {
+      "titulo": "Responder al cliente en WhatsApp",
+      "claves": [
+        "Sí",
+        "cuesta",
+        "ciento cincuenta",
+        "compras",
+        "diez",
+        "doy",
+        "quieres",
+        "transferencia"
+      ]
+    },
+    "nota_chat": "生词复习和 ②③④⑤ 题目已在聊天里先发；④⑤ 答案在聊天里交",
+    "db": "resultados/dia-0101b"
   }
 }
