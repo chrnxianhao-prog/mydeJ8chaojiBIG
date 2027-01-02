@@ -4,7 +4,7 @@
   "total_completed_days": 126,
   "total_missed_days": 23,
   "difficulty_modifier": 28,
-  "last_task_date": "2026-12-31",
+  "last_task_date": "2027-01-01",
   "last_check_date": "2026-09-16",
   "consecutive_missed": 0,
   "consecutive_completed": 8,
@@ -3866,22 +3866,22 @@
       "word": "los pantalones",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 0,
-      "nota": "12-31 听写 patanoles、② patalones"
+      "correct_count": 1,
+      "nota": "12-31 听写 patanoles、② patalones ｜01-01 对"
     },
     {
       "word": "el martillo",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 ② 写成 el herramienta（herramienta 是「工具」，阴性）"
+      "nota": "12-31 ② 写成 el herramienta（herramienta 是「工具」，阴性） ｜01-01 生词复习写成 el herramiento"
     },
     {
       "word": "el descuento",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 0,
-      "nota": "12-31 ② 只写出 el de"
+      "correct_count": 1,
+      "nota": "12-31 ② 只写出 el de ｜01-01 对"
     },
     {
       "word": "¿puedes?",
@@ -3895,7 +3895,7 @@
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 听写 cuesto / cuensta（东西「花费」：cuesta）"
+      "nota": "12-31 听写 cuesto / cuensta（东西「花费」：cuesta） ｜01-01 听写又写 cuensta"
     },
     {
       "word": "las camisas llegan",
@@ -3909,21 +3909,21 @@
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 听写写成 si compra（对客户说你：compras）；12-31 对话说成 si comparas（comparar 是「比较」）"
+      "nota": "12-31 听写写成 si compra（对客户说你：compras）；12-31 对话说成 si comparas（comparar 是「比较」） ｜01-01 ①④⑤ 四处都写成 comparas"
     },
     {
       "word": "ciento cincuenta / ciento treinta",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
       "correct_count": 0,
-      "nota": "12-31 对话里价格全写阿拉伯数字（150、130），没写出西语"
+      "nota": "12-31 对话里价格全写阿拉伯数字（150、130），没写出西语 ｜01-01 ciento cincuenta 对；trenta←treinta"
     },
     {
       "word": "doce / diez",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 0,
-      "nota": "12-31 对话写 12、10；dize←diez"
+      "correct_count": 1,
+      "nota": "12-31 对话写 12、10；dize←diez ｜01-01 对"
     },
     {
       "word": "cada uno / cada par",
@@ -3936,15 +3936,15 @@
       "word": "te doy un descuento",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 0,
-      "nota": "12-31 说成 tengo descuento"
+      "correct_count": 1,
+      "nota": "12-31 说成 tengo descuento ｜01-01 对"
     },
     {
       "word": "la tarjeta",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
-      "correct_count": 0,
-      "nota": "12-31 写成 trajeta"
+      "correct_count": 1,
+      "nota": "12-31 写成 trajeta ｜01-01 对"
     },
     {
       "word": "diferente",
@@ -3957,8 +3957,43 @@
       "word": "¿cómo quieres pagar?",
       "module": "WhatsApp 谈单",
       "date_wrong": "2026-12-31",
+      "correct_count": 1,
+      "nota": "12-31 说成 qué quieres pagar ｜01-01 对"
+    },
+    {
+      "word": "los pantalones cuestan",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
       "correct_count": 0,
-      "nota": "12-31 说成 qué quieres pagar"
+      "nota": "01-01 ① cuensta、④ cuestas（复数主语 → cuestan）"
+    },
+    {
+      "word": "en efectivo",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 ① 写成 con efectivo；③ 选错"
+    },
+    {
+      "word": "doscientos",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 ① docientos"
+    },
+    {
+      "word": "treinta",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 ① trenta"
+    },
+    {
+      "word": "el total",
+      "module": "WhatsApp 谈单",
+      "date_wrong": "2027-01-01",
+      "correct_count": 0,
+      "nota": "01-01 ② 只写出 el"
     }
   ],
   "module_wrong_banks": {
@@ -8373,7 +8408,8 @@
     "regla": "用户 12-30：「很多次都不认识没有挺多，要加深印象，我有些词都想不起来。」每份练习开头先做生词复习（中文 → 西语，再用这个词说一句 WhatsApp 短句）；错过或忘了的词在接下来 3 份练习里都出，连对两次才拿掉。",
     "estado_2026_12_30": "第一轮 6/10；错的 5 个（el envío、la transferencia、el paquete、cincuenta、el cliente）第二轮全对，算对一次，还要再对一次",
     "estado_2026_12_31": "6/7；el envío、el paquete、el cliente、la gorra、creo que 连对两次拿掉；cincuenta 还差一次；la transferencia 重新计；下次复习加今天新错词 el martillo、los pantalones、el descuento、ochenta、¿tienes? / ¿puedes?",
-    "en_pagina": "用户 12-31：「7个词也做到一起吧」→ 生词复习放在练习页的测试页上，单独交（resultados/dia-MMDDx-repaso）"
+    "en_pagina": "用户 12-31：「7个词也做到一起吧」→ 生词复习放在练习页的测试页上，单独交（resultados/dia-MMDDx-repaso）",
+    "estado_2027_01_01": "6/8；cincuenta 连对两次拿掉；la transferencia、el martillo 重新计；los pantalones、el descuento、la tarjeta、doce、diez 对一次；下次加 el total、doscientos、treinta、en efectivo"
   },
   "dia_2026_12_31a": {
     "estado": "完成（①–⑤ 16/29 + 生词复习 6/7 + WhatsApp 客户对话 7 问）",
@@ -8504,7 +8540,7 @@
     }
   },
   "dia_2027_01_01b": {
-    "estado": "练习页已发，等交卷",
+    "estado": "①–⑤ 已批 18/29 + 生词复习 6/8；⑥ 对话进行中",
     "dia": 127,
     "sesion": "晚上（b）；WhatsApp 谈单（裤子、夹克），讲价加付款",
     "artifact": "https://claude.ai/artifact/GduLzVHxPJQwW8nbZrVNWe",
@@ -8531,7 +8567,8 @@
         "doce",
         "diez"
       ],
-      "db": "resultados/dia-0101b-repaso"
+      "db": "resultados/dia-0101b-repaso",
+      "resultado": "6/8（la tranferencia←la transferencia、el herramiento←el martillo）；cincuenta 连对两次毕业"
     },
     "dictado": [
       "La chaqueta negra cuesta ciento cincuenta pesos.",
@@ -8580,6 +8617,14 @@
       ]
     },
     "nota_chat": "生词复习和 ②③④⑤ 题目已在聊天里先发；④⑤ 答案在聊天里交",
-    "db": "resultados/dia-0101b"
+    "db": "resultados/dia-0101b",
+    "resultado": {
+      "oido": "0/5（整句判分；ciento cincuenta、diez、te doy、quieres、la chaqueta negra 对；错：cuensta←cuesta（两次，第 2 句要 cuestan）、trenta←treinta、si comparas←si compras、a descuento←un descuento、paga←pagar、trajeta←tarjeta、con efectivo←en efectivo、dos chaqueta←doce chaquetas、si←y、docientos←doscientos、panlonese←pantalones）",
+      "palabras": "5/6（el total 没写完）",
+      "lectura": "3/4（第 3 题选了 con tarjeta；不收的是 en efectivo）",
+      "habla": "4/6（comparas←compras、cuestas←cuestan）",
+      "escrito": "6/8（comparas←compras、trasferencia←transferencia；Sí 重音、cuesta、ciento cincuenta、diez、doy、quieres 对）",
+      "total": "18/29（不含生词复习；上次 16/29）"
+    }
   }
 }
